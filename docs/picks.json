@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T13:25:19+09:00",
+  "generatedAt": "2026-12-31T13:55:45+09:00",
   "source": "Yahoo Finance chart API v8 (interval=1d, range=1y), instrumentType=EQUITY only",
   "rule": "8대 추세 조건: ①주가>150·200일선 ②150>200일선 ③200일선 1개월 상승 ④50>150·200일선 ⑤주가>50일선 ⑥52주 저가 대비 +30% ⑦52주 고가 대비 −25% 이내 ⑧6·12개월 수익률 모두 양수. VCP: 최근 65거래일 지그재그 스윙에서 최근 2~3개 수축 파동이 갈수록 좁아지고(최종 ≤12%), 거래량 수축비(5일 평균÷50일 평균) ≤ 0.85, 종가가 피봇 −10%~+3% 안 = 완벽 충족(PERFECT), 그 밖의 후보 = 관심 관찰(NEAR). 손절가=마지막 수축 저점(최대 −7.5%), 목표가=피봇+3R.",
   "markets": {
@@ -11,11 +11,11 @@
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 89개 중 89개 분석 · 충족 6종목 중 상위 3종목 · 직전 확정 종가 기준",
+      "note": "후보 89개 중 89개 분석 · 충족 6종목 · 직전 확정 종가 기준",
       "candidatesCount": 89,
       "analyzedCount": 89,
       "qualifiedCount": 6,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "028050",
@@ -73,6 +73,63 @@
           ],
           "rsScore": 26.3,
           "reason": "8/8 추세 조건 / 수축 9.2%→3.5%→3.7% / 거래량 수축 0.57x / 피봇 돌파 +2.2% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "138040",
+          "name": "메리츠금융지주",
+          "price": 138400.0,
+          "changePct": -0.22,
+          "pivot": 138900.0,
+          "stopPrice": 132800.0,
+          "targetPrice": 157200.0,
+          "volRatio": 0.77,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.0,
+            5.2,
+            4.4
+          ],
+          "rsScore": 28.5,
+          "reason": "8/8 추세 조건 / 수축 3.0%→5.2%→4.4% / 거래량 수축 0.77x / 피봇까지 +0.4% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "068270",
+          "name": "셀트리온",
+          "price": 232500.0,
+          "changePct": 3.56,
+          "pivot": 234000.0,
+          "stopPrice": 224000.0,
+          "targetPrice": 264000.0,
+          "volRatio": 0.89,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.3,
+            6.2,
+            4.3
+          ],
+          "rsScore": 37.0,
+          "reason": "8/8 추세 조건 / 수축 3.3%→6.2%→4.3% / 거래량 수축 0.89x / 피봇까지 +0.6% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
+        },
+        {
+          "ticker": "018260",
+          "name": "삼성에스디에스",
+          "price": 298000.0,
+          "changePct": 0.85,
+          "pivot": 315000.0,
+          "stopPrice": 292000.0,
+          "targetPrice": 384000.0,
+          "volRatio": 1.35,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.3,
+            7.6,
+            7.3
+          ],
+          "rsScore": 67.0,
+          "reason": "8/8 추세 조건 / 수축 5.3%→7.6%→7.3% / 거래량 수축 1.35x / 피봇까지 +5.7% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
         }
       ]
     },
@@ -83,11 +140,11 @@
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 97개 중 96개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "note": "후보 97개 중 96개 분석 · 충족 22종목 · 조회 불가 1개 · 직전 확정 종가 기준",
       "candidatesCount": 97,
       "analyzedCount": 96,
       "qualifiedCount": 22,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "8001",
@@ -145,6 +202,367 @@
           ],
           "rsScore": 49.9,
           "reason": "8/8 추세 조건 / 수축 3.5%→3.2%→3.0% / 거래량 수축 0.50x / 피봇까지 +1.1% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "6701",
+          "name": "NEC",
+          "price": 6198.0,
+          "changePct": 2.99,
+          "pivot": 6256.0,
+          "stopPrice": 6050.0,
+          "targetPrice": 6874.0,
+          "volRatio": 0.7,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            4.1,
+            3.3
+          ],
+          "rsScore": 36.0,
+          "reason": "8/8 추세 조건 / 수축 4.6%→4.1%→3.3% / 거래량 수축 0.70x / 피봇까지 +0.9% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "9202",
+          "name": "ANAホールディングス",
+          "price": 3621.0,
+          "changePct": 1.17,
+          "pivot": 3581.0,
+          "stopPrice": 3430.0,
+          "targetPrice": 4034.0,
+          "volRatio": 0.32,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.5,
+            3.0,
+            4.2
+          ],
+          "rsScore": 21.3,
+          "reason": "8/8 추세 조건 / 수축 3.5%→3.0%→4.2% / 거래량 수축 0.32x / 피봇 돌파 +1.1% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "9201",
+          "name": "日本航空",
+          "price": 3757.0,
+          "changePct": 0.99,
+          "pivot": 3761.0,
+          "stopPrice": 3646.0,
+          "targetPrice": 4106.0,
+          "volRatio": 0.41,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.2,
+            4.5,
+            3.1
+          ],
+          "rsScore": 31.0,
+          "reason": "8/8 추세 조건 / 수축 3.2%→4.5%→3.1% / 거래량 수축 0.41x / 피봇까지 +0.1% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "6758",
+          "name": "ソニーグループ",
+          "price": 4284.0,
+          "changePct": 0.54,
+          "pivot": 4224.0,
+          "stopPrice": 3988.0,
+          "targetPrice": 4932.0,
+          "volRatio": 0.41,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.5,
+            7.2,
+            5.6
+          ],
+          "rsScore": 17.5,
+          "reason": "8/8 추세 조건 / 수축 6.5%→7.2%→5.6% / 거래량 수축 0.41x / 피봇 돌파 +1.4% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "6501",
+          "name": "日立製作所",
+          "price": 6008.0,
+          "changePct": 0.99,
+          "pivot": 5508.0,
+          "stopPrice": 5283.0,
+          "targetPrice": 6183.0,
+          "volRatio": 0.41,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.1,
+            9.0,
+            4.1
+          ],
+          "rsScore": 26.3,
+          "reason": "8/8 추세 조건 / 수축 3.1%→9.0%→4.1% / 거래량 수축 0.41x / 피봇 돌파 +8.3% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "4502",
+          "name": "武田薬品工業",
+          "price": 7078.0,
+          "changePct": 1.17,
+          "pivot": 7321.0,
+          "stopPrice": 6771.9,
+          "targetPrice": 8968.3,
+          "volRatio": 0.43,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.1,
+            5.3,
+            8.6
+          ],
+          "rsScore": 43.9,
+          "reason": "8/8 추세 조건 / 수축 4.1%→5.3%→8.6% / 거래량 수축 0.43x / 피봇까지 +3.4% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "8766",
+          "name": "東京海上ホールディングス",
+          "price": 597.2,
+          "changePct": 1.5,
+          "pivot": 578.0,
+          "stopPrice": 534.6,
+          "targetPrice": 708.2,
+          "volRatio": 0.5,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.4,
+            9.3,
+            8.0
+          ],
+          "rsScore": 44.7,
+          "reason": "8/8 추세 조건 / 수축 4.4%→9.3%→8.0% / 거래량 수축 0.50x / 피봇 돌파 +3.2% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "4704",
+          "name": "トレンドマイクロ",
+          "price": 8404.0,
+          "changePct": 2.1,
+          "pivot": 8284.0,
+          "stopPrice": 8004.0,
+          "targetPrice": 9124.0,
+          "volRatio": 0.52,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            10.2,
+            3.5,
+            3.4
+          ],
+          "rsScore": 36.5,
+          "reason": "8/8 추세 조건 / 수축 10.2%→3.5%→3.4% / 거래량 수축 0.52x / 피봇 돌파 +1.4% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "5108",
+          "name": "ブリヂストン",
+          "price": 4356.0,
+          "changePct": 0.74,
+          "pivot": 4421.0,
+          "stopPrice": 4246.0,
+          "targetPrice": 4946.0,
+          "volRatio": 0.53,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.5,
+            4.6,
+            4.0
+          ],
+          "rsScore": 25.2,
+          "reason": "8/8 추세 조건 / 수축 4.5%→4.6%→4.0% / 거래량 수축 0.53x / 피봇까지 +1.5% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "9735",
+          "name": "セコム",
+          "price": 7617.0,
+          "changePct": 1.25,
+          "pivot": 7905.0,
+          "stopPrice": 7418.0,
+          "targetPrice": 9366.0,
+          "volRatio": 0.55,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.4,
+            4.0,
+            6.2
+          ],
+          "rsScore": 29.8,
+          "reason": "8/8 추세 조건 / 수축 4.4%→4.0%→6.2% / 거래량 수축 0.55x / 피봇까지 +3.8% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "4452",
+          "name": "花王",
+          "price": 4020.0,
+          "changePct": -0.1,
+          "pivot": 4226.0,
+          "stopPrice": 4002.0,
+          "targetPrice": 4898.0,
+          "volRatio": 0.59,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.5,
+            4.3,
+            5.3
+          ],
+          "rsScore": 28.6,
+          "reason": "8/8 추세 조건 / 수축 3.5%→4.3%→5.3% / 거래량 수축 0.59x / 피봇까지 +5.1% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "9432",
+          "name": "日本電信電話",
+          "price": 187.5,
+          "changePct": 2.8,
+          "pivot": 178.6,
+          "stopPrice": 172.1,
+          "targetPrice": 198.1,
+          "volRatio": 0.59,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.8,
+            5.1,
+            3.6
+          ],
+          "rsScore": 23.5,
+          "reason": "8/8 추세 조건 / 수축 3.8%→5.1%→3.6% / 거래량 수축 0.59x / 피봇 돌파 +4.7% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "9104",
+          "name": "商船三井",
+          "price": 2587.5,
+          "changePct": 4.88,
+          "pivot": 2475.0,
+          "stopPrice": 2397.5,
+          "targetPrice": 2707.5,
+          "volRatio": 0.62,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.8,
+            9.0,
+            3.1
+          ],
+          "rsScore": 58.0,
+          "reason": "8/8 추세 조건 / 수축 3.8%→9.0%→3.1% / 거래량 수축 0.62x / 피봇 돌파 +4.3% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "4901",
+          "name": "富士フイルムホールディングス",
+          "price": 4326.0,
+          "changePct": 0.91,
+          "pivot": 4013.0,
+          "stopPrice": 3850.0,
+          "targetPrice": 4502.0,
+          "volRatio": 0.63,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.7,
+            3.2,
+            4.1
+          ],
+          "rsScore": 28.3,
+          "reason": "8/8 추세 조건 / 수축 4.7%→3.2%→4.1% / 거래량 수축 0.63x / 피봇 돌파 +7.2% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "9101",
+          "name": "日本郵船",
+          "price": 7576.0,
+          "changePct": 3.8,
+          "pivot": 7627.0,
+          "stopPrice": 7387.0,
+          "targetPrice": 8347.0,
+          "volRatio": 0.83,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            8.3,
+            3.1
+          ],
+          "rsScore": 47.0,
+          "reason": "8/8 추세 조건 / 수축 5.5%→8.3%→3.1% / 거래량 수축 0.83x / 피봇까지 +0.7% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "8630",
+          "name": "SOMPOホールディングス",
+          "price": 7467.0,
+          "changePct": 2.06,
+          "pivot": 7108.0,
+          "stopPrice": 6663.0,
+          "targetPrice": 8443.0,
+          "volRatio": 0.9,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.6,
+            7.7,
+            6.3
+          ],
+          "rsScore": 32.9,
+          "reason": "8/8 추세 조건 / 수축 3.6%→7.7%→6.3% / 거래량 수축 0.90x / 피봇 돌파 +4.8% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "7267",
+          "name": "本田技研工業",
+          "price": 1928.0,
+          "changePct": 1.93,
+          "pivot": 1966.0,
+          "stopPrice": 1849.5,
+          "targetPrice": 2315.5,
+          "volRatio": 0.91,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.4,
+            3.1,
+            5.9
+          ],
+          "rsScore": 29.9,
+          "reason": "8/8 추세 조건 / 수축 5.4%→3.1%→5.9% / 거래량 수축 0.91x / 피봇까지 +2.0% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
+        },
+        {
+          "ticker": "5401",
+          "name": "日本製鉄",
+          "price": 735.8,
+          "changePct": 1.49,
+          "pivot": 701.2,
+          "stopPrice": 664.0,
+          "targetPrice": 812.8,
+          "volRatio": 0.98,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.3,
+            3.3,
+            5.3
+          ],
+          "rsScore": 22.6,
+          "reason": "8/8 추세 조건 / 수축 3.3%→3.3%→5.3% / 거래량 수축 0.98x / 피봇 돌파 +4.7% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "6702",
+          "name": "富士通",
+          "price": 4308.0,
+          "changePct": 2.62,
+          "pivot": 4227.0,
+          "stopPrice": 4096.0,
+          "targetPrice": 4620.0,
+          "volRatio": 0.45,
+          "match": "NEAR",
+          "conditions": 7,
+          "contractions": [
+            3.9,
+            3.4,
+            3.1
+          ],
+          "rsScore": 13.8,
+          "reason": "7/8 추세 조건 / 수축 3.9%→3.4%→3.1% / 거래량 수축 0.45x / 피봇 돌파 +1.9% / 추세 조건 1개 미충족"
         }
       ]
     },
@@ -155,11 +573,11 @@
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 132개 중 130개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 2개 · 당일 종가 반영",
+      "note": "후보 132개 중 130개 분석 · 충족 22종목 · 조회 불가 2개 · 당일 종가 반영",
       "candidatesCount": 132,
       "analyzedCount": 130,
       "qualifiedCount": 22,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "ABBV",
@@ -217,6 +635,367 @@
           ],
           "rsScore": 94.0,
           "reason": "8/8 추세 조건 / 수축 7.5%→3.4%→3.2% / 거래량 수축 0.65x / 피봇 돌파 +0.1% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "AJG",
+          "name": "Arthur J. Gallagher",
+          "price": 284.88,
+          "changePct": -1.21,
+          "pivot": 281.79,
+          "stopPrice": 268.48,
+          "targetPrice": 321.72,
+          "volRatio": 0.36,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            8.1,
+            4.7
+          ],
+          "rsScore": 13.6,
+          "reason": "8/8 추세 조건 / 수축 4.6%→8.1%→4.7% / 거래량 수축 0.36x / 피봇 돌파 +1.1% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "EMR",
+          "name": "Emerson",
+          "price": 162.81,
+          "changePct": -1.3,
+          "pivot": 157.27,
+          "stopPrice": 150.17,
+          "targetPrice": 178.57,
+          "volRatio": 0.42,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            11.4,
+            4.7,
+            4.5
+          ],
+          "rsScore": 20.3,
+          "reason": "8/8 추세 조건 / 수축 11.4%→4.7%→4.5% / 거래량 수축 0.42x / 피봇 돌파 +3.4% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "PSX",
+          "name": "Phillips 66",
+          "price": 260.14,
+          "changePct": -0.65,
+          "pivot": 241.89,
+          "stopPrice": 234.14,
+          "targetPrice": 265.14,
+          "volRatio": 0.43,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            8.6,
+            5.5,
+            3.2
+          ],
+          "rsScore": 80.6,
+          "reason": "8/8 추세 조건 / 수축 8.6%→5.5%→3.2% / 거래량 수축 0.43x / 피봇 돌파 +7.0% / 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "TMO",
+          "name": "Thermo Fisher",
+          "price": 724.79,
+          "changePct": -0.67,
+          "pivot": 726.15,
+          "stopPrice": 700.43,
+          "targetPrice": 803.31,
+          "volRatio": 0.44,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.4,
+            6.3,
+            3.5
+          ],
+          "rsScore": 31.5,
+          "reason": "8/8 추세 조건 / 수축 6.4%→6.3%→3.5% / 거래량 수축 0.44x / 피봇까지 +0.2% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms",
+          "price": 705.19,
+          "changePct": -2.34,
+          "pivot": 744.64,
+          "stopPrice": 699.2,
+          "targetPrice": 880.96,
+          "volRatio": 0.44,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.0,
+            3.5,
+            6.1
+          ],
+          "rsScore": 10.1,
+          "reason": "8/8 추세 조건 / 수축 5.0%→3.5%→6.1% / 거래량 수축 0.44x / 피봇까지 +5.6% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon",
+          "price": 271.84,
+          "changePct": -0.78,
+          "pivot": 259.52,
+          "stopPrice": 245.56,
+          "targetPrice": 301.4,
+          "volRatio": 0.44,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            4.7,
+            5.4
+          ],
+          "rsScore": 15.7,
+          "reason": "8/8 추세 조건 / 수축 5.5%→4.7%→5.4% / 거래량 수축 0.44x / 피봇 돌파 +4.5% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "CTAS",
+          "name": "Cintas",
+          "price": 228.95,
+          "changePct": -1.24,
+          "pivot": 225.81,
+          "stopPrice": 213.87,
+          "targetPrice": 261.63,
+          "volRatio": 0.46,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.0,
+            6.3,
+            5.3
+          ],
+          "rsScore": 25.6,
+          "reason": "8/8 추세 조건 / 수축 6.0%→6.3%→5.3% / 거래량 수축 0.46x / 피봇 돌파 +1.4% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "DHR",
+          "name": "Danaher",
+          "price": 237.23,
+          "changePct": -1.02,
+          "pivot": 229.92,
+          "stopPrice": 220.2,
+          "targetPrice": 259.08,
+          "volRatio": 0.46,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.0,
+            6.3,
+            4.2
+          ],
+          "rsScore": 11.2,
+          "reason": "8/8 추세 조건 / 수축 4.0%→6.3%→4.2% / 거래량 수축 0.46x / 피봇 돌파 +3.1% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "V",
+          "name": "Visa",
+          "price": 443.11,
+          "changePct": -0.85,
+          "pivot": 428.99,
+          "stopPrice": 412.56,
+          "targetPrice": 478.28,
+          "volRatio": 0.47,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.1,
+            5.7,
+            3.8
+          ],
+          "rsScore": 26.3,
+          "reason": "8/8 추세 조건 / 수축 3.1%→5.7%→3.8% / 거래량 수축 0.47x / 피봇 돌파 +3.2% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "COP",
+          "name": "ConocoPhillips",
+          "price": 138.39,
+          "changePct": -0.84,
+          "pivot": 129.58,
+          "stopPrice": 122.0,
+          "targetPrice": 152.32,
+          "volRatio": 0.5,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.3,
+            12.3,
+            5.8
+          ],
+          "rsScore": 42.3,
+          "reason": "8/8 추세 조건 / 수축 4.3%→12.3%→5.8% / 거래량 수축 0.50x / 피봇 돌파 +6.4% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "AMGN",
+          "name": "Amgen",
+          "price": 472.89,
+          "changePct": -0.78,
+          "pivot": 488.53,
+          "stopPrice": 459.44,
+          "targetPrice": 575.8,
+          "volRatio": 0.51,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.1,
+            3.4,
+            6.0
+          ],
+          "rsScore": 39.0,
+          "reason": "8/8 추세 조건 / 수축 5.1%→3.4%→6.0% / 거래량 수축 0.51x / 피봇까지 +3.3% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "MA",
+          "name": "Mastercard",
+          "price": 676.52,
+          "changePct": -0.97,
+          "pivot": 682.16,
+          "stopPrice": 631.25,
+          "targetPrice": 834.89,
+          "volRatio": 0.51,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.6,
+            3.6,
+            7.5
+          ],
+          "rsScore": 22.9,
+          "reason": "8/8 추세 조건 / 수축 6.6%→3.6%→7.5% / 거래량 수축 0.51x / 피봇까지 +0.8% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "price": 272.1,
+          "changePct": 3.41,
+          "pivot": 280.66,
+          "stopPrice": 269.85,
+          "targetPrice": 313.09,
+          "volRatio": 0.55,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.0,
+            3.8,
+            3.9
+          ],
+          "rsScore": 95.7,
+          "reason": "8/8 추세 조건 / 수축 5.0%→3.8%→3.9% / 거래량 수축 0.55x / 피봇까지 +3.1% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "DIS",
+          "name": "Disney",
+          "price": 134.86,
+          "changePct": -0.47,
+          "pivot": 134.39,
+          "stopPrice": 124.31,
+          "targetPrice": 164.63,
+          "volRatio": 0.61,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.8,
+            4.2,
+            8.0
+          ],
+          "rsScore": 27.5,
+          "reason": "8/8 추세 조건 / 수축 4.8%→4.2%→8.0% / 거래량 수축 0.61x / 피봇 돌파 +0.3% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "ALL",
+          "name": "Allstate",
+          "price": 263.38,
+          "changePct": -0.51,
+          "pivot": 259.23,
+          "stopPrice": 243.8,
+          "targetPrice": 305.52,
+          "volRatio": 0.61,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            9.4,
+            6.0
+          ],
+          "rsScore": 19.3,
+          "reason": "8/8 추세 조건 / 수축 5.5%→9.4%→6.0% / 거래량 수축 0.61x / 피봇 돌파 +1.6% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks",
+          "price": 522.92,
+          "changePct": 3.0,
+          "pivot": 535.85,
+          "stopPrice": 516.09,
+          "targetPrice": 595.13,
+          "volRatio": 0.62,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.2,
+            4.8,
+            3.7
+          ],
+          "rsScore": 129.7,
+          "reason": "8/8 추세 조건 / 수축 3.2%→4.8%→3.7% / 거래량 수축 0.62x / 피봇까지 +2.5% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "price": 212.92,
+          "changePct": 2.11,
+          "pivot": 216.19,
+          "stopPrice": 208.2,
+          "targetPrice": 240.16,
+          "volRatio": 0.64,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.3,
+            3.1,
+            3.7
+          ],
+          "rsScore": 39.6,
+          "reason": "8/8 추세 조건 / 수축 4.3%→3.1%→3.7% / 거래량 수축 0.64x / 피봇까지 +1.5% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "NXPI",
+          "name": "NXP Semiconductors",
+          "price": 266.3,
+          "changePct": -1.06,
+          "pivot": 273.24,
+          "stopPrice": 264.56,
+          "targetPrice": 299.28,
+          "volRatio": 0.38,
+          "match": "NEAR",
+          "conditions": 7,
+          "contractions": [
+            6.6,
+            3.9,
+            3.2
+          ],
+          "rsScore": 11.8,
+          "reason": "7/8 추세 조건 / 수축 6.6%→3.9%→3.2% / 거래량 수축 0.38x / 피봇까지 +2.6% / 추세 조건 1개 미충족"
+        },
+        {
+          "ticker": "MPC",
+          "name": "Marathon Petroleum",
+          "price": 376.13,
+          "changePct": -0.12,
+          "pivot": 377.75,
+          "stopPrice": 365.71,
+          "targetPrice": 413.87,
+          "volRatio": 0.45,
+          "match": "NEAR",
+          "conditions": 7,
+          "contractions": [
+            6.7,
+            4.9,
+            3.2
+          ],
+          "rsScore": 95.6,
+          "reason": "7/8 추세 조건 / 수축 6.7%→4.9%→3.2% / 거래량 수축 0.45x / 피봇까지 +0.4% / 추세 조건 1개 미충족"
         }
       ]
     },
@@ -227,11 +1006,11 @@
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 65개 중 64개 분석 · 충족 8종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "note": "후보 65개 중 64개 분석 · 충족 8종목 · 조회 불가 1개 · 직전 확정 종가 기준",
       "candidatesCount": 65,
       "analyzedCount": 64,
       "qualifiedCount": 8,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "2615",
@@ -289,6 +1068,101 @@
           ],
           "rsScore": 34.5,
           "reason": "8/8 추세 조건 / 수축 12.9%→10.9%→4.0% / 거래량 수축 0.59x / 피봇까지 +0.4% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "2618",
+          "name": "長榮航空",
+          "price": 47.5,
+          "changePct": 3.26,
+          "pivot": 46.65,
+          "stopPrice": 45.2,
+          "targetPrice": 51.0,
+          "volRatio": 0.81,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            9.1,
+            6.4,
+            3.1
+          ],
+          "rsScore": 21.3,
+          "reason": "8/8 추세 조건 / 수축 9.1%→6.4%→3.1% / 거래량 수축 0.81x / 피봇 돌파 +1.8% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "2412",
+          "name": "中華電信",
+          "price": 175.0,
+          "changePct": 1.74,
+          "pivot": 174.5,
+          "stopPrice": 167.5,
+          "targetPrice": 195.5,
+          "volRatio": 0.5,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.0,
+            3.2,
+            4.0
+          ],
+          "rsScore": 29.8,
+          "reason": "8/8 추세 조건 / 수축 3.0%→3.2%→4.0% / 거래량 수축 0.50x / 피봇 돌파 +0.3% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "2609",
+          "name": "陽明海運",
+          "price": 62.5,
+          "changePct": 2.46,
+          "pivot": 61.2,
+          "stopPrice": 58.9,
+          "targetPrice": 68.1,
+          "volRatio": 0.6,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.5,
+            6.1,
+            3.8
+          ],
+          "rsScore": 16.0,
+          "reason": "8/8 추세 조건 / 수축 6.5%→6.1%→3.8% / 거래량 수축 0.60x / 피봇 돌파 +2.1% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "2395",
+          "name": "研華",
+          "price": 805.0,
+          "changePct": -3.94,
+          "pivot": 855.0,
+          "stopPrice": 798.0,
+          "targetPrice": 1026.0,
+          "volRatio": 1.23,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            8.2,
+            6.3,
+            6.7
+          ],
+          "rsScore": 135.9,
+          "reason": "8/8 추세 조건 / 수축 8.2%→6.3%→6.7% / 거래량 수축 1.23x / 피봇까지 +6.2% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
+        },
+        {
+          "ticker": "2379",
+          "name": "瑞昱",
+          "price": 917.0,
+          "changePct": 0.77,
+          "pivot": 928.0,
+          "stopPrice": 858.4,
+          "targetPrice": 1136.8,
+          "volRatio": 2.28,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.9,
+            5.8,
+            7.8
+          ],
+          "rsScore": 59.4,
+          "reason": "8/8 추세 조건 / 수축 6.9%→5.8%→7.8% / 거래량 수축 2.28x / 피봇까지 +1.2% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
         }
       ]
     },
@@ -299,11 +1173,11 @@
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 67개 중 55개 분석 · 충족 4종목 중 상위 3종목 · 조회 불가 12개 · 직전 확정 종가 기준",
+      "note": "후보 67개 중 55개 분석 · 충족 4종목 · 조회 불가 12개 · 직전 확정 종가 기준",
       "candidatesCount": 67,
       "analyzedCount": 55,
       "qualifiedCount": 4,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "TUPY3",
@@ -361,6 +1235,25 @@
           ],
           "rsScore": 22.8,
           "reason": "8/8 추세 조건 / 수축 6.9%→6.3%→3.8% / 거래량 수축 0.38x / 피봇 돌파 +4.0% / 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "GOAU4",
+          "name": "Gerdau Metalúrgica",
+          "price": 11.59,
+          "changePct": 2.75,
+          "pivot": 11.6,
+          "stopPrice": 11.25,
+          "targetPrice": 12.65,
+          "volRatio": 0.48,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.4,
+            3.0,
+            3.0
+          ],
+          "rsScore": 26.1,
+          "reason": "8/8 추세 조건 / 수축 6.4%→3.0%→3.0% / 거래량 수축 0.48x / 피봇까지 +0.1% / 수축 파동이 갈수록 좁아지지 않음"
         }
       ]
     },
@@ -371,11 +1264,11 @@
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 50개 중 49개 분석 · 충족 13종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "note": "후보 50개 중 49개 분석 · 충족 13종목 · 조회 불가 1개 · 직전 확정 종가 기준",
       "candidatesCount": 50,
       "analyzedCount": 49,
       "qualifiedCount": 13,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "BAYN",
@@ -433,6 +1326,196 @@
           ],
           "rsScore": 20.1,
           "reason": "8/8 추세 조건 / 수축 6.8%→7.9%→3.6% / 거래량 수축 0.40x / 피봇 돌파 +5.8% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "SRT3",
+          "name": "Sartorius",
+          "price": 303.8,
+          "changePct": -0.03,
+          "pivot": 303.0,
+          "stopPrice": 293.2,
+          "targetPrice": 332.4,
+          "volRatio": 0.44,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            8.1,
+            3.2
+          ],
+          "rsScore": 26.1,
+          "reason": "8/8 추세 조건 / 수축 4.6%→8.1%→3.2% / 거래량 수축 0.44x / 피봇 돌파 +0.3% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "G1A",
+          "name": "GEA Group",
+          "price": 72.2,
+          "changePct": -0.69,
+          "pivot": 71.7,
+          "stopPrice": 69.2,
+          "targetPrice": 79.2,
+          "volRatio": 0.55,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.9,
+            4.4,
+            3.5
+          ],
+          "rsScore": 22.1,
+          "reason": "8/8 추세 조건 / 수축 3.9%→4.4%→3.5% / 거래량 수축 0.55x / 피봇 돌파 +0.7% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "SY1",
+          "name": "Symrise",
+          "price": 99.34,
+          "changePct": -0.12,
+          "pivot": 100.3,
+          "stopPrice": 96.3,
+          "targetPrice": 112.3,
+          "volRatio": 0.6,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            4.5,
+            4.0
+          ],
+          "rsScore": 31.0,
+          "reason": "8/8 추세 조건 / 수축 4.6%→4.5%→4.0% / 거래량 수축 0.60x / 피봇까지 +1.0% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "MUV2",
+          "name": "Munich Re",
+          "price": 598.4,
+          "changePct": -0.23,
+          "pivot": 591.4,
+          "stopPrice": 567.8,
+          "targetPrice": 662.2,
+          "volRatio": 0.6,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.0,
+            6.2,
+            4.0
+          ],
+          "rsScore": 14.4,
+          "reason": "8/8 추세 조건 / 수축 4.0%→6.2%→4.0% / 거래량 수축 0.60x / 피봇 돌파 +1.2% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "MRK",
+          "name": "Merck KGaA",
+          "price": 154.8,
+          "changePct": -1.05,
+          "pivot": 159.8,
+          "stopPrice": 148.95,
+          "targetPrice": 192.35,
+          "volRatio": 0.64,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            7.8,
+            4.5,
+            6.8
+          ],
+          "rsScore": 18.6,
+          "reason": "8/8 추세 조건 / 수축 7.8%→4.5%→6.8% / 거래량 수축 0.64x / 피봇까지 +3.2% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "HEN3",
+          "name": "Henkel",
+          "price": 86.06,
+          "changePct": -1.13,
+          "pivot": 90.96,
+          "stopPrice": 85.32,
+          "targetPrice": 107.88,
+          "volRatio": 0.68,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.8,
+            4.7,
+            6.2
+          ],
+          "rsScore": 19.8,
+          "reason": "8/8 추세 조건 / 수축 4.8%→4.7%→6.2% / 거래량 수축 0.68x / 피봇까지 +5.7% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "ALV",
+          "name": "Allianz",
+          "price": 485.5,
+          "changePct": -0.1,
+          "pivot": 474.4,
+          "stopPrice": 446.2,
+          "targetPrice": 559.0,
+          "volRatio": 0.73,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.0,
+            6.0,
+            5.9
+          ],
+          "rsScore": 21.6,
+          "reason": "8/8 추세 조건 / 수축 5.0%→6.0%→5.9% / 거래량 수축 0.73x / 피봇 돌파 +2.3% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "FRE",
+          "name": "Fresenius",
+          "price": 51.9,
+          "changePct": -0.75,
+          "pivot": 53.45,
+          "stopPrice": 49.44,
+          "targetPrice": 65.48,
+          "volRatio": 0.76,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            7.6,
+            5.4,
+            7.8
+          ],
+          "rsScore": 14.5,
+          "reason": "8/8 추세 조건 / 수축 7.6%→5.4%→7.8% / 거래량 수축 0.76x / 피봇까지 +3.0% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "SHL",
+          "name": "Siemens Healthineers",
+          "price": 46.08,
+          "changePct": -0.48,
+          "pivot": 45.2,
+          "stopPrice": 42.73,
+          "targetPrice": 52.61,
+          "volRatio": 0.83,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.8,
+            3.9,
+            5.5
+          ],
+          "rsScore": 15.4,
+          "reason": "8/8 추세 조건 / 수축 4.8%→3.9%→5.5% / 거래량 수축 0.83x / 피봇 돌파 +1.9% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "AIR",
+          "name": "Airbus",
+          "price": 209.05,
+          "changePct": -0.21,
+          "pivot": 204.45,
+          "stopPrice": 193.1,
+          "targetPrice": 238.5,
+          "volRatio": 0.97,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.1,
+            3.4,
+            5.6
+          ],
+          "rsScore": 2.5,
+          "reason": "8/8 추세 조건 / 수축 4.1%→3.4%→5.6% / 거래량 수축 0.97x / 피봇 돌파 +2.2% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
         }
       ]
     },
@@ -443,11 +1526,11 @@
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 46개 중 45개 분석 · 충족 9종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "note": "후보 46개 중 45개 분석 · 충족 9종목 · 조회 불가 1개 · 직전 확정 종가 기준",
       "candidatesCount": 46,
       "analyzedCount": 45,
       "qualifiedCount": 9,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "ERF",
@@ -505,6 +1588,120 @@
           ],
           "rsScore": 21.8,
           "reason": "8/8 추세 조건 / 수축 5.0%→4.0%→4.5% / 거래량 수축 0.38x / 피봇까지 +3.1% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "SAN",
+          "name": "Sanofi",
+          "price": 100.5,
+          "changePct": -0.18,
+          "pivot": 99.55,
+          "stopPrice": 95.84,
+          "targetPrice": 110.68,
+          "volRatio": 0.43,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            8.2,
+            3.6,
+            3.7
+          ],
+          "rsScore": 27.3,
+          "reason": "8/8 추세 조건 / 수축 8.2%→3.6%→3.7% / 거래량 수축 0.43x / 피봇 돌파 +0.9% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "AIR",
+          "name": "Airbus",
+          "price": 208.95,
+          "changePct": -0.21,
+          "pivot": 207.3,
+          "stopPrice": 200.6,
+          "targetPrice": 227.4,
+          "volRatio": 0.47,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.7,
+            5.6,
+            3.2
+          ],
+          "rsScore": 0.8,
+          "reason": "8/8 추세 조건 / 수축 3.7%→5.6%→3.2% / 거래량 수축 0.47x / 피봇 돌파 +0.8% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "SCR",
+          "name": "SCOR",
+          "price": 39.64,
+          "changePct": 0.41,
+          "pivot": 38.32,
+          "stopPrice": 36.68,
+          "targetPrice": 43.24,
+          "volRatio": 0.52,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.1,
+            3.7,
+            4.3
+          ],
+          "rsScore": 34.4,
+          "reason": "8/8 추세 조건 / 수축 5.1%→3.7%→4.3% / 거래량 수축 0.52x / 피봇 돌파 +3.3% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "CS",
+          "name": "AXA",
+          "price": 48.96,
+          "changePct": 0.12,
+          "pivot": 47.94,
+          "stopPrice": 45.61,
+          "targetPrice": 54.93,
+          "volRatio": 0.53,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.1,
+            5.3,
+            4.9
+          ],
+          "rsScore": 16.8,
+          "reason": "8/8 추세 조건 / 수축 4.1%→5.3%→4.9% / 거래량 수축 0.53x / 피봇 돌파 +2.1% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "SW",
+          "name": "Sodexo",
+          "price": 62.55,
+          "changePct": 0.08,
+          "pivot": 65.45,
+          "stopPrice": 60.65,
+          "targetPrice": 79.85,
+          "volRatio": 0.66,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.5,
+            6.0,
+            7.3
+          ],
+          "rsScore": 33.1,
+          "reason": "8/8 추세 조건 / 수축 3.5%→6.0%→7.3% / 거래량 수축 0.66x / 피봇까지 +4.6% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "TTE",
+          "name": "TotalEnergies",
+          "price": 80.49,
+          "changePct": 1.04,
+          "pivot": 76.43,
+          "stopPrice": 72.94,
+          "targetPrice": 86.9,
+          "volRatio": 0.55,
+          "match": "NEAR",
+          "conditions": 7,
+          "contractions": [
+            8.8,
+            6.3,
+            4.6
+          ],
+          "rsScore": 34.7,
+          "reason": "7/8 추세 조건 / 수축 8.8%→6.3%→4.6% / 거래량 수축 0.55x / 피봇 돌파 +5.0% / 추세 조건 1개 미충족, 피봇에서 멀어짐"
         }
       ]
     },
@@ -519,7 +1716,7 @@
       "candidatesCount": 36,
       "analyzedCount": 2,
       "qualifiedCount": 0,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": []
     },
     "ID": {
@@ -533,7 +1730,7 @@
       "candidatesCount": 58,
       "analyzedCount": 58,
       "qualifiedCount": 1,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "INDF",
@@ -567,7 +1764,7 @@
       "candidatesCount": 63,
       "analyzedCount": 56,
       "qualifiedCount": 2,
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "picks": [
         {
           "ticker": "VIC",
@@ -616,8 +1813,8 @@
       "market": "KR",
       "asOfDate": "2026-12-30",
       "source": "scan",
-      "note": "후보 89개 중 89개 분석 · 충족 6종목 중 상위 3종목 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "note": "후보 89개 중 89개 분석 · 충족 6종목 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 89,
       "qualifiedCount": 6,
       "picks": [
@@ -674,6 +1871,60 @@
             3.7
           ],
           "match": "NEAR"
+        },
+        {
+          "ticker": "138040",
+          "name": "메리츠금융지주",
+          "price": 138400.0,
+          "pivot": 138900.0,
+          "stopPrice": 132800.0,
+          "targetPrice": 157200.0,
+          "changePct": -0.22,
+          "volRatio": 0.77,
+          "rsScore": 28.5,
+          "conditions": 8,
+          "contractions": [
+            3.0,
+            5.2,
+            4.4
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "068270",
+          "name": "셀트리온",
+          "price": 232500.0,
+          "pivot": 234000.0,
+          "stopPrice": 224000.0,
+          "targetPrice": 264000.0,
+          "changePct": 3.56,
+          "volRatio": 0.89,
+          "rsScore": 37.0,
+          "conditions": 8,
+          "contractions": [
+            3.3,
+            6.2,
+            4.3
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "018260",
+          "name": "삼성에스디에스",
+          "price": 298000.0,
+          "pivot": 315000.0,
+          "stopPrice": 292000.0,
+          "targetPrice": 384000.0,
+          "changePct": 0.85,
+          "volRatio": 1.35,
+          "rsScore": 67.0,
+          "conditions": 8,
+          "contractions": [
+            5.3,
+            7.6,
+            7.3
+          ],
+          "match": "NEAR"
         }
       ],
       "track": [],
@@ -684,8 +1935,8 @@
       "market": "JP",
       "asOfDate": "2026-12-30",
       "source": "scan",
-      "note": "후보 97개 중 96개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "note": "후보 97개 중 96개 분석 · 충족 22종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 97,
       "qualifiedCount": 22,
       "picks": [
@@ -742,6 +1993,348 @@
             3.0
           ],
           "match": "PERFECT"
+        },
+        {
+          "ticker": "6701",
+          "name": "NEC",
+          "price": 6198.0,
+          "pivot": 6256.0,
+          "stopPrice": 6050.0,
+          "targetPrice": 6874.0,
+          "changePct": 2.99,
+          "volRatio": 0.7,
+          "rsScore": 36.0,
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            4.1,
+            3.3
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "9202",
+          "name": "ANAホールディングス",
+          "price": 3621.0,
+          "pivot": 3581.0,
+          "stopPrice": 3430.0,
+          "targetPrice": 4034.0,
+          "changePct": 1.17,
+          "volRatio": 0.32,
+          "rsScore": 21.3,
+          "conditions": 8,
+          "contractions": [
+            3.5,
+            3.0,
+            4.2
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "9201",
+          "name": "日本航空",
+          "price": 3757.0,
+          "pivot": 3761.0,
+          "stopPrice": 3646.0,
+          "targetPrice": 4106.0,
+          "changePct": 0.99,
+          "volRatio": 0.41,
+          "rsScore": 31.0,
+          "conditions": 8,
+          "contractions": [
+            3.2,
+            4.5,
+            3.1
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "6758",
+          "name": "ソニーグループ",
+          "price": 4284.0,
+          "pivot": 4224.0,
+          "stopPrice": 3988.0,
+          "targetPrice": 4932.0,
+          "changePct": 0.54,
+          "volRatio": 0.41,
+          "rsScore": 17.5,
+          "conditions": 8,
+          "contractions": [
+            6.5,
+            7.2,
+            5.6
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "6501",
+          "name": "日立製作所",
+          "price": 6008.0,
+          "pivot": 5508.0,
+          "stopPrice": 5283.0,
+          "targetPrice": 6183.0,
+          "changePct": 0.99,
+          "volRatio": 0.41,
+          "rsScore": 26.3,
+          "conditions": 8,
+          "contractions": [
+            3.1,
+            9.0,
+            4.1
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "4502",
+          "name": "武田薬品工業",
+          "price": 7078.0,
+          "pivot": 7321.0,
+          "stopPrice": 6771.9,
+          "targetPrice": 8968.3,
+          "changePct": 1.17,
+          "volRatio": 0.43,
+          "rsScore": 43.9,
+          "conditions": 8,
+          "contractions": [
+            4.1,
+            5.3,
+            8.6
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "8766",
+          "name": "東京海上ホールディングス",
+          "price": 597.2,
+          "pivot": 578.0,
+          "stopPrice": 534.6,
+          "targetPrice": 708.2,
+          "changePct": 1.5,
+          "volRatio": 0.5,
+          "rsScore": 44.7,
+          "conditions": 8,
+          "contractions": [
+            4.4,
+            9.3,
+            8.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "4704",
+          "name": "トレンドマイクロ",
+          "price": 8404.0,
+          "pivot": 8284.0,
+          "stopPrice": 8004.0,
+          "targetPrice": 9124.0,
+          "changePct": 2.1,
+          "volRatio": 0.52,
+          "rsScore": 36.5,
+          "conditions": 8,
+          "contractions": [
+            10.2,
+            3.5,
+            3.4
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "5108",
+          "name": "ブリヂストン",
+          "price": 4356.0,
+          "pivot": 4421.0,
+          "stopPrice": 4246.0,
+          "targetPrice": 4946.0,
+          "changePct": 0.74,
+          "volRatio": 0.53,
+          "rsScore": 25.2,
+          "conditions": 8,
+          "contractions": [
+            4.5,
+            4.6,
+            4.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "9735",
+          "name": "セコム",
+          "price": 7617.0,
+          "pivot": 7905.0,
+          "stopPrice": 7418.0,
+          "targetPrice": 9366.0,
+          "changePct": 1.25,
+          "volRatio": 0.55,
+          "rsScore": 29.8,
+          "conditions": 8,
+          "contractions": [
+            4.4,
+            4.0,
+            6.2
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "4452",
+          "name": "花王",
+          "price": 4020.0,
+          "pivot": 4226.0,
+          "stopPrice": 4002.0,
+          "targetPrice": 4898.0,
+          "changePct": -0.1,
+          "volRatio": 0.59,
+          "rsScore": 28.6,
+          "conditions": 8,
+          "contractions": [
+            3.5,
+            4.3,
+            5.3
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "9432",
+          "name": "日本電信電話",
+          "price": 187.5,
+          "pivot": 178.6,
+          "stopPrice": 172.1,
+          "targetPrice": 198.1,
+          "changePct": 2.8,
+          "volRatio": 0.59,
+          "rsScore": 23.5,
+          "conditions": 8,
+          "contractions": [
+            3.8,
+            5.1,
+            3.6
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "9104",
+          "name": "商船三井",
+          "price": 2587.5,
+          "pivot": 2475.0,
+          "stopPrice": 2397.5,
+          "targetPrice": 2707.5,
+          "changePct": 4.88,
+          "volRatio": 0.62,
+          "rsScore": 58.0,
+          "conditions": 8,
+          "contractions": [
+            3.8,
+            9.0,
+            3.1
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "4901",
+          "name": "富士フイルムホールディングス",
+          "price": 4326.0,
+          "pivot": 4013.0,
+          "stopPrice": 3850.0,
+          "targetPrice": 4502.0,
+          "changePct": 0.91,
+          "volRatio": 0.63,
+          "rsScore": 28.3,
+          "conditions": 8,
+          "contractions": [
+            4.7,
+            3.2,
+            4.1
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "9101",
+          "name": "日本郵船",
+          "price": 7576.0,
+          "pivot": 7627.0,
+          "stopPrice": 7387.0,
+          "targetPrice": 8347.0,
+          "changePct": 3.8,
+          "volRatio": 0.83,
+          "rsScore": 47.0,
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            8.3,
+            3.1
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "8630",
+          "name": "SOMPOホールディングス",
+          "price": 7467.0,
+          "pivot": 7108.0,
+          "stopPrice": 6663.0,
+          "targetPrice": 8443.0,
+          "changePct": 2.06,
+          "volRatio": 0.9,
+          "rsScore": 32.9,
+          "conditions": 8,
+          "contractions": [
+            3.6,
+            7.7,
+            6.3
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "7267",
+          "name": "本田技研工業",
+          "price": 1928.0,
+          "pivot": 1966.0,
+          "stopPrice": 1849.5,
+          "targetPrice": 2315.5,
+          "changePct": 1.93,
+          "volRatio": 0.91,
+          "rsScore": 29.9,
+          "conditions": 8,
+          "contractions": [
+            5.4,
+            3.1,
+            5.9
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "5401",
+          "name": "日本製鉄",
+          "price": 735.8,
+          "pivot": 701.2,
+          "stopPrice": 664.0,
+          "targetPrice": 812.8,
+          "changePct": 1.49,
+          "volRatio": 0.98,
+          "rsScore": 22.6,
+          "conditions": 8,
+          "contractions": [
+            3.3,
+            3.3,
+            5.3
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "6702",
+          "name": "富士通",
+          "price": 4308.0,
+          "pivot": 4227.0,
+          "stopPrice": 4096.0,
+          "targetPrice": 4620.0,
+          "changePct": 2.62,
+          "volRatio": 0.45,
+          "rsScore": 13.8,
+          "conditions": 7,
+          "contractions": [
+            3.9,
+            3.4,
+            3.1
+          ],
+          "match": "NEAR"
         }
       ],
       "track": [],
@@ -752,8 +2345,8 @@
       "market": "US",
       "asOfDate": "2026-12-30",
       "source": "scan",
-      "note": "후보 132개 중 130개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 2개 · 당일 종가 반영",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "note": "후보 132개 중 130개 분석 · 충족 22종목 · 조회 불가 2개 · 당일 종가 반영",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 132,
       "qualifiedCount": 22,
       "picks": [
@@ -810,6 +2403,348 @@
             3.2
           ],
           "match": "PERFECT"
+        },
+        {
+          "ticker": "AJG",
+          "name": "Arthur J. Gallagher",
+          "price": 284.88,
+          "pivot": 281.79,
+          "stopPrice": 268.48,
+          "targetPrice": 321.72,
+          "changePct": -1.21,
+          "volRatio": 0.36,
+          "rsScore": 13.6,
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            8.1,
+            4.7
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "EMR",
+          "name": "Emerson",
+          "price": 162.81,
+          "pivot": 157.27,
+          "stopPrice": 150.17,
+          "targetPrice": 178.57,
+          "changePct": -1.3,
+          "volRatio": 0.42,
+          "rsScore": 20.3,
+          "conditions": 8,
+          "contractions": [
+            11.4,
+            4.7,
+            4.5
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PSX",
+          "name": "Phillips 66",
+          "price": 260.14,
+          "pivot": 241.89,
+          "stopPrice": 234.14,
+          "targetPrice": 265.14,
+          "changePct": -0.65,
+          "volRatio": 0.43,
+          "rsScore": 80.6,
+          "conditions": 8,
+          "contractions": [
+            8.6,
+            5.5,
+            3.2
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "TMO",
+          "name": "Thermo Fisher",
+          "price": 724.79,
+          "pivot": 726.15,
+          "stopPrice": 700.43,
+          "targetPrice": 803.31,
+          "changePct": -0.67,
+          "volRatio": 0.44,
+          "rsScore": 31.5,
+          "conditions": 8,
+          "contractions": [
+            6.4,
+            6.3,
+            3.5
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms",
+          "price": 705.19,
+          "pivot": 744.64,
+          "stopPrice": 699.2,
+          "targetPrice": 880.96,
+          "changePct": -2.34,
+          "volRatio": 0.44,
+          "rsScore": 10.1,
+          "conditions": 8,
+          "contractions": [
+            5.0,
+            3.5,
+            6.1
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon",
+          "price": 271.84,
+          "pivot": 259.52,
+          "stopPrice": 245.56,
+          "targetPrice": 301.4,
+          "changePct": -0.78,
+          "volRatio": 0.44,
+          "rsScore": 15.7,
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            4.7,
+            5.4
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "CTAS",
+          "name": "Cintas",
+          "price": 228.95,
+          "pivot": 225.81,
+          "stopPrice": 213.87,
+          "targetPrice": 261.63,
+          "changePct": -1.24,
+          "volRatio": 0.46,
+          "rsScore": 25.6,
+          "conditions": 8,
+          "contractions": [
+            6.0,
+            6.3,
+            5.3
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "DHR",
+          "name": "Danaher",
+          "price": 237.23,
+          "pivot": 229.92,
+          "stopPrice": 220.2,
+          "targetPrice": 259.08,
+          "changePct": -1.02,
+          "volRatio": 0.46,
+          "rsScore": 11.2,
+          "conditions": 8,
+          "contractions": [
+            4.0,
+            6.3,
+            4.2
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "V",
+          "name": "Visa",
+          "price": 443.11,
+          "pivot": 428.99,
+          "stopPrice": 412.56,
+          "targetPrice": 478.28,
+          "changePct": -0.85,
+          "volRatio": 0.47,
+          "rsScore": 26.3,
+          "conditions": 8,
+          "contractions": [
+            3.1,
+            5.7,
+            3.8
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "COP",
+          "name": "ConocoPhillips",
+          "price": 138.39,
+          "pivot": 129.58,
+          "stopPrice": 122.0,
+          "targetPrice": 152.32,
+          "changePct": -0.84,
+          "volRatio": 0.5,
+          "rsScore": 42.3,
+          "conditions": 8,
+          "contractions": [
+            4.3,
+            12.3,
+            5.8
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "AMGN",
+          "name": "Amgen",
+          "price": 472.89,
+          "pivot": 488.53,
+          "stopPrice": 459.44,
+          "targetPrice": 575.8,
+          "changePct": -0.78,
+          "volRatio": 0.51,
+          "rsScore": 39.0,
+          "conditions": 8,
+          "contractions": [
+            5.1,
+            3.4,
+            6.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "MA",
+          "name": "Mastercard",
+          "price": 676.52,
+          "pivot": 682.16,
+          "stopPrice": 631.25,
+          "targetPrice": 834.89,
+          "changePct": -0.97,
+          "volRatio": 0.51,
+          "rsScore": 22.9,
+          "conditions": 8,
+          "contractions": [
+            6.6,
+            3.6,
+            7.5
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "price": 272.1,
+          "pivot": 280.66,
+          "stopPrice": 269.85,
+          "targetPrice": 313.09,
+          "changePct": 3.41,
+          "volRatio": 0.55,
+          "rsScore": 95.7,
+          "conditions": 8,
+          "contractions": [
+            5.0,
+            3.8,
+            3.9
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "DIS",
+          "name": "Disney",
+          "price": 134.86,
+          "pivot": 134.39,
+          "stopPrice": 124.31,
+          "targetPrice": 164.63,
+          "changePct": -0.47,
+          "volRatio": 0.61,
+          "rsScore": 27.5,
+          "conditions": 8,
+          "contractions": [
+            4.8,
+            4.2,
+            8.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "ALL",
+          "name": "Allstate",
+          "price": 263.38,
+          "pivot": 259.23,
+          "stopPrice": 243.8,
+          "targetPrice": 305.52,
+          "changePct": -0.51,
+          "volRatio": 0.61,
+          "rsScore": 19.3,
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            9.4,
+            6.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks",
+          "price": 522.92,
+          "pivot": 535.85,
+          "stopPrice": 516.09,
+          "targetPrice": 595.13,
+          "changePct": 3.0,
+          "volRatio": 0.62,
+          "rsScore": 129.7,
+          "conditions": 8,
+          "contractions": [
+            3.2,
+            4.8,
+            3.7
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "price": 212.92,
+          "pivot": 216.19,
+          "stopPrice": 208.2,
+          "targetPrice": 240.16,
+          "changePct": 2.11,
+          "volRatio": 0.64,
+          "rsScore": 39.6,
+          "conditions": 8,
+          "contractions": [
+            4.3,
+            3.1,
+            3.7
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "NXPI",
+          "name": "NXP Semiconductors",
+          "price": 266.3,
+          "pivot": 273.24,
+          "stopPrice": 264.56,
+          "targetPrice": 299.28,
+          "changePct": -1.06,
+          "volRatio": 0.38,
+          "rsScore": 11.8,
+          "conditions": 7,
+          "contractions": [
+            6.6,
+            3.9,
+            3.2
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "MPC",
+          "name": "Marathon Petroleum",
+          "price": 376.13,
+          "pivot": 377.75,
+          "stopPrice": 365.71,
+          "targetPrice": 413.87,
+          "changePct": -0.12,
+          "volRatio": 0.45,
+          "rsScore": 95.6,
+          "conditions": 7,
+          "contractions": [
+            6.7,
+            4.9,
+            3.2
+          ],
+          "match": "NEAR"
         }
       ],
       "track": [],
@@ -820,8 +2755,8 @@
       "market": "TW",
       "asOfDate": "2026-12-30",
       "source": "scan",
-      "note": "후보 65개 중 64개 분석 · 충족 8종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "note": "후보 65개 중 64개 분석 · 충족 8종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 65,
       "qualifiedCount": 8,
       "picks": [
@@ -878,6 +2813,96 @@
             4.0
           ],
           "match": "PERFECT"
+        },
+        {
+          "ticker": "2618",
+          "name": "長榮航空",
+          "price": 47.5,
+          "pivot": 46.65,
+          "stopPrice": 45.2,
+          "targetPrice": 51.0,
+          "changePct": 3.26,
+          "volRatio": 0.81,
+          "rsScore": 21.3,
+          "conditions": 8,
+          "contractions": [
+            9.1,
+            6.4,
+            3.1
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "2412",
+          "name": "中華電信",
+          "price": 175.0,
+          "pivot": 174.5,
+          "stopPrice": 167.5,
+          "targetPrice": 195.5,
+          "changePct": 1.74,
+          "volRatio": 0.5,
+          "rsScore": 29.8,
+          "conditions": 8,
+          "contractions": [
+            3.0,
+            3.2,
+            4.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "2609",
+          "name": "陽明海運",
+          "price": 62.5,
+          "pivot": 61.2,
+          "stopPrice": 58.9,
+          "targetPrice": 68.1,
+          "changePct": 2.46,
+          "volRatio": 0.6,
+          "rsScore": 16.0,
+          "conditions": 8,
+          "contractions": [
+            6.5,
+            6.1,
+            3.8
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "2395",
+          "name": "研華",
+          "price": 805.0,
+          "pivot": 855.0,
+          "stopPrice": 798.0,
+          "targetPrice": 1026.0,
+          "changePct": -3.94,
+          "volRatio": 1.23,
+          "rsScore": 135.9,
+          "conditions": 8,
+          "contractions": [
+            8.2,
+            6.3,
+            6.7
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "2379",
+          "name": "瑞昱",
+          "price": 917.0,
+          "pivot": 928.0,
+          "stopPrice": 858.4,
+          "targetPrice": 1136.8,
+          "changePct": 0.77,
+          "volRatio": 2.28,
+          "rsScore": 59.4,
+          "conditions": 8,
+          "contractions": [
+            6.9,
+            5.8,
+            7.8
+          ],
+          "match": "NEAR"
         }
       ],
       "track": [],
@@ -957,7 +2982,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 58개 중 58개 분석 · 충족 1종목뿐 — 억지로 채우지 않음 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 58,
       "qualifiedCount": 1,
       "picks": [
@@ -989,7 +3014,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 63개 중 56개 분석 · 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 63,
       "qualifiedCount": 2,
       "picks": [
@@ -1323,8 +3348,8 @@
       "market": "BR",
       "asOfDate": "2026-12-29",
       "source": "scan",
-      "note": "후보 67개 중 55개 분석 · 충족 4종목 중 상위 3종목 · 조회 불가 12개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "note": "후보 67개 중 55개 분석 · 충족 4종목 · 조회 불가 12개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 67,
       "qualifiedCount": 4,
       "picks": [
@@ -1381,6 +3406,24 @@
             3.8
           ],
           "match": "NEAR"
+        },
+        {
+          "ticker": "GOAU4",
+          "name": "Gerdau Metalúrgica",
+          "price": 11.59,
+          "pivot": 11.6,
+          "stopPrice": 11.25,
+          "targetPrice": 12.65,
+          "changePct": 2.75,
+          "volRatio": 0.48,
+          "rsScore": 26.1,
+          "conditions": 8,
+          "contractions": [
+            6.4,
+            3.0,
+            3.0
+          ],
+          "match": "NEAR"
         }
       ],
       "track": [],
@@ -1391,8 +3434,8 @@
       "market": "DE",
       "asOfDate": "2026-12-29",
       "source": "scan",
-      "note": "후보 50개 중 49개 분석 · 충족 13종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "note": "후보 50개 중 49개 분석 · 충족 13종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 50,
       "qualifiedCount": 13,
       "picks": [
@@ -1449,6 +3492,186 @@
             3.6
           ],
           "match": "NEAR"
+        },
+        {
+          "ticker": "SRT3",
+          "name": "Sartorius",
+          "price": 303.8,
+          "pivot": 303.0,
+          "stopPrice": 293.2,
+          "targetPrice": 332.4,
+          "changePct": -0.03,
+          "volRatio": 0.44,
+          "rsScore": 26.1,
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            8.1,
+            3.2
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "G1A",
+          "name": "GEA Group",
+          "price": 72.2,
+          "pivot": 71.7,
+          "stopPrice": 69.2,
+          "targetPrice": 79.2,
+          "changePct": -0.69,
+          "volRatio": 0.55,
+          "rsScore": 22.1,
+          "conditions": 8,
+          "contractions": [
+            3.9,
+            4.4,
+            3.5
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SY1",
+          "name": "Symrise",
+          "price": 99.34,
+          "pivot": 100.3,
+          "stopPrice": 96.3,
+          "targetPrice": 112.3,
+          "changePct": -0.12,
+          "volRatio": 0.6,
+          "rsScore": 31.0,
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            4.5,
+            4.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "MUV2",
+          "name": "Munich Re",
+          "price": 598.4,
+          "pivot": 591.4,
+          "stopPrice": 567.8,
+          "targetPrice": 662.2,
+          "changePct": -0.23,
+          "volRatio": 0.6,
+          "rsScore": 14.4,
+          "conditions": 8,
+          "contractions": [
+            4.0,
+            6.2,
+            4.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "MRK",
+          "name": "Merck KGaA",
+          "price": 154.8,
+          "pivot": 159.8,
+          "stopPrice": 148.95,
+          "targetPrice": 192.35,
+          "changePct": -1.05,
+          "volRatio": 0.64,
+          "rsScore": 18.6,
+          "conditions": 8,
+          "contractions": [
+            7.8,
+            4.5,
+            6.8
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "HEN3",
+          "name": "Henkel",
+          "price": 86.06,
+          "pivot": 90.96,
+          "stopPrice": 85.32,
+          "targetPrice": 107.88,
+          "changePct": -1.13,
+          "volRatio": 0.68,
+          "rsScore": 19.8,
+          "conditions": 8,
+          "contractions": [
+            4.8,
+            4.7,
+            6.2
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "ALV",
+          "name": "Allianz",
+          "price": 485.5,
+          "pivot": 474.4,
+          "stopPrice": 446.2,
+          "targetPrice": 559.0,
+          "changePct": -0.1,
+          "volRatio": 0.73,
+          "rsScore": 21.6,
+          "conditions": 8,
+          "contractions": [
+            5.0,
+            6.0,
+            5.9
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "FRE",
+          "name": "Fresenius",
+          "price": 51.9,
+          "pivot": 53.45,
+          "stopPrice": 49.44,
+          "targetPrice": 65.48,
+          "changePct": -0.75,
+          "volRatio": 0.76,
+          "rsScore": 14.5,
+          "conditions": 8,
+          "contractions": [
+            7.6,
+            5.4,
+            7.8
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SHL",
+          "name": "Siemens Healthineers",
+          "price": 46.08,
+          "pivot": 45.2,
+          "stopPrice": 42.73,
+          "targetPrice": 52.61,
+          "changePct": -0.48,
+          "volRatio": 0.83,
+          "rsScore": 15.4,
+          "conditions": 8,
+          "contractions": [
+            4.8,
+            3.9,
+            5.5
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "AIR",
+          "name": "Airbus",
+          "price": 209.05,
+          "pivot": 204.45,
+          "stopPrice": 193.1,
+          "targetPrice": 238.5,
+          "changePct": -0.21,
+          "volRatio": 0.97,
+          "rsScore": 2.5,
+          "conditions": 8,
+          "contractions": [
+            4.1,
+            3.4,
+            5.6
+          ],
+          "match": "NEAR"
         }
       ],
       "track": [],
@@ -1459,8 +3682,8 @@
       "market": "FR",
       "asOfDate": "2026-12-29",
       "source": "scan",
-      "note": "후보 46개 중 45개 분석 · 충족 9종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T13:25:19+09:00",
+      "note": "후보 46개 중 45개 분석 · 충족 9종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T13:55:45+09:00",
       "candidatesCount": 46,
       "qualifiedCount": 9,
       "picks": [
@@ -1515,6 +3738,114 @@
             5.0,
             4.0,
             4.5
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SAN",
+          "name": "Sanofi",
+          "price": 100.5,
+          "pivot": 99.55,
+          "stopPrice": 95.84,
+          "targetPrice": 110.68,
+          "changePct": -0.18,
+          "volRatio": 0.43,
+          "rsScore": 27.3,
+          "conditions": 8,
+          "contractions": [
+            8.2,
+            3.6,
+            3.7
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "AIR",
+          "name": "Airbus",
+          "price": 208.95,
+          "pivot": 207.3,
+          "stopPrice": 200.6,
+          "targetPrice": 227.4,
+          "changePct": -0.21,
+          "volRatio": 0.47,
+          "rsScore": 0.8,
+          "conditions": 8,
+          "contractions": [
+            3.7,
+            5.6,
+            3.2
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SCR",
+          "name": "SCOR",
+          "price": 39.64,
+          "pivot": 38.32,
+          "stopPrice": 36.68,
+          "targetPrice": 43.24,
+          "changePct": 0.41,
+          "volRatio": 0.52,
+          "rsScore": 34.4,
+          "conditions": 8,
+          "contractions": [
+            5.1,
+            3.7,
+            4.3
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "CS",
+          "name": "AXA",
+          "price": 48.96,
+          "pivot": 47.94,
+          "stopPrice": 45.61,
+          "targetPrice": 54.93,
+          "changePct": 0.12,
+          "volRatio": 0.53,
+          "rsScore": 16.8,
+          "conditions": 8,
+          "contractions": [
+            4.1,
+            5.3,
+            4.9
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SW",
+          "name": "Sodexo",
+          "price": 62.55,
+          "pivot": 65.45,
+          "stopPrice": 60.65,
+          "targetPrice": 79.85,
+          "changePct": 0.08,
+          "volRatio": 0.66,
+          "rsScore": 33.1,
+          "conditions": 8,
+          "contractions": [
+            3.5,
+            6.0,
+            7.3
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "TTE",
+          "name": "TotalEnergies",
+          "price": 80.49,
+          "pivot": 76.43,
+          "stopPrice": 72.94,
+          "targetPrice": 86.9,
+          "changePct": 1.04,
+          "volRatio": 0.55,
+          "rsScore": 34.7,
+          "conditions": 7,
+          "contractions": [
+            8.8,
+            6.3,
+            4.6
           ],
           "match": "NEAR"
         }
