@@ -93,6 +93,9 @@
     <string name="disclaimer_line">⚠️ Avertissement · À titre indicatif uniquement. Les décisions d\'investissement et les risques vous appartiennent.</string>
     <string name="empty_filter">Aucune action pour ce filtre.</string>
     <string name="filter_all">Tous</string>
+    <string name="pick_count_label">Afficher</string>
+    <string name="count_all">Tous</string>
+    <string name="pick_count_summary">Total %1$d conformes · affichage du top %2$d</string>
     <string name="live_badge_close">Clôture du jour</string>
     <string name="live_badge_open">En séance</string>
     <string name="live_basis_close_fmt">Date de cotation %1$s · clôture du jour</string>

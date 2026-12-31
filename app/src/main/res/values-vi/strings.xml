@@ -93,6 +93,9 @@
     <string name="disclaimer_line">⚠️ Cảnh báo · Chỉ để tham khảo. Mọi quyết định và rủi ro đầu tư là của bạn.</string>
     <string name="empty_filter">Không có mã nào khớp bộ lọc.</string>
     <string name="filter_all">Tất cả</string>
+    <string name="pick_count_label">Hiển thị</string>
+    <string name="count_all">Tất cả</string>
+    <string name="pick_count_summary">Tổng %1$d đạt · hiển thị top %2$d</string>
     <string name="live_badge_close">Giá đóng cửa hôm nay</string>
     <string name="live_badge_open">Trong phiên</string>
     <string name="live_basis_close_fmt">Ngày giá %1$s · đóng cửa hôm nay</string>

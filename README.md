@@ -4,7 +4,7 @@
 공개 시장 데이터를 실제로 조회해 계산한 참고용 도구이며, 투자 판단과 책임은 본인에게 있습니다.
 
 - 앱 이름: **VCP돌파 투자노트** (기본 영어: VCP Breakout Note, 日本語: VCPブレイクアウト・ノート)
-- 패키지: `com.jootaanim.vcpnote` · 버전 `1.0.0` (versionCode 1) · minSdk 26 / targetSdk 36
+- 패키지: `com.jootaanim.vcpnote` · 버전 `1.0.1` (versionCode 2) · minSdk 26 / targetSdk 36
 - 웹: https://jootaanim.github.io/vcp-note/ · [문의](https://jootaanim.github.io/vcp-note/contact.html) · [개인정보처리방침](https://jootaanim.github.io/vcp-note/privacy-policy.html)
 - 문의: 운영자 `psdus` · psdus0331@gmail.com
 - 무료 + Google AdMob 배너 광고 전용 (인앱 결제 0건). AdMob 실제 앱 ID(`ca-app-pub-4656291081553950~5304369239`)와 배너 광고 단위 `banner_main`(`ca-app-pub-4656291081553950/8804630546`)을 사용합니다.
@@ -13,7 +13,7 @@
 
 | 탭 | 내용 |
 |---|---|
-| 종목 (오늘의 돌파 후보) | 10개 시장(한국·일본·미국·대만·브라질·독일·프랑스·스페인·인도네시아·베트남) 선택 칩, 기기 언어에 맞는 시장 자동 선택, 필터(전체/VCP 완벽 충족/관심 관찰), 종목 카드(8대 조건 `n/8` 배지 · VCP 수축 파동 폭 `18.4% → 9.2% → 4.6%` · 거래량 수축비 · 피봇 돌파가와 `돌파까지 +x%` · 손절가와 손절폭 · 3R 목표가) → 나라별 증권 사이트 바로가기, `계산기에 넣기`(피봇·손절가 채움), 티커 검색, 기준일 카드의 **`↻ 갱신`** 버튼(① 매일 자동 스캔된 `picks.json`으로 시장별 후보·기준일 통째로 교체 ② 공개 시세로 최신 가격·등락·거래량 수축비·8대 조건·수축 파동·피봇·손절·목표 재평가), `당일 종가 기준` / `직전 확정 종가 기준` 배지, 이전 데이터(stale) 배지, 선정 사유 |
+| 종목 (오늘의 돌파 후보) | 10개 시장(한국·일본·미국·대만·브라질·독일·프랑스·스페인·인도네시아·베트남) 선택 칩, 기기 언어에 맞는 시장 자동 선택, **표시 개수 선택 칩(3 / 5 / 10 / 전체, 기본 5개 — 재시작 후에도 유지, 충족 종목이 적으면 있는 만큼만 표시, `총 M개 충족 · 상위 N개 표시` 안내)**, 필터(전체/VCP 완벽 충족/관심 관찰), 종목 카드(8대 조건 `n/8` 배지 · VCP 수축 파동 폭 `18.4% → 9.2% → 4.6%` · 거래량 수축비 · 피봇 돌파가와 `돌파까지 +x%` · 손절가와 손절폭 · 3R 목표가) → 나라별 증권 사이트 바로가기, `계산기에 넣기`(피봇·손절가 채움), 티커 검색, 기준일 카드의 **`↻ 갱신`** 버튼(① 매일 자동 스캔된 `picks.json`으로 시장별 후보·기준일 통째로 교체 ② 공개 시세로 최신 가격·등락·거래량 수축비·8대 조건·수축 파동·피봇·손절·목표 재평가), `당일 종가 기준` / `직전 확정 종가 기준` 배지, 이전 데이터(stale) 배지, 선정 사유 |
 | 백테스트 (과거 회차) | **회차 칩(1회차·2회차…, 가로 스크롤)** 으로 과거 회차와 최신 회차를 골라 각 회차의 일별 수익률·통계·차트·일별 표를 보여 줌. 원금 입력, 동일비중 포트폴리오 수익률·평가손익·MFE/MAE, 상태 배지(`보유 중`·`+1R 도달`·`+3R 목표 도달`·`손절 도달`), Canvas 차트, 수동 일별 가격 추가/수정/삭제, 상단 **`↻ 갱신`** 버튼(최신 추천 + 모든 과거 회차 종목의 오늘 시세를 조회해 선택한 회차의 오늘 기준 수익률에 반영) |
 | 원칙 | 매수 전 8항목 인터랙티브 체크리스트(진행률·초기화), A. 8대 추세 조건(Stage 2), B. VCP 3단계 수축 원칙, C. 손절·리스크 관리 원칙, 요약 안내 |
 | 계산기 | 총 계좌·1회 허용 손실 %(기본 1%)·진입가·손절가·저항대(선택) → 최대 허용 손실액, 손절폭, 권장 수량, 투입금(%), 1R(본전)·2R·3R 목표가, 예상 수익금, 저항대 절반 익절 안내 |
@@ -105,8 +105,8 @@ tools/               scan.py · test_scan.py · gen_builtin.py · gen_strings.py
 
 ## 산출물
 
-- `downloads/vcp-note-v1.0.0.apk` / `.aab` (릴리스 서명, Google Drive `apps` 폴더 업로드·재다운로드 MD5 일치)
-- 스토어 자료: `downloads/vcp-note-store-v1.0.0/` (`icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/01_stocks.png` · `02_backtest.png` · `03_calculator.png` · `04_principles.png`, `playstore_listings_10lang.json/.md`, `NOTES.md`)
+- `downloads/vcp-note-v1.0.1.apk` / `.aab` (릴리스 서명, Google Drive `apps` 폴더 업로드·재다운로드 MD5 일치)
+- 스토어 자료: `downloads/vcp-note-store-v1.0.0/` (`icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/01_stocks.png` · `02_backtest.png` · `03_calculator.png` · `04_principles.png`, `playstore_listings_10lang.json/.md`, `NOTES.md`) · `downloads/vcp-note-store-v1.0.1/screenshots/` (`01_top5_default.png` · `02_count_selector.png`)
 - 키스토어(로컬 전용): `downloads/vcp-note-keystore/` (`vcp-note-upload.jks`, `keystore.properties`, `upload_certificate.pem`, `README.txt`)
 
 ## 고지

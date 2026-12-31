@@ -93,6 +93,9 @@
     <string name="disclaimer_line">⚠️ 投資警語 · 僅供參考。投資判斷與風險請自行承擔。</string>
     <string name="empty_filter">沒有符合此篩選條件的個股。</string>
     <string name="filter_all">全部</string>
+    <string name="pick_count_label">顯示數量</string>
+    <string name="count_all">全部</string>
+    <string name="pick_count_summary">共 %1$d 檔符合 · 顯示前 %2$d 檔</string>
     <string name="live_badge_close">當日收盤</string>
     <string name="live_badge_open">盤中行情</string>
     <string name="live_basis_close_fmt">行情基準日 %1$s · 當日收盤</string>

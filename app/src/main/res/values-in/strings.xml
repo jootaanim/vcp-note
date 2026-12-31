@@ -93,6 +93,9 @@
     <string name="disclaimer_line">⚠️ Peringatan · Hanya sebagai referensi. Keputusan dan risiko investasi sepenuhnya milik Anda.</string>
     <string name="empty_filter">Tidak ada saham untuk filter ini.</string>
     <string name="filter_all">Semua</string>
+    <string name="pick_count_label">Tampilkan</string>
+    <string name="count_all">Semua</string>
+    <string name="pick_count_summary">Total %1$d memenuhi · menampilkan %2$d teratas</string>
     <string name="live_badge_close">Penutupan hari ini</string>
     <string name="live_badge_open">Sesi berjalan</string>
     <string name="live_basis_close_fmt">Tanggal kuotasi %1$s · penutupan hari ini</string>

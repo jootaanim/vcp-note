@@ -25,7 +25,9 @@ VCP(변동성 축소 패턴)로 걸러 `docs/picks.json`에 저장한다.
 - VCP: 최근 65거래일 지그재그 스윙에서 최근 2~3개 수축 파동의 고점→저점 폭이 갈수록 좁아지고
   (최종 수축 ≤ 12%), 거래량 수축비(최근 5일 평균 ÷ 직전 50일 평균) ≤ 0.85, 종가가 피봇 −10%~+3% 안.
 - 손절가는 마지막 수축 저점(최대 −7.5% 로 제한), 목표가는 피봇 + 3R.
-- 조건을 충족하는 종목이 3개 미만이면 억지로 채우지 않고 실제 개수 + 사유(note)만 저장한다.
+- 조건을 충족하는 종목은 우선순위(_tie) 순으로 최대 MAX_STORED_PICKS(30)개까지 저장한다.
+  충족 종목이 3개 미만이면 억지로 채우지 않고 실제 개수 + 사유(note)만 저장하며,
+  앱의 종목 탭은 저장분 중 상위 5개를 기본 표시하고 3/5/10/전체로 개수를 고를 수 있다.
 - 한 시장이 실패해도 나머지 시장은 갱신하고, 실패한 시장은 기존 picks.json의
   이전 정상 데이터를 유지(stale: true, lastError 기록)한다.
 
@@ -82,6 +84,7 @@ NEAR_PIVOT_HIGH = 1.03 # 피봇 대비 허용 진입 거리(위)
 MAX_STOP_PCT = 7.5     # 손절가 최대 폭(%)
 TARGET_R = 3.0         # 목표가 R 배수
 CONDITION_COUNT = 8
+MAX_STORED_PICKS = 30  # 시장별로 저장하는 최대 추천 종목 수 (앱에서 3/5/10/전체 표시 개수 선택)
 
 # 누적 히스토리(history): 새 추천이 나와도 이전 회차를 지우지 않고 계속 백테스팅한다.
 HISTORY_MAX_ROUNDS_PER_MARKET = 15   # 시장별로 보존하는 최근 회차 수(오래된 것부터 정리)
@@ -837,6 +840,25 @@ def carry_stale(prev_market: dict, error: str, now_iso: str) -> dict:
     return entry
 
 
+def build_scan_note(total: int, analyzed: int, qcount: int, stored: int, lagging: int = 0,
+                    unavailable: int = 0, as_of_basis: str | None = None) -> str:
+    """시장별 스캔 요약(note) — 실제 충족 수(qcount)와 저장 수(stored)를 그대로 반영한다."""
+    if qcount == 0:
+        note = f"후보 {total}개 중 {analyzed}개 분석 · 8대 추세 조건·VCP 충족 종목 없음 — 억지로 채우지 않음"
+    elif qcount < 3:
+        note = f"후보 {total}개 중 {analyzed}개 분석 · 충족 {qcount}종목뿐 — 억지로 채우지 않음"
+    elif stored < qcount:
+        note = f"후보 {total}개 중 {analyzed}개 분석 · 충족 {qcount}종목 중 상위 {stored}종목"
+    else:
+        note = f"후보 {total}개 중 {analyzed}개 분석 · 충족 {qcount}종목"
+    if lagging > 0:
+        note += f" · 최신 거래일 이전 종목 {lagging}개 제외"
+    if unavailable:
+        note += f" · 조회 불가 {unavailable}개"
+    note += " · 당일 종가 반영" if as_of_basis == "today_close" else " · 직전 확정 종가 기준"
+    return note
+
+
 def scan_market(market: str, candidates: list, args, now: dt.datetime, chart_cache: dict | None = None):
     t0 = time.time()
     results = [None] * len(candidates)
@@ -946,24 +968,12 @@ def scan_market(market: str, candidates: list, args, now: dt.datetime, chart_cac
 
     qualified.sort(key=lambda p: p["_tie"], reverse=True)
     qcount = len(qualified)
-    top = qualified[:3]
+    top = qualified[:MAX_STORED_PICKS]
     for p in top:
         p.pop("_tie", None)
 
     analyzed = len(on_date)
-    if qcount == 0:
-        note = f"후보 {total}개 중 {analyzed}개 분석 · 8대 추세 조건·VCP 충족 종목 없음 — 억지로 채우지 않음"
-    elif qcount < 3:
-        note = f"후보 {total}개 중 {analyzed}개 분석 · 충족 {qcount}종목뿐 — 억지로 채우지 않음"
-    elif qcount > 3:
-        note = f"후보 {total}개 중 {analyzed}개 분석 · 충족 {qcount}종목 중 상위 3종목"
-    else:
-        note = f"후보 {total}개 중 {analyzed}개 분석 · 충족 3종목"
-    if lagging > 0:
-        note += f" · 최신 거래일 이전 종목 {lagging}개 제외"
-    if unavailable:
-        note += f" · 조회 불가 {len(unavailable)}개"
-    note += " · 당일 종가 반영" if as_of_basis == "today_close" else " · 직전 확정 종가 기준"
+    note = build_scan_note(total, analyzed, qcount, len(top), lagging, len(unavailable), as_of_basis)
 
     now_iso = now.astimezone(KST).isoformat(timespec="seconds")
     entry = {

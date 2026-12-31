@@ -26,6 +26,28 @@ enum class Market(val id: String) {
 enum class MatchLevel { PERFECT, NEAR }
 
 /**
+ * 종목 탭 표시 개수 선택 — 3 / 5 / 10 / 전체(저장된 충족 종목 전부).
+ * 기본값은 5개(FIVE). SharedPreferences 에 key 문자열로 저장한다.
+ */
+enum class PickCount(val key: String, val limit: Int?) {
+    THREE("3", 3),
+    FIVE("5", 5),
+    TEN("10", 10),
+    ALL("all", null);
+
+    companion object {
+        val DEFAULT = FIVE
+        fun fromKey(key: String?): PickCount? = entries.firstOrNull { it.key == key }
+    }
+}
+
+/** 충족 종목 목록을 표시 개수에 맞게 자른다 — N개 이하면 있는 만큼만, N개 초과면 상위 N개만. */
+fun picksForDisplay(picks: List<StockPick>, count: PickCount): List<StockPick> {
+    val limit = count.limit ?: return picks
+    return if (picks.size <= limit) picks else picks.take(limit)
+}
+
+/**
  * 추세 조건(8개) + VCP(변동성 축소 패턴)로 실제 시세를 걸러 뽑은 종목 1개.
  *
  * - entry  : 기준일 종가 (백테스트 기준가)

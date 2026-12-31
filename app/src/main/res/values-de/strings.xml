@@ -93,6 +93,9 @@
     <string name="disclaimer_line">⚠️ Hinweis · Nur zur Information. Anlageentscheidungen und Risiken liegen bei Ihnen.</string>
     <string name="empty_filter">Keine Aktien für diesen Filter.</string>
     <string name="filter_all">Alle</string>
+    <string name="pick_count_label">Anzeigen</string>
+    <string name="count_all">Alle</string>
+    <string name="pick_count_summary">Insgesamt %1$d erfüllt · Top %2$d angezeigt</string>
     <string name="live_badge_close">Heutiger Schlusskurs</string>
     <string name="live_badge_open">Im Handel</string>
     <string name="live_basis_close_fmt">Kursdatum %1$s · heutiger Schlusskurs</string>

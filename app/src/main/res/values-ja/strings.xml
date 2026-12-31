@@ -93,6 +93,9 @@
     <string name="disclaimer_line">⚠️ 投資注意・参考用としてご利用ください。投資判断と責任はご自身のものです。</string>
     <string name="empty_filter">該当する銘柄はありません。</string>
     <string name="filter_all">すべて</string>
+    <string name="pick_count_label">表示件数</string>
+    <string name="count_all">すべて</string>
+    <string name="pick_count_summary">合計 %1$d件該当 · 上位 %2$d件表示</string>
     <string name="live_badge_close">本日終値</string>
     <string name="live_badge_open">寄り付き中</string>
     <string name="live_basis_close_fmt">相場基準日 %1$s · 本日終値</string>

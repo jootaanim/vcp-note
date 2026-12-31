@@ -9,6 +9,7 @@ import datetime as dt
 import importlib.util
 import json
 import tempfile
+import types
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -65,6 +66,23 @@ def mkpick(ticker, price=100.0, pivot=105.0, stop=97.0, target=129.0, **kw):
          "rsScore": 20.0, "stopPrice": stop, "targetPrice": target, "reason": "사유"}
     p.update(kw)
     return p
+
+
+def fake_analysis(rs=10.0, passed=8, match="PERFECT", close=100.0, pivot=105.0, stop=100.0):
+    """스캐너 scan_market 테스트용 — 8/8 조건·VCP 충족 분석 결과 1개."""
+    return {
+        "qualifies": True, "match": match, "close": close, "changePct": 1.0,
+        "ma50": 90.0, "ma150": 85.0, "ma200": 80.0, "high52": 110.0, "low52": 60.0,
+        "r6m": 10.0, "r12m": 20.0, "rsScore": rs,
+        "conditions": [True] * 8, "passed": passed,
+        "contractions": [10.0, 6.0, 4.0], "pivot": pivot, "lastLow": stop,
+        "dryUp": 0.55, "contracting": True, "vcpOk": True, "nearPivot": True,
+        "stop": stop, "target": pivot + 3.0 * (pivot - stop), "lastDate": "2026-12-31",
+    }
+
+
+def scan_args():
+    return types.SimpleNamespace(workers=1, delay=0.0, lag_retry_delay=0.0, timeout=1.0, retries=0)
 
 
 class AnalyzeTest(unittest.TestCase):
@@ -208,6 +226,68 @@ class HistoryTest(unittest.TestCase):
         tr2 = scan.build_track(picks, "2026-12-31", charts, "KR", tr)
         # 이전 track 은 보존
         self.assertEqual(len(tr2), 1)
+
+
+class StoredPicksLimitTest(unittest.TestCase):
+
+    def _run_scan(self, n):
+        candidates = [{"code": f"{100000 + i}", "name": f"종목{i}"} for i in range(n)]
+
+        def fake_fetch(market, code, args, idx, now):
+            i = int(code) - 100000
+            chart = {"name": f"종목{i}", "session": "closed", "localToday": "2026-12-31"}
+            return ("ok", chart, fake_analysis(rs=float(i)))
+
+        with mock.patch.object(scan, "fetch_symbol", side_effect=fake_fetch):
+            return scan.scan_market("KR", candidates, scan_args(),
+                                    dt.datetime(2026, 12, 31, 16, 0, tzinfo=scan.KST))
+
+    def test_scan_market_stores_up_to_30_sorted_by_priority(self):
+        self.assertEqual(scan.MAX_STORED_PICKS, 30)
+        res = self._run_scan(35)
+        self.assertTrue(res["ok"])
+        entry = res["entry"]
+        self.assertEqual(entry["qualifiedCount"], 35)
+        self.assertEqual(len(entry["picks"]), 30)
+        # 우선순위(_tie) 내림차순 — 가장 높은 rsScore(34)부터 30개(5까지) 저장
+        self.assertEqual(entry["picks"][0]["ticker"], "100034")
+        self.assertEqual(entry["picks"][-1]["ticker"], "100005")
+        rs = [p["rsScore"] for p in entry["picks"]]
+        self.assertEqual(rs, sorted(rs, reverse=True))
+        self.assertIn("충족 35종목 중 상위 30종목", entry["note"])
+        self.assertNotIn("상위 3종목", entry["note"])
+        # history 에도 같은 top 30개가 그대로 들어간다
+        history = []
+        self.assertTrue(scan.upsert_scan_history(history, "KR", entry))
+        self.assertEqual(len(history[0]["picks"]), 30)
+        self.assertEqual(history[0]["picks"][0]["ticker"], "100034")
+
+    def test_scan_market_keeps_all_when_4_or_fewer_qualified(self):
+        for n in (1, 2, 4):
+            res = self._run_scan(n)
+            entry = res["entry"]
+            self.assertEqual(entry["qualifiedCount"], n)
+            self.assertEqual(len(entry["picks"]), n)
+            self.assertEqual([p["ticker"] for p in entry["picks"]],
+                             [f"{100000 + i}" for i in range(n - 1, -1, -1)])
+            if n < 3:
+                self.assertIn(f"충족 {n}종목뿐 — 억지로 채우지 않음", entry["note"])
+            else:
+                self.assertIn(f"충족 {n}종목", entry["note"])
+                self.assertNotIn("상위", entry["note"])
+
+    def test_note_reflects_qualified_and_stored_counts(self):
+        n0 = scan.build_scan_note(50, 48, 0, 0, 0, 0, "prev_close")
+        self.assertIn("충족 종목 없음", n0)
+        self.assertIn("직전 확정 종가 기준", n0)
+        n4 = scan.build_scan_note(50, 48, 4, 4, 0, 0, "today_close")
+        self.assertIn("충족 4종목", n4)
+        self.assertNotIn("상위", n4)
+        self.assertIn("당일 종가 반영", n4)
+        n35 = scan.build_scan_note(50, 48, 35, 30, 1, 2, "today_close")
+        self.assertIn("충족 35종목 중 상위 30종목", n35)
+        self.assertIn("최신 거래일 이전 종목 1개 제외", n35)
+        self.assertIn("조회 불가 2개", n35)
 
 
 if __name__ == "__main__":

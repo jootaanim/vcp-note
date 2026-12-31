@@ -93,6 +93,9 @@
     <string name="disclaimer_line">⚠️ 투자 주의 · 참고용으로만 활용해 주세요. 투자 판단과 책임은 본인에게 있습니다.</string>
     <string name="empty_filter">해당하는 종목이 없어요.</string>
     <string name="filter_all">전체</string>
+    <string name="pick_count_label">표시 개수</string>
+    <string name="count_all">전체</string>
+    <string name="pick_count_summary">총 %1$d개 충족 · 상위 %2$d개 표시</string>
     <string name="live_badge_close">당일 종가</string>
     <string name="live_badge_open">장중 시세</string>
     <string name="live_basis_close_fmt">시세 기준일 %1$s · 당일 종가</string>

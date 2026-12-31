@@ -456,6 +456,19 @@ K("empty_filter",
   "Tidak ada saham untuk filter ini.",
   "Không có mã nào khớp bộ lọc.")
 K("filter_all", "All", "전체", "すべて", "全部", "Todos", "Todos", "Alle", "Tous", "Semua", "Tất cả")
+K("pick_count_label", "Show", "표시 개수", "表示件数", "顯示數量", "Mostrar", "Mostrar", "Anzeigen", "Afficher", "Tampilkan", "Hiển thị")
+K("count_all", "All", "전체", "すべて", "全部", "Todos", "Todos", "Alle", "Tous", "Semua", "Tất cả")
+K("pick_count_summary",
+  "Total %1$d met · showing top %2$d",
+  "총 %1$d개 충족 · 상위 %2$d개 표시",
+  "合計 %1$d件該当 · 上位 %2$d件表示",
+  "共 %1$d 檔符合 · 顯示前 %2$d 檔",
+  "Total %1$d cumplen · mostrando top %2$d",
+  "Total de %1$d atendem · exibindo top %2$d",
+  "Insgesamt %1$d erfüllt · Top %2$d angezeigt",
+  "Total %1$d conformes · affichage du top %2$d",
+  "Total %1$d memenuhi · menampilkan %2$d teratas",
+  "Tổng %1$d đạt · hiển thị top %2$d")
 K("live_badge_close",
   "Today's close",
   "당일 종가",
@@ -1345,7 +1358,7 @@ for _k, _v in O.items():
 NON_TRANSLATABLE = {
     # 2026-12-31 AdMob 에서 발급한 'VCP Breakout Note' 실제 배너 광고 단위(banner_main).
     "admob_banner_unit_id": "ca-app-pub-4656291081553950/8804630546",
-    "app_version_label": "v1.0.0",
+    "app_version_label": "v1.0.1",
     "unit_kr": "원",
     "unit_jp": "円",
     "unit_us": "$",

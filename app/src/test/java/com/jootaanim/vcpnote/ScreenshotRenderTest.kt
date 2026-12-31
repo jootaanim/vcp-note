@@ -11,6 +11,8 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performSemanticsAction
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ApplicationProvider
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -27,7 +29,7 @@ import java.io.FileOutputStream
 
 /**
  * Robolectric API 35 · 1080×1920(xhdpi 360×640dp) 환경에서 핵심 화면 4장을 실제로 렌더해 PNG 로 저장한다.
- * 저장 위치: downloads/vcp-note-store-v1.0.0/screenshots/
+ * 저장 위치: downloads/vcp-note-store-v1.0.1/screenshots/
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "ko-w360dp-h640dp-xxhdpi")
@@ -44,7 +46,7 @@ class ScreenshotRenderTest {
             val env = System.getenv("SCREENSHOT_OUT_DIR")
             val candidates = listOfNotNull(
                 env?.takeIf { it.isNotBlank() }?.let { File(it) },
-                File("/workspace/downloads/vcp-note-store-v1.0.0/screenshots")
+                File("/workspace/downloads/vcp-note-store-v1.0.1/screenshots")
                     .takeIf { File("/workspace/downloads").isDirectory },
                 File("build/screenshots"),
             )
@@ -109,7 +111,15 @@ class ScreenshotRenderTest {
         compose.waitForIdle()
     }
 
-    private fun sampleFeed(): String = """
+    /** stocks_screen 스크롤 컨테이너를 지정한 dp 만큼 추가로 스크롤한다(음수 = 위로). */
+    private fun scrollByDp(dyDp: Float) {
+        val px = with(compose.density) { dyDp.dp.toPx() }
+        compose.onNodeWithTag("stocks_screen")
+            .performSemanticsAction(SemanticsActions.ScrollBy) { it(0f, px) }
+        compose.waitForIdle()
+    }
+
+    private fun sampleFeed(): String = """ 
         {
           "schemaVersion": 1,
           "generatedAt": "2026-12-31T16:05:00+09:00",
@@ -176,6 +186,64 @@ class ScreenshotRenderTest {
         QuoteFetcher.testOverride = { _, _ -> liveQuotes() }
         tap("btn_refresh_stocks")
         waitUntil { compose.onAllNodesWithTag("stocks_last_updated").fetchSemanticsNodes().isNotEmpty() }
+    }
+
+    /** v1.0.1 — 표시 개수 선택 칩(기본 5개, 3/5/10/전체) 스크린샷 2장. */
+    private fun feedWithPicks(n: Int): String {
+        val names = listOf("삼성전자", "SK하이닉스", "NAVER", "카카오", "현대차", "기아", "셀트리온", "LG에너지솔루션",
+            "포스코홀딩스", "KB금융", "신한지주", "하나금융지주")
+        val picks = (1..n).joinToString(",") { i ->
+            val code = "9%05d".format(i)
+            val name = names.getOrElse(i - 1) { "종목$i" }
+            val match = if (i <= 6) "PERFECT" else "NEAR"
+            val price = 50000.0 + i * 1200
+            val pivot = price + 900
+            val stop = price - 1300
+            """{"ticker":"$code","name":"$name","price":$price,"changePct":${if (i % 3 == 0) -0.42 else 1.15},
+               "pivot":$pivot,"stopPrice":$stop,"targetPrice":${pivot + 3 * (pivot - stop)},"volRatio":${0.45 + i * 0.03},
+               "match":"$match","conditions":8,"contractions":[10.2,6.1,4.2],"rsScore":${100 - i * 3}.0,
+               "reason":"8/8 추세 조건 / 수축 10.2%→6.1%→4.2% / 거래량 수축 ${0.45 + i * 0.03}x / 피봇까지 +1.4% / VCP 완벽 충족"}"""
+        }
+        return """
+            {"schemaVersion":1,"generatedAt":"2026-12-31T16:05:00+09:00","source":"test",
+             "markets":{"KR":{"asOfDate":"2026-12-31","asOfBasis":"today_close","session":"closed",
+               "status":"ok","stale":false,"lastError":null,"note":"후보 89개 중 89개 분석 · 충족 8종목 · 당일 종가 반영",
+               "candidatesCount":89,"analyzedCount":89,"qualifiedCount":$n,
+               "updatedAt":"2026-12-31T16:05:00+09:00","picks":[$picks]}},
+             "history":[]}
+        """.trimIndent()
+    }
+
+    private fun quotesFor(list: List<StockPick>): Map<String, LiveQuote> =
+        list.associate {
+            it.code to LiveQuote(
+                it.entry, 1.15, it.volRatio, "2026-12-31", it.entry + 400, it.entry - 300, false,
+                ma50 = it.entry * 0.93, ma150 = it.entry * 0.86, ma200 = it.entry * 0.80,
+                conditions = 8, contractions = it.contractions,
+                pivot = it.pivot, stop = it.stop, target = it.target,
+                qualified = it.match == MatchLevel.PERFECT,
+            )
+        }
+
+    @Test
+    fun render_v101_pickCountScreenshots() {
+        PicksFetcher.testOverride = { feedWithPicks(8) }
+        QuoteFetcher.testOverride = { _, list -> quotesFor(list) }
+        tap("btn_refresh_stocks")
+        waitUntil { compose.onAllNodesWithTag("stocks_picks_updated").fetchSemanticsNodes().isNotEmpty() }
+
+        // 01 기본 5개 선택 화면 — 표시 개수 칩(5 선택) + 안내 문구 + 첫 종목 카드
+        runCatching { compose.onNodeWithTag("stock_card_900001").performScrollTo() }
+        compose.waitForIdle()
+        scrollByDp(-160f)
+        capture("01_top5_default.png")
+
+        // 02 개수 선택 칩을 눌러 10개 선택한 화면 — 칩 선택과 안내 문구가 바뀐다
+        tap("pick_count_10")
+        runCatching { compose.onNodeWithTag("stock_card_900001").performScrollTo() }
+        compose.waitForIdle()
+        scrollByDp(-160f)
+        capture("02_count_selector.png")
     }
 
     @Test

@@ -66,9 +66,15 @@ class BrandingLocaleTest {
         File(root, "README.md").takeIf { it.isFile }?.let { targets += it }
         File(root, ".github").takeIf { it.isDirectory }?.walkTopDown()
             ?.filter { it.isFile && it.extension in exts }?.forEach { targets += it }
-        val storeDir = File("/workspace/downloads/vcp-note-store-v1.0.0")
-        storeDir.listFiles()?.forEach {
-            if (it.isFile && it.extension in setOf("json", "md", "txt", "html")) targets += it
+        val storeDirs = listOf(
+            File("/workspace/downloads/vcp-note-store-v1.0.0"),
+            File("/workspace/downloads/vcp-note-store-v1.0.1"),
+        )
+        for (storeDir in storeDirs) {
+            storeDir.listFiles()?.forEach {
+                // NOTES.md 는 스토어 문구가 아닌 내부 제작 메모라 제외한다(스토어 목록 json/md 는 검사).
+                if (it.isFile && it.name != "NOTES.md" && it.extension in setOf("json", "md", "txt", "html")) targets += it
+            }
         }
         return targets
     }
@@ -122,7 +128,7 @@ class BrandingLocaleTest {
             for ((k, v) in map) assertTrue("$lang/$k blank", v.isNotBlank())
         }
         assertEquals(10, locales.size)
-        assertEquals("v1.0.0", enStrings["app_version_label"])
+        assertEquals("v1.0.1", enStrings["app_version_label"])
         // 2026-12-31 AdMob 에서 발급한 실제 배너 광고 단위(banner_main)
         assertEquals("ca-app-pub-4656291081553950/8804630546", enStrings["admob_banner_unit_id"])
         // 8개 체크리스트 항목
@@ -170,12 +176,39 @@ class BrandingLocaleTest {
     }
 
     @Test
-    fun packageAndVersion_areVcpNote100() {
+    fun packageAndVersion_areVcpNote101() {
         val build = File(root, "app/build.gradle.kts").readText()
         assertTrue(build.contains("namespace = \"com.jootaanim.vcpnote\""))
         assertTrue(build.contains("applicationId = \"com.jootaanim.vcpnote\""))
-        assertTrue(build.contains("versionCode = 1\n"))
-        assertTrue(build.contains("versionName = \"1.0.0\""))
+        assertTrue(build.contains("versionCode = 2\n"))
+        assertTrue(build.contains("versionName = \"1.0.1\""))
         assertTrue(build.contains("ca-app-pub-4656291081553950~5304369239"))
+        // 문서·README·앱 버전 라벨도 1.0.1
+        for (f in listOf("docs/index.html", "docs/privacy-policy.html", "docs/contact.html")) {
+            val text = File(root, f).readText()
+            assertTrue("$f missing 1.0.1", text.contains("1.0.1"))
+            assertFalse("$f still has 1.0.0", text.contains("1.0.0"))
+        }
+        val readme = File(root, "README.md").readText()
+        assertTrue(readme.contains("버전 `1.0.1` (versionCode 2)"))
+    }
+
+    @Test
+    fun pickCountStrings_inAllTenLocales() {
+        val keys = listOf("pick_count_label", "count_all", "pick_count_summary")
+        for ((lang, dir) in locales) {
+            val map = parseStrings(dir)
+            for (k in keys) {
+                val v = map[k]
+                assertTrue("$lang/$k missing", v != null)
+                assertTrue("$lang/$k blank", v!!.isNotBlank())
+            }
+            val summary = map.getValue("pick_count_summary")
+            assertTrue("$lang summary missing %1\$d: $summary", summary.contains("%1\$d"))
+            assertTrue("$lang summary missing %2\$d: $summary", summary.contains("%2\$d"))
+        }
+        assertEquals("표시 개수", parseStrings("values-ko")["pick_count_label"])
+        assertEquals("전체", parseStrings("values-ko")["count_all"])
+        assertEquals("총 %1\$d개 충족 · 상위 %2\$d개 표시", parseStrings("values-ko")["pick_count_summary"])
     }
 }

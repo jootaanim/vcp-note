@@ -69,6 +69,8 @@ fun StocksScreen(
     market: Market,
     filter: StockFilter,
     onFilterChange: (StockFilter) -> Unit,
+    pickCount: PickCount,
+    onPickCountChange: (PickCount) -> Unit,
     onMarketChange: (Market) -> Unit,
     onUseInCalculator: (StockPick) -> Unit,
     onOpenUrl: (String) -> Unit,
@@ -85,7 +87,10 @@ fun StocksScreen(
     var searchText by remember(market) { mutableStateOf("") }
     var searchError by remember(market) { mutableStateOf(false) }
 
-    val filtered = spec.picks.filter {
+    // 표시 개수(기본 5개)만큼 상위에서 자른 뒤, 필터 칩으로 다시 걸러 낸다.
+    // 충족 종목이 선택한 개수보다 적으면 있는 개수만큼만 보여 준다(억지로 채우지 않음).
+    val capped = picksForDisplay(spec.picks, pickCount)
+    val filtered = capped.filter {
         when (filter) {
             StockFilter.ALL -> true
             StockFilter.PERFECT -> it.match == MatchLevel.PERFECT
@@ -280,6 +285,37 @@ fun StocksScreen(
                     modifier = Modifier.testTag("stocks_verified"),
                 )
             }
+        }
+
+        // 표시 개수 선택 칩 (3 / 5 / 10 / 전체, 기본 5개) — 선택값은 SharedPreferences 에 저장
+        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(
+                text = stringResource(R.string.pick_count_label),
+                color = c.text,
+                fontSize = 13.5.sp,
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier.testTag("pick_count_label"),
+            )
+            Row(
+                modifier = Modifier.fillMaxWidth().testTag("pick_count_row"),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                for (pc in PickCount.entries) {
+                    PillChip(
+                        text = if (pc.limit != null) pc.limit.toString() else stringResource(R.string.count_all),
+                        selected = pc == pickCount,
+                        onClick = { onPickCountChange(pc) },
+                        modifier = Modifier.testTag("pick_count_${pc.key}"),
+                    )
+                }
+            }
+            Text(
+                text = stringResource(R.string.pick_count_summary, spec.picks.size, capped.size),
+                color = c.sub,
+                fontSize = 12.5.sp,
+                lineHeight = 18.sp,
+                modifier = Modifier.testTag("pick_count_summary"),
+            )
         }
 
         // 필터 칩

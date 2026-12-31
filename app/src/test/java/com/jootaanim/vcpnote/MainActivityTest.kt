@@ -141,6 +141,28 @@ class MainActivityTest {
             pivot = 505000.0, stop = 467000.0, target = 619000.0, qualified = false),
     )
 
+    /** 종목 N개를 가진 KR 피드 JSON — 표시 개수(3/5/10/전체) 테스트용. */
+    private fun feedWithPicks(n: Int, qualified: Int = n): String {
+        val picks = (1..n).joinToString(",") { i ->
+            val code = "9%05d".format(i)
+            val match = if (i % 2 == 1) "PERFECT" else "NEAR"
+            """{"ticker":"$code","name":"종목$i","price":${10000.0 + i},"changePct":1.0,"pivot":${10500.0 + i},
+               "stopPrice":${10000.0 + i},"targetPrice":${12000.0 + 3 * i},"volRatio":0.55,"match":"$match","conditions":8,
+               "contractions":[10.0,6.0,4.0],"rsScore":${100 - i}.0,"reason":"사유"}"""
+        }
+        return """
+            {"schemaVersion":1,"generatedAt":"2026-12-31T16:05:00+09:00","source":"test",
+             "markets":{"KR":{"asOfDate":"2026-12-31","asOfBasis":"today_close","session":"closed",
+               "status":"ok","stale":false,"lastError":null,"note":"테스트 피드",
+               "candidatesCount":120,"analyzedCount":120,"qualifiedCount":$qualified,
+               "updatedAt":"2026-12-31T16:05:00+09:00","picks":[$picks]}},
+             "history":[]}
+        """.trimIndent()
+    }
+
+    private fun quotesFor(list: List<StockPick>): Map<String, LiveQuote> =
+        list.associate { it.code to LiveQuote(10000.0, 0.0, 0.55, "2026-12-31", marketOpen = false) }
+
     // ───────────── 레이아웃 · 광고 ─────────────
 
     @Test
@@ -258,6 +280,101 @@ class MainActivityTest {
         assertShown("stock_card_${AppData.builtInSpec(Market.KR).picks[0].code}")
         click("filter_near")
         assertShown("stock_card_${AppData.builtInSpec(Market.KR).picks[0].code}")
+    }
+
+    // ───────────── 표시 개수 선택 (3 / 5 / 10 / 전체, 기본 5) ─────────────
+
+    @Test
+    fun pickCount_defaultFive_onBuiltInSeed_showsAllThreeAndSummary() {
+        assertShown("stocks_screen")
+        assertShown("pick_count_label")
+        assertShown("pick_count_3")
+        assertShown("pick_count_5")
+        assertShown("pick_count_10")
+        assertShown("pick_count_all")
+        compose.onNodeWithTag("pick_count_summary")
+            .assertTextContains("총 3개 충족 · 상위 3개 표시", substring = true)
+        assertTrue(exists("stock_card_${AppData.builtInSpec(Market.KR).picks[0].code}"))
+    }
+
+    @Test
+    fun pickCount_defaultIsFive_showsTop5OfMany() {
+        PicksFetcher.testOverride = { feedWithPicks(8) }
+        QuoteFetcher.testOverride = { _, list -> quotesFor(list) }
+        click("btn_refresh_stocks")
+        waitUntil { exists("stocks_picks_updated") }
+        compose.onNodeWithTag("pick_count_summary")
+            .assertTextContains("총 8개 충족 · 상위 5개 표시", substring = true)
+        assertTrue(exists("stock_card_900001"))
+        assertTrue(exists("stock_card_900005"))
+        assertFalse("기본 5개 초과는 표시하지 않는다", exists("stock_card_900006"))
+        assertFalse(exists("stock_card_900008"))
+    }
+
+    @Test
+    fun pickCount_selector_3_5_10_all_changesCardCount_andPersistsAcrossRestart() {
+        PicksFetcher.testOverride = { feedWithPicks(12) }
+        QuoteFetcher.testOverride = { _, list -> quotesFor(list) }
+        click("btn_refresh_stocks")
+        waitUntil { exists("stocks_picks_updated") }
+
+        // 기본 5개
+        compose.onNodeWithTag("pick_count_summary").assertTextContains("상위 5개 표시", substring = true)
+        assertTrue(exists("stock_card_900005"))
+        assertFalse(exists("stock_card_900006"))
+
+        // 3개
+        click("pick_count_3")
+        compose.onNodeWithTag("pick_count_summary").assertTextContains("총 12개 충족 · 상위 3개 표시", substring = true)
+        assertTrue(exists("stock_card_900003"))
+        assertFalse(exists("stock_card_900004"))
+
+        // 10개
+        click("pick_count_10")
+        compose.onNodeWithTag("pick_count_summary").assertTextContains("상위 10개 표시", substring = true)
+        assertTrue(exists("stock_card_900010"))
+        assertFalse(exists("stock_card_900011"))
+
+        // 전체
+        click("pick_count_all")
+        compose.onNodeWithTag("pick_count_summary").assertTextContains("총 12개 충족 · 상위 12개 표시", substring = true)
+        assertTrue(exists("stock_card_900012"))
+
+        // 재시작(액티비티 재생성) 후에도 선택값 유지 — 3개를 고르고 다시 켠다
+        click("pick_count_3")
+        compose.activityRule.scenario.recreate()
+        compose.waitForIdle()
+        assertShown("stocks_screen")
+        compose.onNodeWithTag("pick_count_summary").assertTextContains("상위 3개 표시", substring = true)
+        assertTrue(exists("stock_card_900003"))
+        assertFalse("재시작 후에도 3개만", exists("stock_card_900004"))
+    }
+
+    @Test
+    fun pickCount_fewerThanSelected_showsOnlyQualifiedWithoutPadding() {
+        PicksFetcher.testOverride = { feedWithPicks(2) }
+        QuoteFetcher.testOverride = { _, list -> quotesFor(list) }
+        click("btn_refresh_stocks")
+        waitUntil { exists("stocks_picks_updated") }
+        // 기본 5개를 골라도 충족 2개면 2개만 — 억지로 채우지 않는다
+        compose.onNodeWithTag("pick_count_summary").assertTextContains("총 2개 충족 · 상위 2개 표시", substring = true)
+        assertTrue(exists("stock_card_900001"))
+        assertTrue(exists("stock_card_900002"))
+        assertFalse(exists("stock_card_900003"))
+        click("pick_count_10")
+        compose.onNodeWithTag("pick_count_summary").assertTextContains("총 2개 충족 · 상위 2개 표시", substring = true)
+        assertFalse(exists("stock_card_900003"))
+    }
+
+    @Test
+    fun pickCount_zeroQualified_showsEmptyMessageAndZeroSummary() {
+        PicksFetcher.testOverride = { feedWithPicks(0) }
+        QuoteFetcher.testOverride = { _, _ -> null }
+        click("btn_refresh_stocks")
+        waitUntil { exists("stocks_picks_updated") }
+        compose.onNodeWithTag("pick_count_summary").assertTextContains("총 0개 충족 · 상위 0개 표시", substring = true)
+        assertShown("stocks_empty")
+        assertFalse(exists("stock_card_900001"))
     }
 
     // ───────────── 계산기 ─────────────

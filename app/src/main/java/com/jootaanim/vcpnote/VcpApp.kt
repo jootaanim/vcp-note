@@ -73,6 +73,8 @@ fun VcpApp(
     var market by remember { mutableStateOf(store.ensureMarket(locale)) }
     var tab by remember { mutableStateOf(AppTab.STOCKS) }
     var filter by remember { mutableStateOf(StockFilter.ALL) }
+    // 표시 개수 — 저장된 값(기본 5개)을 읽어 칩 선택 시 즉시 저장한다.
+    var pickCount by remember { mutableStateOf(store.pickCount()) }
     var showContact by remember { mutableStateOf(false) }
     var checks by remember { mutableStateOf((1..VcpStore.CHECK_COUNT).map { store.isChecked(it) }) }
     var liveVersion by remember { mutableStateOf(0) }
@@ -189,6 +191,11 @@ fun VcpApp(
                                     market = market,
                                     filter = filter,
                                     onFilterChange = { filter = it },
+                                    pickCount = pickCount,
+                                    onPickCountChange = {
+                                        pickCount = it
+                                        store.setPickCount(it)
+                                    },
                                     onMarketChange = { switchMarket(it) },
                                     onUseInCalculator = { pick ->
                                         val spec = AppData.spec(market)
