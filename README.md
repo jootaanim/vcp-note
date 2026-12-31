@@ -7,7 +7,7 @@
 - 패키지: `com.jootaanim.vcpnote` · 버전 `1.0.0` (versionCode 1) · minSdk 26 / targetSdk 36
 - 웹: https://jootaanim.github.io/vcp-note/ · [문의](https://jootaanim.github.io/vcp-note/contact.html) · [개인정보처리방침](https://jootaanim.github.io/vcp-note/privacy-policy.html)
 - 문의: 운영자 `psdus` · psdus0331@gmail.com
-- 무료 + Google AdMob 배너 광고 전용 (인앱 결제 0건). 실제 AdMob ID 발급 전까지는 **Google 공식 테스트 앱 ID/배너 단위**를 사용합니다.
+- 무료 + Google AdMob 배너 광고 전용 (인앱 결제 0건). AdMob 실제 앱 ID(`ca-app-pub-4656291081553950~5304369239`)와 배너 광고 단위 `banner_main`(`ca-app-pub-4656291081553950/8804630546`)을 사용합니다.
 
 ## 기능
 
@@ -75,7 +75,7 @@ RELEASE_SIGNING_PROPERTIES=/workspace/downloads/vcp-note-keystore/keystore.prope
 python3 -m unittest tools/test_scan.py
 ```
 
-- 테스트: `VcpLogicTest`(계산기 R 배수·백테스트·링크·포맷·VcpRules 8조건/VCP 합성 시계열·내장 시드 검증), `QuoteFetcherTest`(Yahoo 1년 일봉 파싱·8조건/VCP 재평가·ETF 거부·부족한 봉), `PicksFeedTest`(picks.json 스키마·pivot/contractions/conditions 파싱·history/track·캐시 우회), `MainActivityTest`(3단 비겹침 레이아웃·AdMob 테스트 ID·종목/시장/필터·계산기 기본 1%·체크리스트 8항목·백테스트 회차·갱신 성공/실패), `BrandingLocaleTest`(금지어 0건·10개 언어 완전성·앱 이름·면책·인앱 결제 0건), `ScreenshotRenderTest`(1080×1920 스크린샷 4장)
+- 테스트: `VcpLogicTest`(계산기 R 배수·백테스트·링크·포맷·VcpRules 8조건/VCP 합성 시계열·내장 시드 검증), `QuoteFetcherTest`(Yahoo 1년 일봉 파싱·8조건/VCP 재평가·ETF 거부·부족한 봉), `PicksFeedTest`(picks.json 스키마·pivot/contractions/conditions 파싱·history/track·캐시 우회), `MainActivityTest`(3단 비겹침 레이아웃·AdMob 실제 ID·종목/시장/필터·계산기 기본 1%·체크리스트 8항목·백테스트 회차·갱신 성공/실패), `BrandingLocaleTest`(금지어 0건·10개 언어 완전성·앱 이름·면책·인앱 결제 0건), `ScreenshotRenderTest`(1080×1920 스크린샷 4장)
 - 서명 키와 비밀번호는 저장소에 커밋하지 않습니다(`.gitignore`).
 
 ## 구조

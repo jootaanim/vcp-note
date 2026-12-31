@@ -181,12 +181,12 @@ class MainActivityTest {
     }
 
     @Test
-    fun admobIds_useGoogleTestIdsForReleaseAndDebug() {
+    fun admobIds_useRealAdMobIdsForReleaseAndDebug() {
         val appInfo = ctx.packageManager.getApplicationInfo(ctx.packageName, android.content.pm.PackageManager.GET_META_DATA)
         val appId = appInfo.metaData?.getString("com.google.android.gms.ads.APPLICATION_ID")
         val bannerId = ctx.getString(R.string.admob_banner_unit_id)
-        assertEquals("ca-app-pub-3940256099942544~3347511713", appId)
-        assertEquals("ca-app-pub-3940256099942544/6300978111", bannerId)
+        assertEquals("ca-app-pub-4656291081553950~5304369239", appId)
+        assertEquals("ca-app-pub-4656291081553950/8804630546", bannerId)
     }
 
     @Test

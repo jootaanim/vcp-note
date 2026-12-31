@@ -123,8 +123,8 @@ class BrandingLocaleTest {
         }
         assertEquals(10, locales.size)
         assertEquals("v1.0.0", enStrings["app_version_label"])
-        // 실제 AdMob ID 발급 전까지는 Google 공식 테스트 배너 단위를 쓴다
-        assertEquals("ca-app-pub-3940256099942544/6300978111", enStrings["admob_banner_unit_id"])
+        // 2026-12-31 AdMob 에서 발급한 실제 배너 광고 단위(banner_main)
+        assertEquals("ca-app-pub-4656291081553950/8804630546", enStrings["admob_banner_unit_id"])
         // 8개 체크리스트 항목
         for (i in 1..8) assertTrue("check_$i", enStrings.containsKey("check_$i"))
         assertFalse("check_9 없음", enStrings.containsKey("check_9"))
@@ -176,6 +176,6 @@ class BrandingLocaleTest {
         assertTrue(build.contains("applicationId = \"com.jootaanim.vcpnote\""))
         assertTrue(build.contains("versionCode = 1\n"))
         assertTrue(build.contains("versionName = \"1.0.0\""))
-        assertTrue(build.contains("ca-app-pub-3940256099942544~3347511713"))
+        assertTrue(build.contains("ca-app-pub-4656291081553950~5304369239"))
     }
 }

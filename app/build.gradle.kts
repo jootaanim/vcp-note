@@ -38,10 +38,10 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"
-        // Google AdMob 앱 ID — 새 AdMob 앱을 아직 등록하지 않아 실제 ID 발급 전까지
-        // Google 공식 테스트 앱 ID를 사용한다(실제 광고 수익 없음 — 출시 전 실제 ID 로 교체 필요).
+        // Google AdMob 앱 ID — 2026-12-31 AdMob(psdus0331@gmail.com) 에서 발급한
+        // 'VCP Breakout Note' 실제 앱 ID(앱 페이지 ID 5304369239).
         // AndroidManifest.xml 의 com.google.android.gms.ads.APPLICATION_ID 로 들어간다.
-        manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
+        manifestPlaceholders["admobAppId"] = "ca-app-pub-4656291081553950~5304369239"
     }
 
     signingConfigs {

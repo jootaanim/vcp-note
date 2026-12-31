@@ -1343,8 +1343,8 @@ for _k, _v in O.items():
 
 # ───────────── 기본 strings.xml 에만 두는 비번역 항목 (단위·버전·광고 ID) ─────────────
 NON_TRANSLATABLE = {
-    # 실제 AdMob 앱·배너 ID 발급 전까지 Google 공식 테스트 배너 단위(Android)를 사용한다.
-    "admob_banner_unit_id": "ca-app-pub-3940256099942544/6300978111",
+    # 2026-12-31 AdMob 에서 발급한 'VCP Breakout Note' 실제 배너 광고 단위(banner_main).
+    "admob_banner_unit_id": "ca-app-pub-4656291081553950/8804630546",
     "app_version_label": "v1.0.0",
     "unit_kr": "원",
     "unit_jp": "円",
