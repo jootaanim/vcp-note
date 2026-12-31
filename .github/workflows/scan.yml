@@ -1,0 +1,53 @@
+name: scan
+
+on:
+  schedule:
+    - cron: '0 22 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vcp-note-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run daily scanner (10 markets → docs/picks.json)
+        run: python3 tools/scan.py --out docs/picks.json
+
+      - name: Commit and push docs/picks.json
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- docs/picks.json; then
+            echo "docs/picks.json changed? no — nothing to commit"
+            exit 0
+          fi
+          git add docs/picks.json
+          git commit -m "chore(scan): daily picks.json $(date -u +%Y-%m-%dT%H:%MZ)"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            git rebase --abort || true
+            sleep 5
+          done
+          echo "push failed after 3 attempts" >&2
+          exit 1
