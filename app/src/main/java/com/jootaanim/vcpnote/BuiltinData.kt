@@ -1,0 +1,316 @@
+package com.jootaanim.vcpnote
+
+/**
+ * 내장 시드 데이터 — docs/picks.json 의 실제 스캔 결과(tools/gen_builtin.py 생성).
+ * 스캔 시각: 2026-12-31T10:55:49+09:00 · 가격·수치는 모두 실제 공개 시세 조회값이다(지어낸 값 없음).
+ */
+object BuiltinData {
+    data class Seed(
+        val asOfDate: String,
+        val asOfBasis: String?,
+        val candidatesCount: Int,
+        val note: String?,
+        val picks: List<StockPick>,
+    )
+
+    const val GENERATED_AT = "2026-12-31T10:55:49+09:00"
+
+    val SEEDS: Map<Market, Seed> = mapOf(
+        Market.KR to Seed(
+            asOfDate = "2026-12-30",
+            asOfBasis = "prev_close",
+            candidatesCount = 89,
+            note = "후보 89개 중 89개 분석 · 충족 6종목 중 상위 3종목 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "028050", name = "삼성E&A",
+                entry = 68100.0, stop = 67525.0, target = 89425.0,
+                changePct = -4.89, volRatio = 0.47,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 73000.0, contractions = listOf(4.7, 5.8, 8.4),
+                rsScore = 135.6, reason = null,
+            ),
+            StockPick(
+                code = "282330", name = "BGF리테일",
+                entry = 143900.0, stop = 136500.0, target = 162500.0,
+                changePct = 3.45, volRatio = 0.52,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 143000.0, contractions = listOf(4.1, 5.4, 4.5),
+                rsScore = 32.1, reason = null,
+            ),
+            StockPick(
+                code = "011200", name = "HMM",
+                entry = 24700.0, stop = 23250.0, target = 26850.0,
+                changePct = 4.22, volRatio = 0.57,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 24150.0, contractions = listOf(9.2, 3.5, 3.7),
+                rsScore = 26.3, reason = null,
+            ),
+            ),
+        ),
+        Market.JP to Seed(
+            asOfDate = "2026-12-30",
+            asOfBasis = "prev_close",
+            candidatesCount = 97,
+            note = "후보 97개 중 96개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "8001", name = "伊藤忠商事",
+                entry = 2393.0, stop = 2268.0, target = 2566.0,
+                changePct = 0.95, volRatio = 0.41,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 2342.5, contractions = listOf(9.4, 8.4, 3.2),
+                rsScore = 25.5, reason = null,
+            ),
+            StockPick(
+                code = "4689", name = "LINEヤフー",
+                entry = 528.5, stop = 520.8, target = 590.8,
+                changePct = 1.01, volRatio = 0.46,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 538.3, contractions = listOf(5.4, 4.9, 3.3),
+                rsScore = 27.6, reason = null,
+            ),
+            StockPick(
+                code = "4307", name = "野村総合研究所",
+                entry = 7753.0, stop = 7604.0, target = 8548.0,
+                changePct = 2.49, volRatio = 0.5,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 7840.0, contractions = listOf(3.5, 3.2, 3.0),
+                rsScore = 49.9, reason = null,
+            ),
+            ),
+        ),
+        Market.US to Seed(
+            asOfDate = "2026-12-29",
+            asOfBasis = "prev_close",
+            candidatesCount = 132,
+            note = "후보 132개 중 130개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 2개 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "ABBV", name = "AbbVie",
+                entry = 295.04, stop = 275.78, target = 328.66,
+                changePct = 0.62, volRatio = 0.51,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 289.0, contractions = listOf(6.5, 5.6, 4.6),
+                rsScore = 24.4, reason = null,
+            ),
+            StockPick(
+                code = "ANET", name = "Arista Networks",
+                entry = 232.72, stop = 221.1, target = 264.02,
+                changePct = -0.84, volRatio = 0.61,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 231.83, contractions = listOf(8.1, 5.2, 4.6),
+                rsScore = 61.4, reason = null,
+            ),
+            StockPick(
+                code = "PLTR", name = "Palantir",
+                entry = 208.53, stop = 203.05, target = 229.05,
+                changePct = 0.83, volRatio = 0.61,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 209.55, contractions = listOf(5.9, 4.3, 3.1),
+                rsScore = 41.9, reason = null,
+            ),
+            ),
+        ),
+        Market.TW to Seed(
+            asOfDate = "2026-12-30",
+            asOfBasis = "prev_close",
+            candidatesCount = 65,
+            note = "후보 65개 중 64개 분석 · 충족 8종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "2615", name = "萬海航運",
+                entry = 108.5, stop = 104.0, target = 122.0,
+                changePct = 2.84, volRatio = 0.25,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 108.5, contractions = listOf(5.7, 4.7, 4.1),
+                rsScore = 37.8, reason = null,
+            ),
+            StockPick(
+                code = "2603", name = "長榮海運",
+                entry = 269.5, stop = 253.5, target = 293.5,
+                changePct = 3.26, volRatio = 0.41,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 263.5, contractions = listOf(7.2, 4.9, 3.8),
+                rsScore = 43.7, reason = null,
+            ),
+            StockPick(
+                code = "3044", name = "健鼎科技",
+                entry = 500.0, stop = 482.0, target = 562.0,
+                changePct = 0.2, volRatio = 0.59,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 502.0, contractions = listOf(12.9, 10.9, 4.0),
+                rsScore = 34.5, reason = null,
+            ),
+            ),
+        ),
+        Market.BR to Seed(
+            asOfDate = "2026-12-30",
+            asOfBasis = "today_close",
+            candidatesCount = 67,
+            note = "후보 67개 중 55개 분석 · 충족 4종목 중 상위 3종목 · 조회 불가 12개 · 당일 종가 반영",
+            picks = listOf(
+            StockPick(
+                code = "TUPY3", name = "Tupy",
+                entry = 20.9, stop = 20.08, target = 22.88,
+                changePct = 0.19, volRatio = 0.46,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 20.78, contractions = listOf(5.5, 3.7, 3.4),
+                rsScore = 57.1, reason = null,
+            ),
+            StockPick(
+                code = "UGPA3", name = "Ultrapar",
+                entry = 33.1, stop = 31.21, target = 36.37,
+                changePct = -0.21, volRatio = 0.29,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 32.5, contractions = listOf(5.5, 4.0, 4.0),
+                rsScore = 45.3, reason = null,
+            ),
+            StockPick(
+                code = "GGBR4", name = "Gerdau",
+                entry = 25.41, stop = 23.59, target = 27.27,
+                changePct = -0.51, volRatio = 0.34,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 24.51, contractions = listOf(6.9, 6.3, 3.8),
+                rsScore = 22.5, reason = null,
+            ),
+            ),
+        ),
+        Market.DE to Seed(
+            asOfDate = "2026-12-29",
+            asOfBasis = "prev_close",
+            candidatesCount = 50,
+            note = "후보 50개 중 49개 분석 · 충족 13종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "BAYN", name = "Bayer",
+                entry = 55.38, stop = 53.5, target = 60.86,
+                changePct = -1.04, volRatio = 0.46,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 55.34, contractions = listOf(9.4, 5.4, 3.3),
+                rsScore = 29.0, reason = null,
+            ),
+            StockPick(
+                code = "CON", name = "Continental",
+                entry = 78.18, stop = 74.42, target = 85.62,
+                changePct = -0.36, volRatio = 0.58,
+                match = MatchLevel.PERFECT, conditions = 8,
+                pivot = 77.22, contractions = listOf(5.5, 4.6, 3.6),
+                rsScore = 10.2, reason = null,
+            ),
+            StockPick(
+                code = "QIA", name = "Qiagen",
+                entry = 45.71, stop = 41.5, target = 47.66,
+                changePct = 0.18, volRatio = 0.4,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 43.04, contractions = listOf(6.8, 7.9, 3.6),
+                rsScore = 20.1, reason = null,
+            ),
+            ),
+        ),
+        Market.FR to Seed(
+            asOfDate = "2026-12-29",
+            asOfBasis = "prev_close",
+            candidatesCount = 46,
+            note = "후보 46개 중 45개 분석 · 충족 9종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "ERF", name = "Eurofins Scientific",
+                entry = 94.4, stop = 89.04, target = 108.08,
+                changePct = 0.08, volRatio = 0.36,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 93.8, contractions = listOf(3.7, 5.9, 5.1),
+                rsScore = 38.8, reason = null,
+            ),
+            StockPick(
+                code = "PUB", name = "Publicis Groupe",
+                entry = 105.35, stop = 99.96, target = 128.12,
+                changePct = -0.19, volRatio = 0.37,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 107.0, contractions = listOf(3.0, 5.3, 6.6),
+                rsScore = 21.1, reason = null,
+            ),
+            StockPick(
+                code = "OR", name = "L'Oréal",
+                entry = 451.45, stop = 444.45, target = 528.25,
+                changePct = -1.08, volRatio = 0.38,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 465.4, contractions = listOf(5.0, 4.0, 4.5),
+                rsScore = 21.8, reason = null,
+            ),
+            ),
+        ),
+        Market.ES to Seed(
+            asOfDate = "2026-12-29",
+            asOfBasis = "prev_close",
+            candidatesCount = 36,
+            note = "후보 36개 중 35개 분석 · 충족 5종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "REP", name = "Repsol",
+                entry = 28.71, stop = 25.55, target = 31.63,
+                changePct = 1.2, volRatio = 0.33,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 27.07, contractions = listOf(7.5, 10.5, 5.6),
+                rsScore = 52.9, reason = null,
+            ),
+            StockPick(
+                code = "IDR", name = "Indra Sistemas",
+                entry = 72.4, stop = 65.76, target = 81.12,
+                changePct = 1.12, volRatio = 0.42,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 69.6, contractions = listOf(4.6, 4.6, 5.5),
+                rsScore = 36.2, reason = null,
+            ),
+            StockPick(
+                code = "IBE", name = "Iberdrola",
+                entry = 23.82, stop = 22.78, target = 28.42,
+                changePct = -0.5, volRatio = 0.45,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 24.19, contractions = listOf(3.9, 5.4, 5.8),
+                rsScore = 20.5, reason = null,
+            ),
+            ),
+        ),
+        Market.ID to Seed(
+            asOfDate = "2026-12-30",
+            asOfBasis = "prev_close",
+            candidatesCount = 58,
+            note = "후보 58개 중 58개 분석 · 충족 1종목뿐 — 억지로 채우지 않음 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "INDF", name = "Indofood Sukses Makmur",
+                entry = 7275.0, stop = 7125.0, target = 8225.0,
+                changePct = 0.0, volRatio = 0.42,
+                match = MatchLevel.NEAR, conditions = 7,
+                pivot = 7400.0, contractions = listOf(6.5, 4.7, 3.7),
+                rsScore = 8.5, reason = null,
+            ),
+            ),
+        ),
+        Market.VN to Seed(
+            asOfDate = "2026-12-30",
+            asOfBasis = "prev_close",
+            candidatesCount = 63,
+            note = "후보 63개 중 56개 분석 · 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개 · 직전 확정 종가 기준",
+            picks = listOf(
+            StockPick(
+                code = "VIC", name = "Vingroup",
+                entry = 244000.0, stop = 236000.0, target = 274800.0,
+                changePct = 0.0, volRatio = 1.01,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 245700.0, contractions = listOf(7.0, 6.5, 3.9),
+                rsScore = 33.7, reason = null,
+            ),
+            StockPick(
+                code = "PET", name = "PetroVietnam General Services",
+                entry = 53800.0, stop = 52600.0, target = 59800.0,
+                changePct = -0.19, volRatio = 1.03,
+                match = MatchLevel.NEAR, conditions = 8,
+                pivot = 54400.0, contractions = listOf(9.1, 4.9, 3.3),
+                rsScore = 106.8, reason = null,
+            ),
+            ),
+        ),
+    )
+}

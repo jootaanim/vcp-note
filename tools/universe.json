@@ -1,0 +1,2837 @@
+{
+  "_comment": "VCP돌파 투자노트 일일 스캐너 후보 종목 목록 — 10개 시장, Yahoo Finance 심볼(한국은 .KS→.KQ 순 시도). 가격 데이터는 조회 시점에 Yahoo chart API에서 받는다.",
+  "markets": {
+    "KR": [
+      {
+        "code": "005930",
+        "name": "삼성전자"
+      },
+      {
+        "code": "000660",
+        "name": "SK하이닉스"
+      },
+      {
+        "code": "373220",
+        "name": "LG에너지솔루션"
+      },
+      {
+        "code": "207940",
+        "name": "삼성바이오로직스"
+      },
+      {
+        "code": "005380",
+        "name": "현대차"
+      },
+      {
+        "code": "000270",
+        "name": "기아"
+      },
+      {
+        "code": "068270",
+        "name": "셀트리온"
+      },
+      {
+        "code": "035420",
+        "name": "NAVER"
+      },
+      {
+        "code": "035720",
+        "name": "카카오"
+      },
+      {
+        "code": "051910",
+        "name": "LG화학"
+      },
+      {
+        "code": "006400",
+        "name": "삼성SDI"
+      },
+      {
+        "code": "005490",
+        "name": "POSCO홀딩스"
+      },
+      {
+        "code": "012330",
+        "name": "현대모비스"
+      },
+      {
+        "code": "028260",
+        "name": "삼성물산"
+      },
+      {
+        "code": "105560",
+        "name": "KB금융"
+      },
+      {
+        "code": "055550",
+        "name": "신한지주"
+      },
+      {
+        "code": "086790",
+        "name": "하나금융지주"
+      },
+      {
+        "code": "316140",
+        "name": "우리금융지주"
+      },
+      {
+        "code": "138040",
+        "name": "메리츠금융지주"
+      },
+      {
+        "code": "032830",
+        "name": "삼성생명"
+      },
+      {
+        "code": "000810",
+        "name": "삼성화재"
+      },
+      {
+        "code": "018260",
+        "name": "삼성에스디에스"
+      },
+      {
+        "code": "009150",
+        "name": "삼성전기"
+      },
+      {
+        "code": "017670",
+        "name": "SK텔레콤"
+      },
+      {
+        "code": "030200",
+        "name": "KT"
+      },
+      {
+        "code": "032640",
+        "name": "LG유플러스"
+      },
+      {
+        "code": "066570",
+        "name": "LG전자"
+      },
+      {
+        "code": "003550",
+        "name": "LG"
+      },
+      {
+        "code": "034730",
+        "name": "SK"
+      },
+      {
+        "code": "096770",
+        "name": "SK이노베이션"
+      },
+      {
+        "code": "010130",
+        "name": "고려아연"
+      },
+      {
+        "code": "011200",
+        "name": "HMM"
+      },
+      {
+        "code": "086280",
+        "name": "현대글로비스"
+      },
+      {
+        "code": "012450",
+        "name": "한화에어로스페이스"
+      },
+      {
+        "code": "047810",
+        "name": "한국항공우주"
+      },
+      {
+        "code": "010140",
+        "name": "삼성중공업"
+      },
+      {
+        "code": "009540",
+        "name": "HD한국조선해양"
+      },
+      {
+        "code": "042660",
+        "name": "한화오션"
+      },
+      {
+        "code": "034020",
+        "name": "두산에너빌리티"
+      },
+      {
+        "code": "267260",
+        "name": "HD현대일렉트릭"
+      },
+      {
+        "code": "000150",
+        "name": "두산"
+      },
+      {
+        "code": "241560",
+        "name": "두산밥캣"
+      },
+      {
+        "code": "000720",
+        "name": "현대건설"
+      },
+      {
+        "code": "028050",
+        "name": "삼성E&A"
+      },
+      {
+        "code": "010950",
+        "name": "S-Oil"
+      },
+      {
+        "code": "015760",
+        "name": "한국전력"
+      },
+      {
+        "code": "033780",
+        "name": "KT&G"
+      },
+      {
+        "code": "090430",
+        "name": "아모레퍼시픽"
+      },
+      {
+        "code": "051900",
+        "name": "LG생활건강"
+      },
+      {
+        "code": "271560",
+        "name": "오리온"
+      },
+      {
+        "code": "097950",
+        "name": "CJ제일제당"
+      },
+      {
+        "code": "282330",
+        "name": "BGF리테일"
+      },
+      {
+        "code": "139480",
+        "name": "이마트"
+      },
+      {
+        "code": "023530",
+        "name": "롯데쇼핑"
+      },
+      {
+        "code": "011170",
+        "name": "롯데케미칼"
+      },
+      {
+        "code": "066970",
+        "name": "L&F"
+      },
+      {
+        "code": "247540",
+        "name": "에코프로비엠"
+      },
+      {
+        "code": "086520",
+        "name": "에코프로"
+      },
+      {
+        "code": "003670",
+        "name": "포스코퓨처엠"
+      },
+      {
+        "code": "196170",
+        "name": "알테오젠"
+      },
+      {
+        "code": "028300",
+        "name": "HLB"
+      },
+      {
+        "code": "141080",
+        "name": "리가켐바이오"
+      },
+      {
+        "code": "259960",
+        "name": "크래프톤"
+      },
+      {
+        "code": "036570",
+        "name": "엔씨소프트"
+      },
+      {
+        "code": "251270",
+        "name": "넷마블"
+      },
+      {
+        "code": "352820",
+        "name": "하이브"
+      },
+      {
+        "code": "035900",
+        "name": "JYP Ent."
+      },
+      {
+        "code": "041510",
+        "name": "에스엠"
+      },
+      {
+        "code": "122870",
+        "name": "와이지엔터테인먼트"
+      },
+      {
+        "code": "263750",
+        "name": "펄어비스"
+      },
+      {
+        "code": "218410",
+        "name": "RFHIC"
+      },
+      {
+        "code": "058470",
+        "name": "리노공업"
+      },
+      {
+        "code": "039030",
+        "name": "이오테크닉스"
+      },
+      {
+        "code": "240810",
+        "name": "원익IPS"
+      },
+      {
+        "code": "084370",
+        "name": "유진테크"
+      },
+      {
+        "code": "036930",
+        "name": "주성엔지니어링"
+      },
+      {
+        "code": "357780",
+        "name": "솔브레인"
+      },
+      {
+        "code": "293490",
+        "name": "카카오게임즈"
+      },
+      {
+        "code": "112040",
+        "name": "위메이드"
+      },
+      {
+        "code": "000990",
+        "name": "DB하이텍"
+      },
+      {
+        "code": "005070",
+        "name": "코스모신소재"
+      },
+      {
+        "code": "078600",
+        "name": "대주전자재료"
+      },
+      {
+        "code": "298020",
+        "name": "효성티앤씨"
+      },
+      {
+        "code": "093370",
+        "name": "후성"
+      },
+      {
+        "code": "000100",
+        "name": "유한양행"
+      },
+      {
+        "code": "069960",
+        "name": "현대백화점"
+      },
+      {
+        "code": "004370",
+        "name": "농심"
+      },
+      {
+        "code": "021240",
+        "name": "코웨이"
+      },
+      {
+        "code": "111770",
+        "name": "영원무역"
+      }
+    ],
+    "JP": [
+      {
+        "code": "7203",
+        "name": "トヨタ自動車"
+      },
+      {
+        "code": "6758",
+        "name": "ソニーグループ"
+      },
+      {
+        "code": "9984",
+        "name": "ソフトバンクグループ"
+      },
+      {
+        "code": "8306",
+        "name": "三菱UFJフィナンシャル・グループ"
+      },
+      {
+        "code": "8316",
+        "name": "三井住友フィナンシャルグループ"
+      },
+      {
+        "code": "8411",
+        "name": "みずほフィナンシャルグループ"
+      },
+      {
+        "code": "9432",
+        "name": "日本電信電話"
+      },
+      {
+        "code": "9433",
+        "name": "KDDI"
+      },
+      {
+        "code": "6501",
+        "name": "日立製作所"
+      },
+      {
+        "code": "6503",
+        "name": "三菱電機"
+      },
+      {
+        "code": "7011",
+        "name": "三菱重工業"
+      },
+      {
+        "code": "8035",
+        "name": "東京エレクトロン"
+      },
+      {
+        "code": "6861",
+        "name": "キーエンス"
+      },
+      {
+        "code": "6098",
+        "name": "リクルートホールディングス"
+      },
+      {
+        "code": "9983",
+        "name": "ファーストリテイリング"
+      },
+      {
+        "code": "4063",
+        "name": "信越化学工業"
+      },
+      {
+        "code": "4519",
+        "name": "中外製薬"
+      },
+      {
+        "code": "4568",
+        "name": "第一三共"
+      },
+      {
+        "code": "4502",
+        "name": "武田薬品工業"
+      },
+      {
+        "code": "4503",
+        "name": "アステラス製薬"
+      },
+      {
+        "code": "5108",
+        "name": "ブリヂストン"
+      },
+      {
+        "code": "7267",
+        "name": "本田技研工業"
+      },
+      {
+        "code": "7201",
+        "name": "日産自動車"
+      },
+      {
+        "code": "7269",
+        "name": "スズキ"
+      },
+      {
+        "code": "6902",
+        "name": "デンソー"
+      },
+      {
+        "code": "6954",
+        "name": "ファナック"
+      },
+      {
+        "code": "7751",
+        "name": "キヤノン"
+      },
+      {
+        "code": "6752",
+        "name": "パナソニック ホールディングス"
+      },
+      {
+        "code": "8031",
+        "name": "三井物産"
+      },
+      {
+        "code": "8058",
+        "name": "三菱商事"
+      },
+      {
+        "code": "8001",
+        "name": "伊藤忠商事"
+      },
+      {
+        "code": "8002",
+        "name": "丸紅"
+      },
+      {
+        "code": "8032",
+        "name": "住友商事"
+      },
+      {
+        "code": "8766",
+        "name": "東京海上ホールディングス"
+      },
+      {
+        "code": "8750",
+        "name": "第一生命ホールディングス"
+      },
+      {
+        "code": "8630",
+        "name": "SOMPOホールディングス"
+      },
+      {
+        "code": "8604",
+        "name": "野村ホールディングス"
+      },
+      {
+        "code": "8591",
+        "name": "オリックス"
+      },
+      {
+        "code": "9020",
+        "name": "東日本旅客鉄道"
+      },
+      {
+        "code": "9022",
+        "name": "東海旅客鉄道"
+      },
+      {
+        "code": "9021",
+        "name": "西日本旅客鉄道"
+      },
+      {
+        "code": "9101",
+        "name": "日本郵船"
+      },
+      {
+        "code": "9104",
+        "name": "商船三井"
+      },
+      {
+        "code": "9202",
+        "name": "ANAホールディングス"
+      },
+      {
+        "code": "9201",
+        "name": "日本航空"
+      },
+      {
+        "code": "3382",
+        "name": "セブン&アイ・ホールディングス"
+      },
+      {
+        "code": "8267",
+        "name": "イオン"
+      },
+      {
+        "code": "2914",
+        "name": "日本たばこ産業"
+      },
+      {
+        "code": "2802",
+        "name": "味の素"
+      },
+      {
+        "code": "2503",
+        "name": "キリンホールディングス"
+      },
+      {
+        "code": "2502",
+        "name": "アサヒグループホールディングス"
+      },
+      {
+        "code": "4452",
+        "name": "花王"
+      },
+      {
+        "code": "4911",
+        "name": "資生堂"
+      },
+      {
+        "code": "4661",
+        "name": "オリエンタルランド"
+      },
+      {
+        "code": "7974",
+        "name": "任天堂"
+      },
+      {
+        "code": "3659",
+        "name": "ネクソン"
+      },
+      {
+        "code": "9613",
+        "name": "NTTデータグループ"
+      },
+      {
+        "code": "4689",
+        "name": "LINEヤフー"
+      },
+      {
+        "code": "4755",
+        "name": "楽天グループ"
+      },
+      {
+        "code": "6723",
+        "name": "ルネサスエレクトロニクス"
+      },
+      {
+        "code": "6920",
+        "name": "レーザーテック"
+      },
+      {
+        "code": "6146",
+        "name": "ディスコ"
+      },
+      {
+        "code": "7735",
+        "name": "スクリーンホールディングス"
+      },
+      {
+        "code": "6963",
+        "name": "ローム"
+      },
+      {
+        "code": "6762",
+        "name": "TDK"
+      },
+      {
+        "code": "6981",
+        "name": "村田製作所"
+      },
+      {
+        "code": "6971",
+        "name": "京セラ"
+      },
+      {
+        "code": "6479",
+        "name": "ミネベアミツミ"
+      },
+      {
+        "code": "6301",
+        "name": "コマツ"
+      },
+      {
+        "code": "6326",
+        "name": "クボタ"
+      },
+      {
+        "code": "6367",
+        "name": "ダイキン工業"
+      },
+      {
+        "code": "6273",
+        "name": "SMC"
+      },
+      {
+        "code": "1802",
+        "name": "大林組"
+      },
+      {
+        "code": "1925",
+        "name": "大和ハウス工業"
+      },
+      {
+        "code": "1928",
+        "name": "積水ハウス"
+      },
+      {
+        "code": "8801",
+        "name": "三井不動産"
+      },
+      {
+        "code": "8802",
+        "name": "三菱地所"
+      },
+      {
+        "code": "8830",
+        "name": "住友不動産"
+      },
+      {
+        "code": "5401",
+        "name": "日本製鉄"
+      },
+      {
+        "code": "5411",
+        "name": "JFEホールディングス"
+      },
+      {
+        "code": "5713",
+        "name": "住友金属鉱山"
+      },
+      {
+        "code": "5802",
+        "name": "住友電気工業"
+      },
+      {
+        "code": "5803",
+        "name": "フジクラ"
+      },
+      {
+        "code": "6702",
+        "name": "富士通"
+      },
+      {
+        "code": "6701",
+        "name": "NEC"
+      },
+      {
+        "code": "4704",
+        "name": "トレンドマイクロ"
+      },
+      {
+        "code": "4307",
+        "name": "野村総合研究所"
+      },
+      {
+        "code": "6504",
+        "name": "富士電機"
+      },
+      {
+        "code": "6594",
+        "name": "ニデック"
+      },
+      {
+        "code": "7741",
+        "name": "HOYA"
+      },
+      {
+        "code": "4901",
+        "name": "富士フイルムホールディングス"
+      },
+      {
+        "code": "9735",
+        "name": "セコム"
+      },
+      {
+        "code": "6178",
+        "name": "日本郵政"
+      },
+      {
+        "code": "7182",
+        "name": "ゆうちょ銀行"
+      },
+      {
+        "code": "8309",
+        "name": "三井住友トラスト・ホールディングス"
+      },
+      {
+        "code": "8697",
+        "name": "日本取引所グループ"
+      },
+      {
+        "code": "8253",
+        "name": "クレディセゾン"
+      }
+    ],
+    "US": [
+      {
+        "code": "AAPL",
+        "name": "Apple"
+      },
+      {
+        "code": "MSFT",
+        "name": "Microsoft"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA"
+      },
+      {
+        "code": "AMZN",
+        "name": "Amazon"
+      },
+      {
+        "code": "GOOGL",
+        "name": "Alphabet"
+      },
+      {
+        "code": "META",
+        "name": "Meta Platforms"
+      },
+      {
+        "code": "TSLA",
+        "name": "Tesla"
+      },
+      {
+        "code": "AVGO",
+        "name": "Broadcom"
+      },
+      {
+        "code": "BRK-B",
+        "name": "Berkshire Hathaway"
+      },
+      {
+        "code": "JPM",
+        "name": "JPMorgan Chase"
+      },
+      {
+        "code": "V",
+        "name": "Visa"
+      },
+      {
+        "code": "MA",
+        "name": "Mastercard"
+      },
+      {
+        "code": "UNH",
+        "name": "UnitedHealth"
+      },
+      {
+        "code": "XOM",
+        "name": "Exxon Mobil"
+      },
+      {
+        "code": "JNJ",
+        "name": "Johnson & Johnson"
+      },
+      {
+        "code": "WMT",
+        "name": "Walmart"
+      },
+      {
+        "code": "PG",
+        "name": "Procter & Gamble"
+      },
+      {
+        "code": "HD",
+        "name": "Home Depot"
+      },
+      {
+        "code": "COST",
+        "name": "Costco"
+      },
+      {
+        "code": "ORCL",
+        "name": "Oracle"
+      },
+      {
+        "code": "MRK",
+        "name": "Merck"
+      },
+      {
+        "code": "ABBV",
+        "name": "AbbVie"
+      },
+      {
+        "code": "CVX",
+        "name": "Chevron"
+      },
+      {
+        "code": "PEP",
+        "name": "PepsiCo"
+      },
+      {
+        "code": "KO",
+        "name": "Coca-Cola"
+      },
+      {
+        "code": "BAC",
+        "name": "Bank of America"
+      },
+      {
+        "code": "NFLX",
+        "name": "Netflix"
+      },
+      {
+        "code": "AMD",
+        "name": "AMD"
+      },
+      {
+        "code": "CRM",
+        "name": "Salesforce"
+      },
+      {
+        "code": "ADBE",
+        "name": "Adobe"
+      },
+      {
+        "code": "CSCO",
+        "name": "Cisco"
+      },
+      {
+        "code": "TMO",
+        "name": "Thermo Fisher"
+      },
+      {
+        "code": "ACN",
+        "name": "Accenture"
+      },
+      {
+        "code": "LIN",
+        "name": "Linde"
+      },
+      {
+        "code": "MCD",
+        "name": "McDonald's"
+      },
+      {
+        "code": "DIS",
+        "name": "Disney"
+      },
+      {
+        "code": "WFC",
+        "name": "Wells Fargo"
+      },
+      {
+        "code": "QCOM",
+        "name": "Qualcomm"
+      },
+      {
+        "code": "TXN",
+        "name": "Texas Instruments"
+      },
+      {
+        "code": "INTU",
+        "name": "Intuit"
+      },
+      {
+        "code": "AMGN",
+        "name": "Amgen"
+      },
+      {
+        "code": "CAT",
+        "name": "Caterpillar"
+      },
+      {
+        "code": "GE",
+        "name": "GE Aerospace"
+      },
+      {
+        "code": "RTX",
+        "name": "RTX Corporation"
+      },
+      {
+        "code": "HON",
+        "name": "Honeywell"
+      },
+      {
+        "code": "UNP",
+        "name": "Union Pacific"
+      },
+      {
+        "code": "BA",
+        "name": "Boeing"
+      },
+      {
+        "code": "LMT",
+        "name": "Lockheed Martin"
+      },
+      {
+        "code": "SPGI",
+        "name": "S&P Global"
+      },
+      {
+        "code": "ISRG",
+        "name": "Intuitive Surgical"
+      },
+      {
+        "code": "BKNG",
+        "name": "Booking Holdings"
+      },
+      {
+        "code": "PGR",
+        "name": "Progressive"
+      },
+      {
+        "code": "SYK",
+        "name": "Stryker"
+      },
+      {
+        "code": "VRTX",
+        "name": "Vertex Pharmaceuticals"
+      },
+      {
+        "code": "PANW",
+        "name": "Palo Alto Networks"
+      },
+      {
+        "code": "KLAC",
+        "name": "KLA"
+      },
+      {
+        "code": "LRCX",
+        "name": "Lam Research"
+      },
+      {
+        "code": "AMAT",
+        "name": "Applied Materials"
+      },
+      {
+        "code": "MU",
+        "name": "Micron"
+      },
+      {
+        "code": "INTC",
+        "name": "Intel"
+      },
+      {
+        "code": "PLTR",
+        "name": "Palantir"
+      },
+      {
+        "code": "NOW",
+        "name": "ServiceNow"
+      },
+      {
+        "code": "UBER",
+        "name": "Uber"
+      },
+      {
+        "code": "SHW",
+        "name": "Sherwin-Williams"
+      },
+      {
+        "code": "DHR",
+        "name": "Danaher"
+      },
+      {
+        "code": "MDT",
+        "name": "Medtronic"
+      },
+      {
+        "code": "LOW",
+        "name": "Lowe's"
+      },
+      {
+        "code": "TJX",
+        "name": "TJX Companies"
+      },
+      {
+        "code": "NKE",
+        "name": "Nike"
+      },
+      {
+        "code": "SBUX",
+        "name": "Starbucks"
+      },
+      {
+        "code": "PYPL",
+        "name": "PayPal"
+      },
+      {
+        "code": "COIN",
+        "name": "Coinbase"
+      },
+      {
+        "code": "SNOW",
+        "name": "Snowflake"
+      },
+      {
+        "code": "CRWD",
+        "name": "CrowdStrike"
+      },
+      {
+        "code": "DELL",
+        "name": "Dell"
+      },
+      {
+        "code": "ANET",
+        "name": "Arista Networks"
+      },
+      {
+        "code": "APH",
+        "name": "Amphenol"
+      },
+      {
+        "code": "ETN",
+        "name": "Eaton"
+      },
+      {
+        "code": "EMR",
+        "name": "Emerson"
+      },
+      {
+        "code": "ITW",
+        "name": "Illinois Tool Works"
+      },
+      {
+        "code": "PH",
+        "name": "Parker Hannifin"
+      },
+      {
+        "code": "GEV",
+        "name": "GE Vernova"
+      },
+      {
+        "code": "VST",
+        "name": "Vistra"
+      },
+      {
+        "code": "CEG",
+        "name": "Constellation Energy"
+      },
+      {
+        "code": "NEE",
+        "name": "NextEra Energy"
+      },
+      {
+        "code": "DUK",
+        "name": "Duke Energy"
+      },
+      {
+        "code": "SO",
+        "name": "Southern Company"
+      },
+      {
+        "code": "AEP",
+        "name": "American Electric Power"
+      },
+      {
+        "code": "EXC",
+        "name": "Exelon"
+      },
+      {
+        "code": "COP",
+        "name": "ConocoPhillips"
+      },
+      {
+        "code": "EOG",
+        "name": "EOG Resources"
+      },
+      {
+        "code": "SLB",
+        "name": "SLB"
+      },
+      {
+        "code": "OXY",
+        "name": "Occidental Petroleum"
+      },
+      {
+        "code": "PSX",
+        "name": "Phillips 66"
+      },
+      {
+        "code": "MPC",
+        "name": "Marathon Petroleum"
+      },
+      {
+        "code": "VLO",
+        "name": "Valero Energy"
+      },
+      {
+        "code": "XEL",
+        "name": "Xcel Energy"
+      },
+      {
+        "code": "CB",
+        "name": "Chubb"
+      },
+      {
+        "code": "AJG",
+        "name": "Arthur J. Gallagher"
+      },
+      {
+        "code": "AON",
+        "name": "Aon"
+      },
+      {
+        "code": "MMC",
+        "name": "Marsh McLennan"
+      },
+      {
+        "code": "ICE",
+        "name": "Intercontinental Exchange"
+      },
+      {
+        "code": "CME",
+        "name": "CME Group"
+      },
+      {
+        "code": "AXP",
+        "name": "American Express"
+      },
+      {
+        "code": "GS",
+        "name": "Goldman Sachs"
+      },
+      {
+        "code": "MS",
+        "name": "Morgan Stanley"
+      },
+      {
+        "code": "BLK",
+        "name": "BlackRock"
+      },
+      {
+        "code": "SCHW",
+        "name": "Charles Schwab"
+      },
+      {
+        "code": "BK",
+        "name": "BNY Mellon"
+      },
+      {
+        "code": "C",
+        "name": "Citigroup"
+      },
+      {
+        "code": "USB",
+        "name": "U.S. Bancorp"
+      },
+      {
+        "code": "PNC",
+        "name": "PNC Financial"
+      },
+      {
+        "code": "COF",
+        "name": "Capital One"
+      },
+      {
+        "code": "MET",
+        "name": "MetLife"
+      },
+      {
+        "code": "PRU",
+        "name": "Prudential Financial"
+      },
+      {
+        "code": "AIG",
+        "name": "AIG"
+      },
+      {
+        "code": "ALL",
+        "name": "Allstate"
+      },
+      {
+        "code": "TRV",
+        "name": "Travelers"
+      },
+      {
+        "code": "MAR",
+        "name": "Marriott"
+      },
+      {
+        "code": "HLT",
+        "name": "Hilton"
+      },
+      {
+        "code": "LULU",
+        "name": "Lululemon"
+      },
+      {
+        "code": "ROST",
+        "name": "Ross Stores"
+      },
+      {
+        "code": "ORLY",
+        "name": "O'Reilly Automotive"
+      },
+      {
+        "code": "AZO",
+        "name": "AutoZone"
+      },
+      {
+        "code": "CTAS",
+        "name": "Cintas"
+      },
+      {
+        "code": "WM",
+        "name": "Waste Management"
+      },
+      {
+        "code": "RSG",
+        "name": "Republic Services"
+      },
+      {
+        "code": "NXPI",
+        "name": "NXP Semiconductors"
+      },
+      {
+        "code": "ADI",
+        "name": "Analog Devices"
+      },
+      {
+        "code": "MRVL",
+        "name": "Marvell Technology"
+      },
+      {
+        "code": "ON",
+        "name": "ON Semiconductor"
+      },
+      {
+        "code": "ASML",
+        "name": "ASML Holding"
+      }
+    ],
+    "TW": [
+      {
+        "code": "2330",
+        "name": "台積電"
+      },
+      {
+        "code": "2317",
+        "name": "鴻海"
+      },
+      {
+        "code": "2454",
+        "name": "聯發科"
+      },
+      {
+        "code": "2308",
+        "name": "台達電"
+      },
+      {
+        "code": "2382",
+        "name": "廣達"
+      },
+      {
+        "code": "2357",
+        "name": "華碩"
+      },
+      {
+        "code": "3231",
+        "name": "緯創"
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱"
+      },
+      {
+        "code": "2303",
+        "name": "聯電"
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控"
+      },
+      {
+        "code": "2408",
+        "name": "南亞科"
+      },
+      {
+        "code": "3008",
+        "name": "大立光"
+      },
+      {
+        "code": "2412",
+        "name": "中華電信"
+      },
+      {
+        "code": "4904",
+        "name": "遠傳"
+      },
+      {
+        "code": "3045",
+        "name": "台灣大哥大"
+      },
+      {
+        "code": "1301",
+        "name": "台塑"
+      },
+      {
+        "code": "1303",
+        "name": "南亞塑膠"
+      },
+      {
+        "code": "1326",
+        "name": "台化"
+      },
+      {
+        "code": "2002",
+        "name": "中鋼"
+      },
+      {
+        "code": "1101",
+        "name": "台泥"
+      },
+      {
+        "code": "2603",
+        "name": "長榮海運"
+      },
+      {
+        "code": "2609",
+        "name": "陽明海運"
+      },
+      {
+        "code": "2615",
+        "name": "萬海航運"
+      },
+      {
+        "code": "2207",
+        "name": "和泰車"
+      },
+      {
+        "code": "2201",
+        "name": "裕隆汽車"
+      },
+      {
+        "code": "2301",
+        "name": "光寶科技"
+      },
+      {
+        "code": "2327",
+        "name": "國巨"
+      },
+      {
+        "code": "2409",
+        "name": "友達光電"
+      },
+      {
+        "code": "2882",
+        "name": "國泰金控"
+      },
+      {
+        "code": "2881",
+        "name": "富邦金控"
+      },
+      {
+        "code": "2891",
+        "name": "中信金控"
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金控"
+      },
+      {
+        "code": "2884",
+        "name": "玉山金控"
+      },
+      {
+        "code": "2885",
+        "name": "元大金控"
+      },
+      {
+        "code": "2883",
+        "name": "凱基金控"
+      },
+      {
+        "code": "2880",
+        "name": "華南金控"
+      },
+      {
+        "code": "2892",
+        "name": "第一金控"
+      },
+      {
+        "code": "2801",
+        "name": "彰化銀行"
+      },
+      {
+        "code": "2204",
+        "name": "中華汽車"
+      },
+      {
+        "code": "9910",
+        "name": "豐泰"
+      },
+      {
+        "code": "2912",
+        "name": "統一超商"
+      },
+      {
+        "code": "1216",
+        "name": "統一企業"
+      },
+      {
+        "code": "3034",
+        "name": "聯詠科技"
+      },
+      {
+        "code": "3037",
+        "name": "欣興電子"
+      },
+      {
+        "code": "3702",
+        "name": "大聯大"
+      },
+      {
+        "code": "2347",
+        "name": "聯強國際"
+      },
+      {
+        "code": "2610",
+        "name": "中華航空"
+      },
+      {
+        "code": "2618",
+        "name": "長榮航空"
+      },
+      {
+        "code": "2498",
+        "name": "宏達電"
+      },
+      {
+        "code": "2376",
+        "name": "技嘉"
+      },
+      {
+        "code": "2377",
+        "name": "微星"
+      },
+      {
+        "code": "2356",
+        "name": "英業達"
+      },
+      {
+        "code": "2385",
+        "name": "群光電子"
+      },
+      {
+        "code": "2353",
+        "name": "宏碁"
+      },
+      {
+        "code": "2395",
+        "name": "研華"
+      },
+      {
+        "code": "2383",
+        "name": "台光電"
+      },
+      {
+        "code": "2324",
+        "name": "仁寶電腦"
+      },
+      {
+        "code": "2354",
+        "name": "鴻準"
+      },
+      {
+        "code": "3044",
+        "name": "健鼎科技"
+      },
+      {
+        "code": "6239",
+        "name": "力成科技"
+      },
+      {
+        "code": "3017",
+        "name": "奇鋐科技"
+      },
+      {
+        "code": "3324",
+        "name": "雙鴻科技"
+      },
+      {
+        "code": "5522",
+        "name": "遠雄"
+      },
+      {
+        "code": "1590",
+        "name": "亞德客-KY"
+      },
+      {
+        "code": "2049",
+        "name": "上銀科技"
+      }
+    ],
+    "BR": [
+      {
+        "code": "PETR4",
+        "name": "Petrobras"
+      },
+      {
+        "code": "VALE3",
+        "name": "Vale"
+      },
+      {
+        "code": "ITUB4",
+        "name": "Itaú Unibanco"
+      },
+      {
+        "code": "BBDC4",
+        "name": "Bradesco"
+      },
+      {
+        "code": "BBAS3",
+        "name": "Banco do Brasil"
+      },
+      {
+        "code": "ABEV3",
+        "name": "Ambev"
+      },
+      {
+        "code": "B3SA3",
+        "name": "B3"
+      },
+      {
+        "code": "WEGE3",
+        "name": "WEG"
+      },
+      {
+        "code": "ITAUSA",
+        "name": "Itaúsa"
+      },
+      {
+        "code": "BBDC3",
+        "name": "Bradesco (ON)"
+      },
+      {
+        "code": "SANB11",
+        "name": "Santander Brasil"
+      },
+      {
+        "code": "RDOR3",
+        "name": "Rede D'Or"
+      },
+      {
+        "code": "PRIO3",
+        "name": "PRIO"
+      },
+      {
+        "code": "SUZB3",
+        "name": "Suzano"
+      },
+      {
+        "code": "GGBR4",
+        "name": "Gerdau"
+      },
+      {
+        "code": "CSNA3",
+        "name": "CSN"
+      },
+      {
+        "code": "EMBR3",
+        "name": "Embraer"
+      },
+      {
+        "code": "LREN3",
+        "name": "Lojas Renner"
+      },
+      {
+        "code": "MGLU3",
+        "name": "Magazine Luiza"
+      },
+      {
+        "code": "VIVT3",
+        "name": "Telefônica Brasil"
+      },
+      {
+        "code": "TIMS3",
+        "name": "TIM Brasil"
+      },
+      {
+        "code": "EQTL3",
+        "name": "Equatorial Energia"
+      },
+      {
+        "code": "CPLE6",
+        "name": "Copel"
+      },
+      {
+        "code": "CMIG4",
+        "name": "Cemig"
+      },
+      {
+        "code": "ELET3",
+        "name": "Eletrobras"
+      },
+      {
+        "code": "TAEE11",
+        "name": "Taesa"
+      },
+      {
+        "code": "TRPL4",
+        "name": "ISA Energia Brasil"
+      },
+      {
+        "code": "SBSP3",
+        "name": "Sabesp"
+      },
+      {
+        "code": "RENT3",
+        "name": "Localiza"
+      },
+      {
+        "code": "JBSS3",
+        "name": "JBS"
+      },
+      {
+        "code": "BRFS3",
+        "name": "BRF"
+      },
+      {
+        "code": "MRFG3",
+        "name": "Marfrig"
+      },
+      {
+        "code": "CRFB3",
+        "name": "Carrefour Brasil"
+      },
+      {
+        "code": "ASAI3",
+        "name": "Assaí"
+      },
+      {
+        "code": "VBBR3",
+        "name": "Vibra Energia"
+      },
+      {
+        "code": "UGPA3",
+        "name": "Ultrapar"
+      },
+      {
+        "code": "RAIZ4",
+        "name": "Raízen"
+      },
+      {
+        "code": "BPAC11",
+        "name": "BTG Pactual"
+      },
+      {
+        "code": "CSAN3",
+        "name": "Cosan"
+      },
+      {
+        "code": "NTCO3",
+        "name": "Natura &Co"
+      },
+      {
+        "code": "TOTS3",
+        "name": "Totvs"
+      },
+      {
+        "code": "HAPV3",
+        "name": "Hapvida"
+      },
+      {
+        "code": "FLRY3",
+        "name": "Fleury"
+      },
+      {
+        "code": "DASA3",
+        "name": "Dasa"
+      },
+      {
+        "code": "HYPE3",
+        "name": "Hypera"
+      },
+      {
+        "code": "CVCB3",
+        "name": "CVC Brasil"
+      },
+      {
+        "code": "CYRE3",
+        "name": "Cyrela"
+      },
+      {
+        "code": "EZTC3",
+        "name": "EZTEC"
+      },
+      {
+        "code": "MRVE3",
+        "name": "MRV"
+      },
+      {
+        "code": "CCR3",
+        "name": "CCR"
+      },
+      {
+        "code": "ECOR3",
+        "name": "EcoRodovias"
+      },
+      {
+        "code": "GOAU4",
+        "name": "Gerdau Metalúrgica"
+      },
+      {
+        "code": "USIM5",
+        "name": "Usiminas"
+      },
+      {
+        "code": "BRKM5",
+        "name": "Braskem"
+      },
+      {
+        "code": "MULT3",
+        "name": "Multiplan"
+      },
+      {
+        "code": "AZZA3",
+        "name": "Azzas 2154"
+      },
+      {
+        "code": "CURY3",
+        "name": "Cury"
+      },
+      {
+        "code": "DIRR3",
+        "name": "Direcional"
+      },
+      {
+        "code": "SMTO3",
+        "name": "São Martinho"
+      },
+      {
+        "code": "UNIP6",
+        "name": "Unipar"
+      },
+      {
+        "code": "TUPY3",
+        "name": "Tupy"
+      },
+      {
+        "code": "SLCE3",
+        "name": "SLC Agrícola"
+      },
+      {
+        "code": "AGRO3",
+        "name": "BrasilAgro"
+      },
+      {
+        "code": "JHSF3",
+        "name": "JHSF"
+      },
+      {
+        "code": "LOGG3",
+        "name": "Log Commercial Properties"
+      },
+      {
+        "code": "BEEF3",
+        "name": "Minerva"
+      },
+      {
+        "code": "MOVI3",
+        "name": "Movida"
+      }
+    ],
+    "DE": [
+      {
+        "code": "SAP",
+        "name": "SAP"
+      },
+      {
+        "code": "SIE",
+        "name": "Siemens"
+      },
+      {
+        "code": "ALV",
+        "name": "Allianz"
+      },
+      {
+        "code": "DTE",
+        "name": "Deutsche Telekom"
+      },
+      {
+        "code": "MUV2",
+        "name": "Munich Re"
+      },
+      {
+        "code": "BMW",
+        "name": "BMW"
+      },
+      {
+        "code": "MBG",
+        "name": "Mercedes-Benz Group"
+      },
+      {
+        "code": "VOW3",
+        "name": "Volkswagen"
+      },
+      {
+        "code": "AIR",
+        "name": "Airbus"
+      },
+      {
+        "code": "SHL",
+        "name": "Siemens Healthineers"
+      },
+      {
+        "code": "BAS",
+        "name": "BASF"
+      },
+      {
+        "code": "BAYN",
+        "name": "Bayer"
+      },
+      {
+        "code": "FRE",
+        "name": "Fresenius"
+      },
+      {
+        "code": "RWE",
+        "name": "RWE"
+      },
+      {
+        "code": "EOAN",
+        "name": "E.ON"
+      },
+      {
+        "code": "DBK",
+        "name": "Deutsche Bank"
+      },
+      {
+        "code": "CBK",
+        "name": "Commerzbank"
+      },
+      {
+        "code": "HEN3",
+        "name": "Henkel"
+      },
+      {
+        "code": "IFX",
+        "name": "Infineon"
+      },
+      {
+        "code": "ADS",
+        "name": "adidas"
+      },
+      {
+        "code": "PUM",
+        "name": "Puma"
+      },
+      {
+        "code": "VNA",
+        "name": "Vonovia"
+      },
+      {
+        "code": "ENR",
+        "name": "Siemens Energy"
+      },
+      {
+        "code": "HEI",
+        "name": "Heidelberg Materials"
+      },
+      {
+        "code": "QIA",
+        "name": "Qiagen"
+      },
+      {
+        "code": "FME",
+        "name": "Fresenius Medical Care"
+      },
+      {
+        "code": "SY1",
+        "name": "Symrise"
+      },
+      {
+        "code": "CON",
+        "name": "Continental"
+      },
+      {
+        "code": "NEM",
+        "name": "Nemetschek"
+      },
+      {
+        "code": "BEI",
+        "name": "Beiersdorf"
+      },
+      {
+        "code": "MRK",
+        "name": "Merck KGaA"
+      },
+      {
+        "code": "BNR",
+        "name": "Brenntag"
+      },
+      {
+        "code": "R3NK",
+        "name": "RENK Group"
+      },
+      {
+        "code": "KGX",
+        "name": "KION Group"
+      },
+      {
+        "code": "SRT3",
+        "name": "Sartorius"
+      },
+      {
+        "code": "G1A",
+        "name": "GEA Group"
+      },
+      {
+        "code": "MTX",
+        "name": "MTU Aero Engines"
+      },
+      {
+        "code": "LHA",
+        "name": "Lufthansa"
+      },
+      {
+        "code": "TKA",
+        "name": "thyssenkrupp"
+      },
+      {
+        "code": "EVT",
+        "name": "Evotec"
+      },
+      {
+        "code": "WCH",
+        "name": "Wacker Chemie"
+      },
+      {
+        "code": "BOSS",
+        "name": "Hugo Boss"
+      },
+      {
+        "code": "ZAL",
+        "name": "Zalando"
+      },
+      {
+        "code": "DTG",
+        "name": "Daimler Truck"
+      },
+      {
+        "code": "RAA",
+        "name": "Rational"
+      },
+      {
+        "code": "B4B",
+        "name": "Metro"
+      },
+      {
+        "code": "TEG",
+        "name": "TAG Immobilien"
+      },
+      {
+        "code": "LEG",
+        "name": "LEG Immobilien"
+      },
+      {
+        "code": "PAH3",
+        "name": "Porsche SE"
+      },
+      {
+        "code": "P911",
+        "name": "Porsche AG"
+      }
+    ],
+    "FR": [
+      {
+        "code": "MC",
+        "name": "LVMH"
+      },
+      {
+        "code": "OR",
+        "name": "L'Oréal"
+      },
+      {
+        "code": "SAN",
+        "name": "Sanofi"
+      },
+      {
+        "code": "AIR",
+        "name": "Airbus"
+      },
+      {
+        "code": "SU",
+        "name": "Schneider Electric"
+      },
+      {
+        "code": "AI",
+        "name": "Air Liquide"
+      },
+      {
+        "code": "BNP",
+        "name": "BNP Paribas"
+      },
+      {
+        "code": "GLE",
+        "name": "Société Générale"
+      },
+      {
+        "code": "ACA",
+        "name": "Crédit Agricole"
+      },
+      {
+        "code": "CS",
+        "name": "AXA"
+      },
+      {
+        "code": "TTE",
+        "name": "TotalEnergies"
+      },
+      {
+        "code": "ENGI",
+        "name": "Engie"
+      },
+      {
+        "code": "CAP",
+        "name": "Capgemini"
+      },
+      {
+        "code": "DG",
+        "name": "Vinci"
+      },
+      {
+        "code": "VIE",
+        "name": "Veolia"
+      },
+      {
+        "code": "RNO",
+        "name": "Renault"
+      },
+      {
+        "code": "STLAP",
+        "name": "Stellantis"
+      },
+      {
+        "code": "KER",
+        "name": "Kering"
+      },
+      {
+        "code": "RMS",
+        "name": "Hermès"
+      },
+      {
+        "code": "EL",
+        "name": "EssilorLuxottica"
+      },
+      {
+        "code": "BN",
+        "name": "Danone"
+      },
+      {
+        "code": "RI",
+        "name": "Pernod Ricard"
+      },
+      {
+        "code": "ML",
+        "name": "Michelin"
+      },
+      {
+        "code": "HO",
+        "name": "Thales"
+      },
+      {
+        "code": "SAF",
+        "name": "Safran"
+      },
+      {
+        "code": "AM",
+        "name": "Dassault Aviation"
+      },
+      {
+        "code": "DSY",
+        "name": "Dassault Systèmes"
+      },
+      {
+        "code": "STMPA",
+        "name": "STMicroelectronics"
+      },
+      {
+        "code": "PUB",
+        "name": "Publicis Groupe"
+      },
+      {
+        "code": "ORA",
+        "name": "Orange"
+      },
+      {
+        "code": "SGO",
+        "name": "Saint-Gobain"
+      },
+      {
+        "code": "LR",
+        "name": "Legrand"
+      },
+      {
+        "code": "EN",
+        "name": "Bouygues"
+      },
+      {
+        "code": "ERF",
+        "name": "Eurofins Scientific"
+      },
+      {
+        "code": "SCR",
+        "name": "SCOR"
+      },
+      {
+        "code": "ALO",
+        "name": "Alstom"
+      },
+      {
+        "code": "FR",
+        "name": "Valeo"
+      },
+      {
+        "code": "CA",
+        "name": "Carrefour"
+      },
+      {
+        "code": "VK",
+        "name": "Vallourec"
+      },
+      {
+        "code": "SW",
+        "name": "Sodexo"
+      },
+      {
+        "code": "TEP",
+        "name": "Teleperformance"
+      },
+      {
+        "code": "UBI",
+        "name": "Ubisoft"
+      },
+      {
+        "code": "NEX",
+        "name": "Nexans"
+      },
+      {
+        "code": "FDJ",
+        "name": "FDJ United"
+      },
+      {
+        "code": "GTT",
+        "name": "Gaztransport & Technigaz"
+      },
+      {
+        "code": "IPN",
+        "name": "Ipsen"
+      }
+    ],
+    "ES": [
+      {
+        "code": "SAN",
+        "name": "Banco Santander"
+      },
+      {
+        "code": "BBVA",
+        "name": "BBVA"
+      },
+      {
+        "code": "ITX",
+        "name": "Inditex"
+      },
+      {
+        "code": "IBE",
+        "name": "Iberdrola"
+      },
+      {
+        "code": "TEF",
+        "name": "Telefónica"
+      },
+      {
+        "code": "REP",
+        "name": "Repsol"
+      },
+      {
+        "code": "ACS",
+        "name": "ACS"
+      },
+      {
+        "code": "AENA",
+        "name": "Aena"
+      },
+      {
+        "code": "AMS",
+        "name": "Amadeus IT"
+      },
+      {
+        "code": "CABK",
+        "name": "CaixaBank"
+      },
+      {
+        "code": "BKT",
+        "name": "Bankinter"
+      },
+      {
+        "code": "MRL",
+        "name": "Merlin Properties"
+      },
+      {
+        "code": "CLNX",
+        "name": "Cellnex"
+      },
+      {
+        "code": "ENG",
+        "name": "Enagás"
+      },
+      {
+        "code": "RED",
+        "name": "Redeia"
+      },
+      {
+        "code": "IDR",
+        "name": "Indra Sistemas"
+      },
+      {
+        "code": "GRF",
+        "name": "Grifols"
+      },
+      {
+        "code": "VIS",
+        "name": "Viscofan"
+      },
+      {
+        "code": "ACX",
+        "name": "Acerinox"
+      },
+      {
+        "code": "MTS",
+        "name": "ArcelorMittal"
+      },
+      {
+        "code": "COL",
+        "name": "Inmobiliaria Colonial"
+      },
+      {
+        "code": "GEST",
+        "name": "Gestamp Automoción"
+      },
+      {
+        "code": "ROVI",
+        "name": "Laboratorios Rovi"
+      },
+      {
+        "code": "CIE",
+        "name": "CIE Automotive"
+      },
+      {
+        "code": "ELE",
+        "name": "Endesa"
+      },
+      {
+        "code": "NTGY",
+        "name": "Naturgy"
+      },
+      {
+        "code": "ANA",
+        "name": "Acciona"
+      },
+      {
+        "code": "SCYR",
+        "name": "Sacyr"
+      },
+      {
+        "code": "FCC",
+        "name": "FCC"
+      },
+      {
+        "code": "LOG",
+        "name": "Logista"
+      },
+      {
+        "code": "IAG",
+        "name": "IAG"
+      },
+      {
+        "code": "BME",
+        "name": "BME"
+      },
+      {
+        "code": "TRE",
+        "name": "Técnicas Reunidas"
+      },
+      {
+        "code": "OHLA",
+        "name": "OHLA"
+      },
+      {
+        "code": "FAE",
+        "name": "Faes Farma"
+      },
+      {
+        "code": "TUB",
+        "name": "Tubacex"
+      }
+    ],
+    "ID": [
+      {
+        "code": "BBCA",
+        "name": "Bank Central Asia"
+      },
+      {
+        "code": "BBRI",
+        "name": "Bank Rakyat Indonesia"
+      },
+      {
+        "code": "BMRI",
+        "name": "Bank Mandiri"
+      },
+      {
+        "code": "BBNI",
+        "name": "Bank Negara Indonesia"
+      },
+      {
+        "code": "TLKM",
+        "name": "Telkom Indonesia"
+      },
+      {
+        "code": "ASII",
+        "name": "Astra International"
+      },
+      {
+        "code": "UNVR",
+        "name": "Unilever Indonesia"
+      },
+      {
+        "code": "ICBP",
+        "name": "Indofood CBP"
+      },
+      {
+        "code": "INDF",
+        "name": "Indofood Sukses Makmur"
+      },
+      {
+        "code": "GOTO",
+        "name": "GoTo Gojek Tokopedia"
+      },
+      {
+        "code": "ADRO",
+        "name": "Alamtri Resources"
+      },
+      {
+        "code": "PTBA",
+        "name": "Bukit Asam"
+      },
+      {
+        "code": "ITMG",
+        "name": "Indo Tambangraya Megah"
+      },
+      {
+        "code": "HRUM",
+        "name": "Harum Energy"
+      },
+      {
+        "code": "INCO",
+        "name": "Vale Indonesia"
+      },
+      {
+        "code": "ANTM",
+        "name": "Aneka Tambang"
+      },
+      {
+        "code": "TINS",
+        "name": "Timah"
+      },
+      {
+        "code": "MDKA",
+        "name": "Merdeka Copper Gold"
+      },
+      {
+        "code": "AMRT",
+        "name": "Sumber Alfaria Trijaya"
+      },
+      {
+        "code": "MAPI",
+        "name": "MAP Aktif Adiperkasa"
+      },
+      {
+        "code": "ACES",
+        "name": "Aspirasi Hidup Indonesia"
+      },
+      {
+        "code": "ERAA",
+        "name": "Erajaya Swasembada"
+      },
+      {
+        "code": "KLBF",
+        "name": "Kalbe Farma"
+      },
+      {
+        "code": "KAEF",
+        "name": "Kimia Farma"
+      },
+      {
+        "code": "PWON",
+        "name": "Pakuwon Jati"
+      },
+      {
+        "code": "BSDE",
+        "name": "Bumi Serpong Damai"
+      },
+      {
+        "code": "CTRA",
+        "name": "Ciputra Development"
+      },
+      {
+        "code": "SMRA",
+        "name": "Summarecon Agung"
+      },
+      {
+        "code": "LPKR",
+        "name": "Lippo Karawaci"
+      },
+      {
+        "code": "CPIN",
+        "name": "Charoen Pokphand Indonesia"
+      },
+      {
+        "code": "JPFA",
+        "name": "Japfa Comfeed Indonesia"
+      },
+      {
+        "code": "MAIN",
+        "name": "Malindo Feedmill"
+      },
+      {
+        "code": "BRPT",
+        "name": "Barito Pacific"
+      },
+      {
+        "code": "BUKA",
+        "name": "Bukalapak"
+      },
+      {
+        "code": "EMTK",
+        "name": "Elang Mahkota Teknologi"
+      },
+      {
+        "code": "SCMA",
+        "name": "Surya Citra Media"
+      },
+      {
+        "code": "MNCN",
+        "name": "Media Nusantara Citra"
+      },
+      {
+        "code": "TAPG",
+        "name": "Triputra Agro Persada"
+      },
+      {
+        "code": "AALI",
+        "name": "Astra Agro Lestari"
+      },
+      {
+        "code": "LSIP",
+        "name": "PP London Sumatra Indonesia"
+      },
+      {
+        "code": "DSNG",
+        "name": "Dharma Satya Nusantara"
+      },
+      {
+        "code": "SIMP",
+        "name": "Salim Ivomas Pratama"
+      },
+      {
+        "code": "INKP",
+        "name": "Indah Kiat Pulp & Paper"
+      },
+      {
+        "code": "UNTR",
+        "name": "United Tractors"
+      },
+      {
+        "code": "HEXA",
+        "name": "Hexindo Adiperkasa"
+      },
+      {
+        "code": "AUTO",
+        "name": "Astra Otoparts"
+      },
+      {
+        "code": "GJTL",
+        "name": "Gajah Tunggal"
+      },
+      {
+        "code": "SIDO",
+        "name": "Industri Jamu & Farmasi Sido Muncul"
+      },
+      {
+        "code": "SULI",
+        "name": "SLJ Global"
+      },
+      {
+        "code": "CUAN",
+        "name": "Petrindo Jaya Kreasi"
+      },
+      {
+        "code": "PTRO",
+        "name": "Petrosea"
+      },
+      {
+        "code": "RAJA",
+        "name": "Rukun Raharja"
+      },
+      {
+        "code": "PGAS",
+        "name": "Perusahaan Gas Negara"
+      },
+      {
+        "code": "AKRA",
+        "name": "AKR Corporindo"
+      },
+      {
+        "code": "MEDC",
+        "name": "Medco Energi Internasional"
+      },
+      {
+        "code": "INDY",
+        "name": "Indika Energy"
+      },
+      {
+        "code": "ESSA",
+        "name": "Essa Industries Indonesia"
+      },
+      {
+        "code": "BRMS",
+        "name": "Bumi Resources Minerals"
+      }
+    ],
+    "VN": [
+      {
+        "code": "VJC",
+        "name": "Vietjet Aviation"
+      },
+      {
+        "code": "VNM",
+        "name": "Vinamilk"
+      },
+      {
+        "code": "VCB",
+        "name": "Vietcombank"
+      },
+      {
+        "code": "BID",
+        "name": "BIDV"
+      },
+      {
+        "code": "CTG",
+        "name": "VietinBank"
+      },
+      {
+        "code": "TCB",
+        "name": "Techcombank"
+      },
+      {
+        "code": "MBB",
+        "name": "Military Bank"
+      },
+      {
+        "code": "ACB",
+        "name": "Asia Commercial Bank"
+      },
+      {
+        "code": "VPB",
+        "name": "VPBank"
+      },
+      {
+        "code": "HPG",
+        "name": "Hoa Phat Group"
+      },
+      {
+        "code": "VIC",
+        "name": "Vingroup"
+      },
+      {
+        "code": "VHM",
+        "name": "Vinhomes"
+      },
+      {
+        "code": "VRE",
+        "name": "Vincom Retail"
+      },
+      {
+        "code": "GAS",
+        "name": "PetroVietnam Gas"
+      },
+      {
+        "code": "POW",
+        "name": "PetroVietnam Power"
+      },
+      {
+        "code": "PLX",
+        "name": "Petrolimex"
+      },
+      {
+        "code": "FPT",
+        "name": "FPT Corporation"
+      },
+      {
+        "code": "MWG",
+        "name": "Mobile World"
+      },
+      {
+        "code": "MSN",
+        "name": "Masan Group"
+      },
+      {
+        "code": "HSG",
+        "name": "Hoa Sen Group"
+      },
+      {
+        "code": "NKG",
+        "name": "Nam Kim Steel"
+      },
+      {
+        "code": "SSI",
+        "name": "SSI Securities"
+      },
+      {
+        "code": "VND",
+        "name": "VNDirect Securities"
+      },
+      {
+        "code": "HCM",
+        "name": "HSC Securities"
+      },
+      {
+        "code": "VCI",
+        "name": "Vietcap Securities"
+      },
+      {
+        "code": "SHS",
+        "name": "Saigon - Hanoi Securities"
+      },
+      {
+        "code": "VIX",
+        "name": "VIX Securities"
+      },
+      {
+        "code": "DIG",
+        "name": "DIC Corporation"
+      },
+      {
+        "code": "PDR",
+        "name": "Phat Dat Real Estate"
+      },
+      {
+        "code": "DXG",
+        "name": "Dat Xanh Group"
+      },
+      {
+        "code": "KDH",
+        "name": "Khang Dien House"
+      },
+      {
+        "code": "NLG",
+        "name": "Nam Long Group"
+      },
+      {
+        "code": "REE",
+        "name": "REE Corporation"
+      },
+      {
+        "code": "GEX",
+        "name": "Gelex Group"
+      },
+      {
+        "code": "PC1",
+        "name": "PC1 Group"
+      },
+      {
+        "code": "VCG",
+        "name": "Vietnam Construction and Import-Export"
+      },
+      {
+        "code": "HT1",
+        "name": "Vicem Ha Tien Cement"
+      },
+      {
+        "code": "BCC",
+        "name": "Bim Son Cement"
+      },
+      {
+        "code": "HBC",
+        "name": "Hoa Binh Construction"
+      },
+      {
+        "code": "VCS",
+        "name": "Vicostone"
+      },
+      {
+        "code": "VGC",
+        "name": "Viglacera"
+      },
+      {
+        "code": "BMP",
+        "name": "Binh Minh Plastics"
+      },
+      {
+        "code": "DGC",
+        "name": "Duc Giang Chemicals"
+      },
+      {
+        "code": "DCM",
+        "name": "PV DAP Ca Mau"
+      },
+      {
+        "code": "PVS",
+        "name": "PetroVietnam Technical Services"
+      },
+      {
+        "code": "PVD",
+        "name": "PetroVietnam Drilling"
+      },
+      {
+        "code": "PVT",
+        "name": "PetroVietnam Transportation"
+      },
+      {
+        "code": "BSR",
+        "name": "Binh Son Refining"
+      },
+      {
+        "code": "OIL",
+        "name": "PetroVietnam Oil"
+      },
+      {
+        "code": "NT2",
+        "name": "Nhon Trach 2 Power"
+      },
+      {
+        "code": "GMD",
+        "name": "Gemadept"
+      },
+      {
+        "code": "SCS",
+        "name": "Saigon Cargo Service"
+      },
+      {
+        "code": "CII",
+        "name": "Ho Chi Minh City Infrastructure"
+      },
+      {
+        "code": "HAH",
+        "name": "Hai An Transport"
+      },
+      {
+        "code": "VOS",
+        "name": "Vietnam Ocean Shipping"
+      },
+      {
+        "code": "GVR",
+        "name": "Vietnam Rubber Group"
+      },
+      {
+        "code": "PAN",
+        "name": "Pan Group"
+      },
+      {
+        "code": "SAB",
+        "name": "Sabeco"
+      },
+      {
+        "code": "QNS",
+        "name": "Quang Ngai Sugar"
+      },
+      {
+        "code": "VHC",
+        "name": "Vinh Hoan"
+      },
+      {
+        "code": "ANV",
+        "name": "Nam Viet"
+      },
+      {
+        "code": "IDI",
+        "name": "IDI International"
+      },
+      {
+        "code": "PET",
+        "name": "PetroVietnam General Services"
+      }
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- VCP돌파 투자노트 기본(en) 문자열 — tools/gen_strings.py 로 생성 -->
+    <string name="asof_basis_prev">Previous confirmed close basis</string>
+    <string name="asof_basis_today">Today\'s close basis</string>
+    <string name="bt_badge_hit1r">+1R reached</string>
+    <string name="bt_badge_hit3r">+3R target reached</string>
+    <string name="bt_badge_hold">Holding</string>
+    <string name="bt_badge_stop">Stop hit</string>
+    <string name="bt_basis_latest">latest %1$s %2$s (%3$s)</string>
+    <string name="bt_basis_latest_nonote">latest %1$s %2$s</string>
+    <string name="bt_basis_rec">Recommended %1$s %2$s</string>
+    <string name="bt_chart_sub" formatted="false">The 0% dashed line is the recommended close. Thick line = equal-weight portfolio. Tap the chart to inspect a day.</string>
+    <string name="bt_chart_title">Daily return</string>
+    <string name="bt_date_label">Date (YYYY-MM-DD)</string>
+    <string name="bt_days_sub">Trading days only. Days you entered manually are tagged \'Manual\'.</string>
+    <string name="bt_days_title">Daily details</string>
+    <string name="bt_delete_day">Delete this date</string>
+    <string name="bt_fee_note">Fees and taxes not included.</string>
+    <string name="bt_form_sub">Enter closing prices to simulate right away. Re-entering the same date edits it.</string>
+    <string name="bt_form_title">Add / edit a daily price manually</string>
+    <string name="bt_legend_port">Portfolio</string>
+    <string name="bt_levels">Entry %1$s · Stop %2$s · +1R %3$s · 3R target %4$s</string>
+    <string name="bt_mae">Portfolio MAE (max drawdown)</string>
+    <string name="bt_mfe">Portfolio MFE (max gain)</string>
+    <string name="bt_msg_date_early">Enter a date after the recommendation day (%1$s).</string>
+    <string name="bt_msg_date_invalid">Enter a valid date (YYYY-MM-DD).</string>
+    <string name="bt_msg_deleted">%1$s manual prices deleted.</string>
+    <string name="bt_msg_price_invalid">Enter %1$s price as a number.</string>
+    <string name="bt_msg_reset_done">Deleted all manually entered prices.</string>
+    <string name="bt_msg_reset_none">No manual prices to delete.</string>
+    <string name="bt_msg_saved">%1$s prices saved. Re-entering the same date edits them.</string>
+    <string name="bt_no_track">No trading day after the recommendation yet. Add a daily price below to start tracking.</string>
+    <string name="bt_pnl">Unrealized P&amp;L</string>
+    <string name="bt_port_caption">%1$s %2$s basis · Principal %3$s · Equal weight 1/%4$d</string>
+    <string name="bt_port_return">Portfolio total return</string>
+    <string name="bt_price_label">%1$s price</string>
+    <string name="bt_principal_label">Investment amount</string>
+    <string name="bt_reset">Reset</string>
+    <string name="bt_round_fmt">Round %1$d · %2$s %3$s</string>
+    <string name="bt_save">Save prices for this date</string>
+    <string name="bt_stat_mae">MAE max drawdown</string>
+    <string name="bt_stat_mfe">MFE max gain</string>
+    <string name="bt_stocks_title">Stock status</string>
+    <string name="bt_tip_fmt">%1$s · Portfolio %2$s (%3$s) · %4$s</string>
+    <string name="bt_value_label">Value</string>
+    <string name="btn_add_to_calc">Use in calculator</string>
+    <string name="calc_account">Total account</string>
+    <string name="calc_entry">Entry price</string>
+    <string name="calc_err_account">Enter the total account amount.</string>
+    <string name="calc_err_entry_stop">Enter entry and stop prices to calculate size and targets.</string>
+    <string name="calc_err_losspct">Enter max loss ％ greater than 0 and up to 100.</string>
+    <string name="calc_err_stop_ge">Stop price must be lower than the entry price.</string>
+    <string name="calc_invest">Recommended investment</string>
+    <string name="calc_limit_adjust">Risk limit allows %1$s shares; adjusted to %2$s by the account limit.</string>
+    <string name="calc_limit_afford0">One share (%1$s) costs more than the total account.</string>
+    <string name="calc_limit_riskqty0">Max loss (%1$s) is smaller than the per-share risk (%2$s), so 0 shares.</string>
+    <string name="calc_limit_zero">No shares can be bought under these conditions.</string>
+    <string name="calc_loss_pct">Max loss per trade</string>
+    <string name="calc_max_loss">Max allowed loss</string>
+    <string name="calc_qty">Recommended quantity</string>
+    <string name="calc_qty_fmt">%1$s shares</string>
+    <string name="calc_resist">Resistance (optional)</string>
+    <string name="calc_resist_err_text">Resistance %1$s is at or below entry %2$s. Check the value.</string>
+    <string name="calc_resist_err_title">Check resistance</string>
+    <string name="calc_resist_hint">e.g. 350,000</string>
+    <string name="calc_resist_ok_text">Resistance %1$s is at or above the 3:1 target %2$s, so it does not block the plan.</string>
+    <string name="calc_resist_warn_text">Resistance %1$s is below the 3:1 target %2$s. Take half off there and plan the rest to the 3:1 target.</string>
+    <string name="calc_resist_warn_title">Take half off at resistance</string>
+    <string name="calc_result_title">Result</string>
+    <string name="calc_stop">Stop price</string>
+    <string name="calc_stop_pct">Stop width</string>
+    <string name="calc_title">Calculation inputs</string>
+    <string name="calc_weight_fmt">of account %1$s</string>
+    <string name="checklist_done_badge">Entry conditions met ✅</string>
+    <string name="checklist_progress">%1$d / %2$d checked</string>
+    <string name="checklist_reset">Reset</string>
+    <string name="checklist_title">Pre-purchase interactive checklist</string>
+    <string name="contact_close">Close</string>
+    <string name="contact_email_copied">Email copied</string>
+    <string name="contact_email_copy">Copy</string>
+    <string name="contact_email_label">Email</string>
+    <string name="contact_email_open">Send email</string>
+    <string name="contact_note_title">About this app</string>
+    <string name="contact_operator_desc">Investment information &amp; learning journal app. Not an investment adviser or brokerage.</string>
+    <string name="contact_operator_label">Operator</string>
+    <string name="contact_operator_value">psdus · Independent developer</string>
+    <string name="contact_privacy_label">Privacy policy</string>
+    <string name="contact_privacy_title">Open privacy policy</string>
+    <string name="contact_title">Contact &amp; App info</string>
+    <string name="contact_web_label">Contact page</string>
+    <string name="contact_web_title">Open contact page</string>
+    <string name="disclaimer_line">⚠️ Disclaimer · For reference only. All investment decisions and risks are your own.</string>
+    <string name="empty_filter">No stocks match this filter.</string>
+    <string name="filter_all">All</string>
+    <string name="live_badge_close">Today\'s close</string>
+    <string name="live_badge_open">Intraday</string>
+    <string name="live_basis_close_fmt">Quote date %1$s · today\'s close</string>
+    <string name="live_basis_open_fmt">Quote date %1$s · intraday</string>
+    <string name="market_br">Brazil</string>
+    <string name="market_de">Germany</string>
+    <string name="market_es">Spain</string>
+    <string name="market_fr">France</string>
+    <string name="market_id">Indonesia</string>
+    <string name="market_jp">Japan</string>
+    <string name="market_kr">Korea</string>
+    <string name="market_tw">Taiwan</string>
+    <string name="market_us">US</string>
+    <string name="market_vn">Vietnam</string>
+    <string name="note_basis_close">basis close</string>
+    <string name="note_manual">manual entry</string>
+    <string name="note_refresh_time_fmt">as of %1$s</string>
+    <string name="picks_updated_fmt">Picks updated · %1$s (daily auto scan)</string>
+    <string name="rec_note_close">Close recommendation</string>
+    <string name="refresh_btn">Refresh</string>
+    <string name="refresh_fail">Couldn\'t load quotes. Check your network connection and try again. Existing data is kept as is.</string>
+    <string name="refresh_loading">Updating…</string>
+    <string name="refresh_picks_fail">Couldn\'t load the latest picks list. Check your network connection and try again. Existing data is kept as is.</string>
+    <string name="refresh_source_note">Loads latest prices from public quotes (Yahoo Finance)</string>
+    <string name="refresh_success_fmt">Quotes updated · fetched %1$s</string>
+    <string name="search_button">Open</string>
+    <string name="search_desc">Enter a ticker to open the quote page on %1$s.</string>
+    <string name="search_hint">Ticker (e.g. %1$s)</string>
+    <string name="search_invalid">Enter a ticker.</string>
+    <string name="search_title">Look up another stock</string>
+    <string name="site_badge">%1$s ↗</string>
+    <string name="site_naver">Naver Finance</string>
+    <string name="site_tradingview">TradingView</string>
+    <string name="site_yahoo_br">Yahoo Finance Brazil</string>
+    <string name="site_yahoo_de">Yahoo Finance Germany</string>
+    <string name="site_yahoo_es">Yahoo Finance Spain</string>
+    <string name="site_yahoo_fr">Yahoo Finance France</string>
+    <string name="site_yahoo_id">Yahoo Finance</string>
+    <string name="site_yahoo_jp">Yahoo! Finance Japan</string>
+    <string name="site_yahoo_tw">Yahoo! Taiwan Finance</string>
+    <string name="site_yahoo_us">Yahoo Finance</string>
+    <string name="stale_badge">Previous data</string>
+    <string name="stale_reason_fmt">Latest scan failed · %1$s</string>
+    <string name="stocks_asof">Basis: %1$s close (retrieved %2$s)</string>
+    <string name="tab_backtest">Backtest</string>
+    <string name="tab_calc">Calculator</string>
+    <string name="tab_principles">Principles</string>
+    <string name="tab_stocks">Stocks</string>
+    <string name="tag_base">Rec. day</string>
+    <string name="tag_close">Close</string>
+    <string name="tag_live">Intraday</string>
+    <string name="tag_manual">Manual</string>
+    <string name="toast_picks_fail">Couldn\'t load the latest picks. Keeping existing data.</string>
+    <string name="toast_quotes_fail">Couldn\'t load quotes. Keeping existing data.</string>
+    <string name="app_name">VCP Breakout Note</string>
+    <string name="app_subtitle">8 trend conditions, VCP contraction &amp; 3R position sizing</string>
+    <string name="contact_note_body">This app screens stocks by 8 long-term uptrend conditions and the VCP (volatility contraction pattern), and helps you keep a watchlist, backtest and position-sizing journal. It is for study and reference only and does not provide investment advice or recommendations.</string>
+    <string name="contact_unofficial">This app is an unofficial study &amp; journal tool based on publicly known technical-analysis principles. It is not affiliated with any person, brand or official app.</string>
+    <string name="intro_badge">Stage 2 uptrend + VCP breakout strategy</string>
+    <string name="intro_sub" formatted="false">8 trend conditions · VCP contractions · pivot breakout → stop −7.5% max · 3R target · daily backtest</string>
+    <string name="filter_perfect">VCP complete</string>
+    <string name="filter_near">Watch</string>
+    <string name="badge_perfect">VCP complete</string>
+    <string name="badge_near">Watch</string>
+    <string name="label_volume">Volume dry-up</string>
+    <string name="vol_ratio_fmt">%1$.2fx</string>
+    <string name="label_stop">Stop loss</string>
+    <string name="stop_pct_fmt">Stop width %1$s</string>
+    <string name="label_target">3R target</string>
+    <string name="label_waves">VCP contractions</string>
+    <string name="label_pivot">Pivot breakout</string>
+    <string name="pivot_gap_fmt">%1$s · +%2$s to breakout</string>
+    <string name="pivot_above_fmt">%1$s · %2$s above pivot</string>
+    <string name="caution_title">Watch-out</string>
+    <string name="note_perfect">VCP complete — all 8 trend conditions met, contractions tightening, volume dried up and price sits near the pivot. Plan entry at the pivot breakout with the stop as shown.</string>
+    <string name="note_conditions">Some of the 8 trend conditions are not met yet. Treat it as a watchlist candidate and re-check the conditions on the chart.</string>
+    <string name="note_volume">Volume hasn\'t dried up enough yet. Wait until volume contracts near the pivot before considering entry.</string>
+    <string name="note_vcp" formatted="false">The contraction waves are not tightening yet. Check whether each pullback gets shallower and the final one stays within 12%.</string>
+    <string name="note_near">Watch candidate. Re-check the pivot, volume and closing price before entering.</string>
+    <string name="stocks_status_note">Candidates are auto-scanned daily. Tap Refresh to load the latest list and today\'s close quotes (price, conditions, contraction, volume, pivot, stop, target).</string>
+    <string name="stocks_meta">Screened %1$d candidates · VCP complete %2$d · watch %3$d</string>
+    <string name="stocks_footer_note">All prices are real values retrieved from public market data. Foreign markets are screened from a representative candidate list and may differ from a full-market scan.</string>
+    <string name="picks_few">Only %1$d candidates met the conditions in today\'s scan (%2$s). Search any ticker below to open its chart.</string>
+    <string name="scan_reason_prefix">Why picked · %1$s</string>
+    <string name="market_verified_seed">Real scan seed 2026-12-31</string>
+    <string name="cond_badge_fmt">%1$d/%2$d conditions</string>
+    <string name="cond_1_short">Price&gt;150·200MA</string>
+    <string name="cond_2_short">150MA&gt;200MA</string>
+    <string name="cond_3_short">200MA rising 1M</string>
+    <string name="cond_4_short">50MA&gt;150·200MA</string>
+    <string name="cond_5_short">Price&gt;50MA</string>
+    <string name="cond_6_short" formatted="false">52W low +30%</string>
+    <string name="cond_7_short" formatted="false">Within 25% of 52W high</string>
+    <string name="cond_8_short">RS positive</string>
+    <string name="live_eval_ok">At latest price: %1$d/8 conditions · VCP complete</string>
+    <string name="live_eval_bad">At latest price: %1$d/8 conditions · not a VCP entry right now</string>
+    <string name="bt_title">Backtest after screening</string>
+    <string name="bt_sub">What if you had invested equal weight (1/N) at the screening-day close?</string>
+    <string name="bt_round_chip_fmt">Round %1$d · %2$s</string>
+    <string name="bt_stocks_sub">MFE·MAE use daily high·low since the screening day. Badges use daily high·low too.</string>
+    <string name="bt_auto_note">Candidates are auto-scanned daily. Tap Refresh to load the latest picks and real prices into the backtest.</string>
+    <string name="check_1">All 8 trend conditions cleared (Stage 2 uptrend)</string>
+    <string name="check_2" formatted="false">2~3 VCP contractions, each narrower (final ≤ 12%)</string>
+    <string name="check_3">5-day average volume ≤ 0.85× the 50-day average (dry-up)</string>
+    <string name="check_4" formatted="false">Close within −10% of the pivot breakout price</string>
+    <string name="check_5">Breakout day: closing above the pivot on higher volume and a bullish candle</string>
+    <string name="check_6" formatted="false">Stop loss (within −7.5%) and stop width fixed in advance</string>
+    <string name="check_7" formatted="false">Position size keeps max loss within 1~2% of the account</string>
+    <string name="check_8">3R target and partial-exit plan checked</string>
+    <string name="rules_a_title">A. 8 trend conditions (Stage 2)</string>
+    <string name="rules_a_sub">All 8 must pass to be a VCP complete candidate</string>
+    <string name="rule_a1_title">Price above the 150-day &amp; 200-day lines</string>
+    <string name="rule_a1_body">The stock is in a long-term uptrend: both long-term averages sit below the price.</string>
+    <string name="rule_a2_title">150-day line above the 200-day line</string>
+    <string name="rule_a2_body">Short- and medium-term averages are stacked in a healthy bullish order.</string>
+    <string name="rule_a3_title">200-day line rising for at least a month</string>
+    <string name="rule_a3_body">The long-term trend is turning up, not flat or falling (compared with 20 sessions earlier).</string>
+    <string name="rule_a4_title">50-day line above the 150-day &amp; 200-day lines</string>
+    <string name="rule_a4_body">The short-term trend is leading the longer ones — a proper bullish stack.</string>
+    <string name="rule_a5_title">Price above the 50-day line</string>
+    <string name="rule_a5_body">The price is holding above its short-term trend line.</string>
+    <string name="rule_a6_title" formatted="false">At least +30% from the 52-week low</string>
+    <string name="rule_a6_body">The stock has already moved well off its low — it is no longer a beaten-down laggard.</string>
+    <string name="rule_a7_title" formatted="false">Within −25% of the 52-week high</string>
+    <string name="rule_a7_body">The stock is near its highs, not deep in a drawdown from past peaks.</string>
+    <string name="rule_a8_title">Relative strength: 6- &amp; 12-month returns positive</string>
+    <string name="rule_a8_body">The stock is relatively strong: both its 6-month and 12-month returns are positive.</string>
+    <string name="rules_b_title">B. VCP (volatility contraction pattern)</string>
+    <string name="rules_b_sub">2–4 tightening contractions, then a breakout at the pivot</string>
+    <string name="rule_b1_title">What is a VCP?</string>
+    <string name="rule_b1_body" formatted="false">After an advance, each pullback from high to low gets shallower (e.g. 18% → 9% → 5%) while volume dries up. Supply is absorbed and the stock coils near its pivot.</string>
+    <string name="rule_b2_title">Three-stage contraction</string>
+    <string name="rule_b2_body" formatted="false">1st contraction (widest) → 2nd (about half) → 3rd (final, within 12%, ideally around 5%). Each wave should be clearly smaller than the one before.</string>
+    <string name="rule_b3_title">Enter on the pivot breakout</string>
+    <string name="rule_b3_body" formatted="false">The pivot is the high of the final contraction. Buy when price closes above it on a bullish candle. If price is more than 10% below the pivot, keep watching.</string>
+    <string name="rule_b4_title">Confirm volume dry-up</string>
+    <string name="rule_b4_body">The 5-day average volume should be 0.85× the 50-day average or less before the breakout, then expand on the breakout day.</string>
+    <string name="rule_b5_title">Failure signals</string>
+    <string name="rule_b5_body">If price falls back below the pivot after the breakout (false breakout) or breaks the final contraction low, treat the pattern as failed and exit.</string>
+    <string name="rules_c_title">C. Stop loss &amp; risk management</string>
+    <string name="rules_c_sub">Keep losses small and let winners run to 3R</string>
+    <string name="rule_c1_title" formatted="false">Stop at −7~8% from entry</string>
+    <string name="rule_c1_body" formatted="false">Never risk more than 7.5% from the breakout price. If the final contraction low is closer, use that low as the stop.</string>
+    <string name="rule_c2_title" formatted="false">Risk 1% of the account per trade</string>
+    <string name="rule_c2_body" formatted="false">Allow at most 1% (max 2%) of the account to be lost on one stock. Use the calculator to size the position before buying.</string>
+    <string name="rule_c3_title">Reward-to-risk of 3:1</string>
+    <string name="rule_c3_body">Target at least 3R. Move the stop to break-even at +1R and consider taking half off at +2R.</string>
+    <string name="rule_c4_title">Exit when the trend breaks</string>
+    <string name="rule_c4_body">A close below the 50-day line or under the 200-day line means the trend condition has failed — exit without waiting for the stop.</string>
+    <string name="rule_c5_title">No all-in, no averaging down</string>
+    <string name="rule_c5_body">Do not concentrate the account in one stock and never average down below the stop — that only widens the loss.</string>
+    <string name="fact_title">Summary note</string>
+    <string name="fact_body">This app combines the well-known Stage 2 uptrend checklist (8 conditions on the 50/150/200-day lines, 52-week range and 6·12-month momentum) with the VCP pattern (tightening contractions, volume dry-up, pivot breakout). The scanner checks these rules on real daily bars every day. They are a general technical-analysis framework — not a guarantee of profit.</string>
+    <string name="sources_title">Help &amp; contact</string>
+    <string name="sources_body">Open the contact page (operator psdus · psdus0331@gmail.com)</string>
+    <string name="calc_sub">Sized by the stop width from entry, with R-multiple targets.</string>
+    <string name="calc_ratio_badge">Risk/reward 3 : 1</string>
+    <string name="calc_hint">Enter entry and stop prices to get position size and targets.</string>
+    <string name="calc_r1">1R · break-even</string>
+    <string name="calc_r2">2R target</string>
+    <string name="calc_target">3R target</string>
+    <string name="calc_profit">Expected profit (at 3R target)</string>
+    <string name="calc_formula">R = entry − stop. Quantity = max allowed loss ÷ R (rounded down within the account limit). 1R·2R·3R = entry + R×n.</string>
+    <string name="calc_context">Filled the pivot entry and stop for %1$s. Change the numbers to test other stocks.</string>
+    <string name="admob_banner_unit_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="app_version_label" translatable="false">v1.0.0</string>
+    <string name="unit_kr" translatable="false">원</string>
+    <string name="unit_jp" translatable="false">円</string>
+    <string name="unit_us" translatable="false">$</string>
+    <string name="unit_tw" translatable="false">NT$</string>
+    <string name="unit_br" translatable="false">R$</string>
+    <string name="unit_de" translatable="false">€</string>
+    <string name="unit_fr" translatable="false">€</string>
+    <string name="unit_es" translatable="false">€</string>
+    <string name="unit_id" translatable="false">Rp</string>
+    <string name="unit_vn" translatable="false">₫</string>
+</resources>

@@ -1,0 +1,27 @@
+*.iml
+.gradle/
+build/
+local.properties
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 서명 키·비밀번호 — 절대 커밋하지 않는다
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+*.b64
+
+# 로컬 미리보기 이미지
+icon-*-preview.png
+
+# 로컬 빌드 캐시
+.kotlin/
+.robo-tmp/

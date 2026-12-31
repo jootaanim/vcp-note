@@ -1,0 +1,3431 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-31T10:55:49+09:00",
+  "source": "Yahoo Finance chart API v8 (interval=1d, range=1y), instrumentType=EQUITY only",
+  "rule": "8대 추세 조건: ①주가>150·200일선 ②150>200일선 ③200일선 1개월 상승 ④50>150·200일선 ⑤주가>50일선 ⑥52주 저가 대비 +30% ⑦52주 고가 대비 −25% 이내 ⑧6·12개월 수익률 모두 양수. VCP: 최근 65거래일 지그재그 스윙에서 최근 2~3개 수축 파동이 갈수록 좁아지고(최종 ≤12%), 거래량 수축비(5일 평균÷50일 평균) ≤ 0.85, 종가가 피봇 −10%~+3% 안 = 완벽 충족(PERFECT), 그 밖의 후보 = 관심 관찰(NEAR). 손절가=마지막 수축 저점(최대 −7.5%), 목표가=피봇+3R.",
+  "markets": {
+    "KR": {
+      "asOfDate": "2026-12-30",
+      "asOfBasis": "prev_close",
+      "session": "closed",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 89개 중 89개 분석 · 충족 6종목 중 상위 3종목 · 직전 확정 종가 기준",
+      "candidatesCount": 89,
+      "analyzedCount": 89,
+      "qualifiedCount": 6,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "028050",
+          "name": "삼성E&A",
+          "price": 68100.0,
+          "changePct": -4.89,
+          "pivot": 73000.0,
+          "stopPrice": 67525.0,
+          "targetPrice": 89425.0,
+          "volRatio": 0.47,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.7,
+            5.8,
+            8.4
+          ],
+          "rsScore": 135.6,
+          "reason": "8/8 추세 조건 / 수축 4.7%→5.8%→8.4% / 거래량 수축 0.47x / 피봇까지 +7.2% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "282330",
+          "name": "BGF리테일",
+          "price": 143900.0,
+          "changePct": 3.45,
+          "pivot": 143000.0,
+          "stopPrice": 136500.0,
+          "targetPrice": 162500.0,
+          "volRatio": 0.52,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.1,
+            5.4,
+            4.5
+          ],
+          "rsScore": 32.1,
+          "reason": "8/8 추세 조건 / 수축 4.1%→5.4%→4.5% / 거래량 수축 0.52x / 피봇 돌파 +0.6% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "011200",
+          "name": "HMM",
+          "price": 24700.0,
+          "changePct": 4.22,
+          "pivot": 24150.0,
+          "stopPrice": 23250.0,
+          "targetPrice": 26850.0,
+          "volRatio": 0.57,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            9.2,
+            3.5,
+            3.7
+          ],
+          "rsScore": 26.3,
+          "reason": "8/8 추세 조건 / 수축 9.2%→3.5%→3.7% / 거래량 수축 0.57x / 피봇 돌파 +2.2% / 수축 파동이 갈수록 좁아지지 않음"
+        }
+      ]
+    },
+    "JP": {
+      "asOfDate": "2026-12-30",
+      "asOfBasis": "prev_close",
+      "session": "closed",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 97개 중 96개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "candidatesCount": 97,
+      "analyzedCount": 96,
+      "qualifiedCount": 22,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "8001",
+          "name": "伊藤忠商事",
+          "price": 2393.0,
+          "changePct": 0.95,
+          "pivot": 2342.5,
+          "stopPrice": 2268.0,
+          "targetPrice": 2566.0,
+          "volRatio": 0.41,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            9.4,
+            8.4,
+            3.2
+          ],
+          "rsScore": 25.5,
+          "reason": "8/8 추세 조건 / 수축 9.4%→8.4%→3.2% / 거래량 수축 0.41x / 피봇 돌파 +2.1% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "4689",
+          "name": "LINEヤフー",
+          "price": 528.5,
+          "changePct": 1.01,
+          "pivot": 538.3,
+          "stopPrice": 520.8,
+          "targetPrice": 590.8,
+          "volRatio": 0.46,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            5.4,
+            4.9,
+            3.3
+          ],
+          "rsScore": 27.6,
+          "reason": "8/8 추세 조건 / 수축 5.4%→4.9%→3.3% / 거래량 수축 0.46x / 피봇까지 +1.9% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "4307",
+          "name": "野村総合研究所",
+          "price": 7753.0,
+          "changePct": 2.49,
+          "pivot": 7840.0,
+          "stopPrice": 7604.0,
+          "targetPrice": 8548.0,
+          "volRatio": 0.5,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            3.5,
+            3.2,
+            3.0
+          ],
+          "rsScore": 49.9,
+          "reason": "8/8 추세 조건 / 수축 3.5%→3.2%→3.0% / 거래량 수축 0.50x / 피봇까지 +1.1% / VCP 완벽 충족"
+        }
+      ]
+    },
+    "US": {
+      "asOfDate": "2026-12-29",
+      "asOfBasis": "prev_close",
+      "session": "closed",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 132개 중 130개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 2개 · 직전 확정 종가 기준",
+      "candidatesCount": 132,
+      "analyzedCount": 130,
+      "qualifiedCount": 22,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "ABBV",
+          "name": "AbbVie",
+          "price": 295.04,
+          "changePct": 0.62,
+          "pivot": 289.0,
+          "stopPrice": 275.78,
+          "targetPrice": 328.66,
+          "volRatio": 0.51,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            6.5,
+            5.6,
+            4.6
+          ],
+          "rsScore": 24.4,
+          "reason": "8/8 추세 조건 / 수축 6.5%→5.6%→4.6% / 거래량 수축 0.51x / 피봇 돌파 +2.0% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks",
+          "price": 232.72,
+          "changePct": -0.84,
+          "pivot": 231.83,
+          "stopPrice": 221.1,
+          "targetPrice": 264.02,
+          "volRatio": 0.61,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            8.1,
+            5.2,
+            4.6
+          ],
+          "rsScore": 61.4,
+          "reason": "8/8 추세 조건 / 수축 8.1%→5.2%→4.6% / 거래량 수축 0.61x / 피봇 돌파 +0.4% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "price": 208.53,
+          "changePct": 0.83,
+          "pivot": 209.55,
+          "stopPrice": 203.05,
+          "targetPrice": 229.05,
+          "volRatio": 0.61,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            5.9,
+            4.3,
+            3.1
+          ],
+          "rsScore": 41.9,
+          "reason": "8/8 추세 조건 / 수축 5.9%→4.3%→3.1% / 거래량 수축 0.61x / 피봇까지 +0.5% / VCP 완벽 충족"
+        }
+      ]
+    },
+    "TW": {
+      "asOfDate": "2026-12-30",
+      "asOfBasis": "prev_close",
+      "session": "open",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 65개 중 64개 분석 · 충족 8종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "candidatesCount": 65,
+      "analyzedCount": 64,
+      "qualifiedCount": 8,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "2615",
+          "name": "萬海航運",
+          "price": 108.5,
+          "changePct": 2.84,
+          "pivot": 108.5,
+          "stopPrice": 104.0,
+          "targetPrice": 122.0,
+          "volRatio": 0.25,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            5.7,
+            4.7,
+            4.1
+          ],
+          "rsScore": 37.8,
+          "reason": "8/8 추세 조건 / 수축 5.7%→4.7%→4.1% / 거래량 수축 0.25x / 피봇까지 +0.0% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "2603",
+          "name": "長榮海運",
+          "price": 269.5,
+          "changePct": 3.26,
+          "pivot": 263.5,
+          "stopPrice": 253.5,
+          "targetPrice": 293.5,
+          "volRatio": 0.41,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            7.2,
+            4.9,
+            3.8
+          ],
+          "rsScore": 43.7,
+          "reason": "8/8 추세 조건 / 수축 7.2%→4.9%→3.8% / 거래량 수축 0.41x / 피봇 돌파 +2.2% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "3044",
+          "name": "健鼎科技",
+          "price": 500.0,
+          "changePct": 0.2,
+          "pivot": 502.0,
+          "stopPrice": 482.0,
+          "targetPrice": 562.0,
+          "volRatio": 0.59,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            12.9,
+            10.9,
+            4.0
+          ],
+          "rsScore": 34.5,
+          "reason": "8/8 추세 조건 / 수축 12.9%→10.9%→4.0% / 거래량 수축 0.59x / 피봇까지 +0.4% / VCP 완벽 충족"
+        }
+      ]
+    },
+    "BR": {
+      "asOfDate": "2026-12-30",
+      "asOfBasis": "today_close",
+      "session": "closed",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 67개 중 55개 분석 · 충족 4종목 중 상위 3종목 · 조회 불가 12개 · 당일 종가 반영",
+      "candidatesCount": 67,
+      "analyzedCount": 55,
+      "qualifiedCount": 4,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "TUPY3",
+          "name": "Tupy",
+          "price": 20.9,
+          "changePct": 0.19,
+          "pivot": 20.78,
+          "stopPrice": 20.08,
+          "targetPrice": 22.88,
+          "volRatio": 0.46,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            3.7,
+            3.4
+          ],
+          "rsScore": 57.1,
+          "reason": "8/8 추세 조건 / 수축 5.5%→3.7%→3.4% / 거래량 수축 0.46x / 피봇 돌파 +0.6% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "UGPA3",
+          "name": "Ultrapar",
+          "price": 33.1,
+          "changePct": -0.21,
+          "pivot": 32.5,
+          "stopPrice": 31.21,
+          "targetPrice": 36.37,
+          "volRatio": 0.29,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            4.0,
+            4.0
+          ],
+          "rsScore": 45.3,
+          "reason": "8/8 추세 조건 / 수축 5.5%→4.0%→4.0% / 거래량 수축 0.29x / 피봇 돌파 +1.8% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "GGBR4",
+          "name": "Gerdau",
+          "price": 25.41,
+          "changePct": -0.51,
+          "pivot": 24.51,
+          "stopPrice": 23.59,
+          "targetPrice": 27.27,
+          "volRatio": 0.34,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.9,
+            6.3,
+            3.8
+          ],
+          "rsScore": 22.5,
+          "reason": "8/8 추세 조건 / 수축 6.9%→6.3%→3.8% / 거래량 수축 0.34x / 피봇 돌파 +3.5% / 피봇에서 멀어짐"
+        }
+      ]
+    },
+    "DE": {
+      "asOfDate": "2026-12-29",
+      "asOfBasis": "prev_close",
+      "session": "closed",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 50개 중 49개 분석 · 충족 13종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "candidatesCount": 50,
+      "analyzedCount": 49,
+      "qualifiedCount": 13,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "BAYN",
+          "name": "Bayer",
+          "price": 55.38,
+          "changePct": -1.04,
+          "pivot": 55.34,
+          "stopPrice": 53.5,
+          "targetPrice": 60.86,
+          "volRatio": 0.46,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            9.4,
+            5.4,
+            3.3
+          ],
+          "rsScore": 29.0,
+          "reason": "8/8 추세 조건 / 수축 9.4%→5.4%→3.3% / 거래량 수축 0.46x / 피봇 돌파 +0.1% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "CON",
+          "name": "Continental",
+          "price": 78.18,
+          "changePct": -0.36,
+          "pivot": 77.22,
+          "stopPrice": 74.42,
+          "targetPrice": 85.62,
+          "volRatio": 0.58,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            4.6,
+            3.6
+          ],
+          "rsScore": 10.2,
+          "reason": "8/8 추세 조건 / 수축 5.5%→4.6%→3.6% / 거래량 수축 0.58x / 피봇 돌파 +1.2% / VCP 완벽 충족"
+        },
+        {
+          "ticker": "QIA",
+          "name": "Qiagen",
+          "price": 45.71,
+          "changePct": 0.18,
+          "pivot": 43.04,
+          "stopPrice": 41.5,
+          "targetPrice": 47.66,
+          "volRatio": 0.4,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.8,
+            7.9,
+            3.6
+          ],
+          "rsScore": 20.1,
+          "reason": "8/8 추세 조건 / 수축 6.8%→7.9%→3.6% / 거래량 수축 0.40x / 피봇 돌파 +5.8% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        }
+      ]
+    },
+    "FR": {
+      "asOfDate": "2026-12-29",
+      "asOfBasis": "prev_close",
+      "session": "pre",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 46개 중 45개 분석 · 충족 9종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "candidatesCount": 46,
+      "analyzedCount": 45,
+      "qualifiedCount": 9,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "ERF",
+          "name": "Eurofins Scientific",
+          "price": 94.4,
+          "changePct": 0.08,
+          "pivot": 93.8,
+          "stopPrice": 89.04,
+          "targetPrice": 108.08,
+          "volRatio": 0.36,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.7,
+            5.9,
+            5.1
+          ],
+          "rsScore": 38.8,
+          "reason": "8/8 추세 조건 / 수축 3.7%→5.9%→5.1% / 거래량 수축 0.36x / 피봇 돌파 +0.6% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "PUB",
+          "name": "Publicis Groupe",
+          "price": 105.35,
+          "changePct": -0.19,
+          "pivot": 107.0,
+          "stopPrice": 99.96,
+          "targetPrice": 128.12,
+          "volRatio": 0.37,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.0,
+            5.3,
+            6.6
+          ],
+          "rsScore": 21.1,
+          "reason": "8/8 추세 조건 / 수축 3.0%→5.3%→6.6% / 거래량 수축 0.37x / 피봇까지 +1.6% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "OR",
+          "name": "L'Oréal",
+          "price": 451.45,
+          "changePct": -1.08,
+          "pivot": 465.4,
+          "stopPrice": 444.45,
+          "targetPrice": 528.25,
+          "volRatio": 0.38,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.0,
+            4.0,
+            4.5
+          ],
+          "rsScore": 21.8,
+          "reason": "8/8 추세 조건 / 수축 5.0%→4.0%→4.5% / 거래량 수축 0.38x / 피봇까지 +3.1% / 수축 파동이 갈수록 좁아지지 않음"
+        }
+      ]
+    },
+    "ES": {
+      "asOfDate": "2026-12-29",
+      "asOfBasis": "prev_close",
+      "session": "pre",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 36개 중 35개 분석 · 충족 5종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "candidatesCount": 36,
+      "analyzedCount": 35,
+      "qualifiedCount": 5,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "REP",
+          "name": "Repsol",
+          "price": 28.71,
+          "changePct": 1.2,
+          "pivot": 27.07,
+          "stopPrice": 25.55,
+          "targetPrice": 31.63,
+          "volRatio": 0.33,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            7.5,
+            10.5,
+            5.6
+          ],
+          "rsScore": 52.9,
+          "reason": "8/8 추세 조건 / 수축 7.5%→10.5%→5.6% / 거래량 수축 0.33x / 피봇 돌파 +5.7% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "IDR",
+          "name": "Indra Sistemas",
+          "price": 72.4,
+          "changePct": 1.12,
+          "pivot": 69.6,
+          "stopPrice": 65.76,
+          "targetPrice": 81.12,
+          "volRatio": 0.42,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            4.6,
+            5.5
+          ],
+          "rsScore": 36.2,
+          "reason": "8/8 추세 조건 / 수축 4.6%→4.6%→5.5% / 거래량 수축 0.42x / 피봇 돌파 +3.9% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "IBE",
+          "name": "Iberdrola",
+          "price": 23.82,
+          "changePct": -0.5,
+          "pivot": 24.19,
+          "stopPrice": 22.78,
+          "targetPrice": 28.42,
+          "volRatio": 0.45,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.9,
+            5.4,
+            5.8
+          ],
+          "rsScore": 20.5,
+          "reason": "8/8 추세 조건 / 수축 3.9%→5.4%→5.8% / 거래량 수축 0.45x / 피봇까지 +1.6% / 수축 파동이 갈수록 좁아지지 않음"
+        }
+      ]
+    },
+    "ID": {
+      "asOfDate": "2026-12-30",
+      "asOfBasis": "prev_close",
+      "session": "closed",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 58개 중 58개 분석 · 충족 1종목뿐 — 억지로 채우지 않음 · 직전 확정 종가 기준",
+      "candidatesCount": 58,
+      "analyzedCount": 58,
+      "qualifiedCount": 1,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "INDF",
+          "name": "Indofood Sukses Makmur",
+          "price": 7275.0,
+          "changePct": 0.0,
+          "pivot": 7400.0,
+          "stopPrice": 7125.0,
+          "targetPrice": 8225.0,
+          "volRatio": 0.42,
+          "match": "NEAR",
+          "conditions": 7,
+          "contractions": [
+            6.5,
+            4.7,
+            3.7
+          ],
+          "rsScore": 8.5,
+          "reason": "7/8 추세 조건 / 수축 6.5%→4.7%→3.7% / 거래량 수축 0.42x / 피봇까지 +1.7% / 추세 조건 1개 미충족"
+        }
+      ]
+    },
+    "VN": {
+      "asOfDate": "2026-12-30",
+      "asOfBasis": "prev_close",
+      "session": "pre",
+      "status": "ok",
+      "stale": false,
+      "lastError": null,
+      "note": "후보 63개 중 56개 분석 · 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개 · 직전 확정 종가 기준",
+      "candidatesCount": 63,
+      "analyzedCount": 56,
+      "qualifiedCount": 2,
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "picks": [
+        {
+          "ticker": "VIC",
+          "name": "Vingroup",
+          "price": 244000.0,
+          "changePct": 0.0,
+          "pivot": 245700.0,
+          "stopPrice": 236000.0,
+          "targetPrice": 274800.0,
+          "volRatio": 1.01,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            7.0,
+            6.5,
+            3.9
+          ],
+          "rsScore": 33.7,
+          "reason": "8/8 추세 조건 / 수축 7.0%→6.5%→3.9% / 거래량 수축 1.01x / 피봇까지 +0.7% / 거래량 마름 부족"
+        },
+        {
+          "ticker": "PET",
+          "name": "PetroVietnam General Services",
+          "price": 53800.0,
+          "changePct": -0.19,
+          "pivot": 54400.0,
+          "stopPrice": 52600.0,
+          "targetPrice": 59800.0,
+          "volRatio": 1.03,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            9.1,
+            4.9,
+            3.3
+          ],
+          "rsScore": 106.8,
+          "reason": "8/8 추세 조건 / 수축 9.1%→4.9%→3.3% / 거래량 수축 1.03x / 피봇까지 +1.1% / 거래량 마름 부족"
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "id": "scan-KR-2026-12-30",
+      "market": "KR",
+      "asOfDate": "2026-12-30",
+      "source": "scan",
+      "note": "후보 89개 중 89개 분석 · 충족 6종목 중 상위 3종목 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 89,
+      "qualifiedCount": 6,
+      "picks": [
+        {
+          "ticker": "028050",
+          "name": "삼성E&A",
+          "price": 68100.0,
+          "pivot": 73000.0,
+          "stopPrice": 67525.0,
+          "targetPrice": 89425.0,
+          "changePct": -4.89,
+          "volRatio": 0.47,
+          "rsScore": 135.6,
+          "conditions": 8,
+          "contractions": [
+            4.7,
+            5.8,
+            8.4
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "282330",
+          "name": "BGF리테일",
+          "price": 143900.0,
+          "pivot": 143000.0,
+          "stopPrice": 136500.0,
+          "targetPrice": 162500.0,
+          "changePct": 3.45,
+          "volRatio": 0.52,
+          "rsScore": 32.1,
+          "conditions": 8,
+          "contractions": [
+            4.1,
+            5.4,
+            4.5
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "011200",
+          "name": "HMM",
+          "price": 24700.0,
+          "pivot": 24150.0,
+          "stopPrice": 23250.0,
+          "targetPrice": 26850.0,
+          "changePct": 4.22,
+          "volRatio": 0.57,
+          "rsScore": 26.3,
+          "conditions": 8,
+          "contractions": [
+            9.2,
+            3.5,
+            3.7
+          ],
+          "match": "NEAR"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-JP-2026-12-30",
+      "market": "JP",
+      "asOfDate": "2026-12-30",
+      "source": "scan",
+      "note": "후보 97개 중 96개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 97,
+      "qualifiedCount": 22,
+      "picks": [
+        {
+          "ticker": "8001",
+          "name": "伊藤忠商事",
+          "price": 2393.0,
+          "pivot": 2342.5,
+          "stopPrice": 2268.0,
+          "targetPrice": 2566.0,
+          "changePct": 0.95,
+          "volRatio": 0.41,
+          "rsScore": 25.5,
+          "conditions": 8,
+          "contractions": [
+            9.4,
+            8.4,
+            3.2
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "4689",
+          "name": "LINEヤフー",
+          "price": 528.5,
+          "pivot": 538.3,
+          "stopPrice": 520.8,
+          "targetPrice": 590.8,
+          "changePct": 1.01,
+          "volRatio": 0.46,
+          "rsScore": 27.6,
+          "conditions": 8,
+          "contractions": [
+            5.4,
+            4.9,
+            3.3
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "4307",
+          "name": "野村総合研究所",
+          "price": 7753.0,
+          "pivot": 7840.0,
+          "stopPrice": 7604.0,
+          "targetPrice": 8548.0,
+          "changePct": 2.49,
+          "volRatio": 0.5,
+          "rsScore": 49.9,
+          "conditions": 8,
+          "contractions": [
+            3.5,
+            3.2,
+            3.0
+          ],
+          "match": "PERFECT"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-US-2026-12-30",
+      "market": "US",
+      "asOfDate": "2026-12-30",
+      "source": "scan",
+      "note": "후보 132개 중 130개 분석 · 조건 충족 10종목 중 상위 3종목 · 조회 불가 2개 · 당일 종가 반영",
+      "updatedAt": "2026-12-31T08:03:37+09:00",
+      "candidatesCount": 132,
+      "qualifiedCount": 10,
+      "picks": [
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks",
+          "price": 522.92,
+          "pivot": 522.92,
+          "stopPrice": 439.7,
+          "targetPrice": 772.58,
+          "changePct": 3.0,
+          "volRatio": 1.82,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "LMT",
+          "name": "Lockheed Martin",
+          "price": 634.31,
+          "pivot": 634.31,
+          "stopPrice": 570.26,
+          "targetPrice": 826.46,
+          "changePct": 1.11,
+          "volRatio": 1.73,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "price": 212.92,
+          "pivot": 212.92,
+          "stopPrice": 177.23,
+          "targetPrice": 319.99,
+          "changePct": 2.11,
+          "volRatio": 1.55,
+          "match": "NEAR"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-TW-2026-12-30",
+      "market": "TW",
+      "asOfDate": "2026-12-30",
+      "source": "scan",
+      "note": "후보 65개 중 64개 분석 · 충족 8종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 65,
+      "qualifiedCount": 8,
+      "picks": [
+        {
+          "ticker": "2615",
+          "name": "萬海航運",
+          "price": 108.5,
+          "pivot": 108.5,
+          "stopPrice": 104.0,
+          "targetPrice": 122.0,
+          "changePct": 2.84,
+          "volRatio": 0.25,
+          "rsScore": 37.8,
+          "conditions": 8,
+          "contractions": [
+            5.7,
+            4.7,
+            4.1
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "2603",
+          "name": "長榮海運",
+          "price": 269.5,
+          "pivot": 263.5,
+          "stopPrice": 253.5,
+          "targetPrice": 293.5,
+          "changePct": 3.26,
+          "volRatio": 0.41,
+          "rsScore": 43.7,
+          "conditions": 8,
+          "contractions": [
+            7.2,
+            4.9,
+            3.8
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "3044",
+          "name": "健鼎科技",
+          "price": 500.0,
+          "pivot": 502.0,
+          "stopPrice": 482.0,
+          "targetPrice": 562.0,
+          "changePct": 0.2,
+          "volRatio": 0.59,
+          "rsScore": 34.5,
+          "conditions": 8,
+          "contractions": [
+            12.9,
+            10.9,
+            4.0
+          ],
+          "match": "PERFECT"
+        }
+      ],
+      "track": [],
+      "round": 3
+    },
+    {
+      "id": "scan-BR-2026-12-30",
+      "market": "BR",
+      "asOfDate": "2026-12-30",
+      "source": "scan",
+      "note": "후보 67개 중 55개 분석 · 충족 4종목 중 상위 3종목 · 조회 불가 12개 · 당일 종가 반영",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 67,
+      "qualifiedCount": 4,
+      "picks": [
+        {
+          "ticker": "TUPY3",
+          "name": "Tupy",
+          "price": 20.9,
+          "pivot": 20.78,
+          "stopPrice": 20.08,
+          "targetPrice": 22.88,
+          "changePct": 0.19,
+          "volRatio": 0.46,
+          "rsScore": 57.1,
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            3.7,
+            3.4
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "UGPA3",
+          "name": "Ultrapar",
+          "price": 33.1,
+          "pivot": 32.5,
+          "stopPrice": 31.21,
+          "targetPrice": 36.37,
+          "changePct": -0.21,
+          "volRatio": 0.29,
+          "rsScore": 45.3,
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            4.0,
+            4.0
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "GGBR4",
+          "name": "Gerdau",
+          "price": 25.41,
+          "pivot": 24.51,
+          "stopPrice": 23.59,
+          "targetPrice": 27.27,
+          "changePct": -0.51,
+          "volRatio": 0.34,
+          "rsScore": 22.5,
+          "conditions": 8,
+          "contractions": [
+            6.9,
+            6.3,
+            3.8
+          ],
+          "match": "NEAR"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-ID-2026-12-30",
+      "market": "ID",
+      "asOfDate": "2026-12-30",
+      "source": "scan",
+      "note": "후보 58개 중 58개 분석 · 충족 1종목뿐 — 억지로 채우지 않음 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 58,
+      "qualifiedCount": 1,
+      "picks": [
+        {
+          "ticker": "INDF",
+          "name": "Indofood Sukses Makmur",
+          "price": 7275.0,
+          "pivot": 7400.0,
+          "stopPrice": 7125.0,
+          "targetPrice": 8225.0,
+          "changePct": 0.0,
+          "volRatio": 0.42,
+          "rsScore": 8.5,
+          "conditions": 7,
+          "contractions": [
+            6.5,
+            4.7,
+            3.7
+          ],
+          "match": "NEAR"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-VN-2026-12-30",
+      "market": "VN",
+      "asOfDate": "2026-12-30",
+      "source": "scan",
+      "note": "후보 63개 중 56개 분석 · 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 63,
+      "qualifiedCount": 2,
+      "picks": [
+        {
+          "ticker": "VIC",
+          "name": "Vingroup",
+          "price": 244000.0,
+          "pivot": 245700.0,
+          "stopPrice": 236000.0,
+          "targetPrice": 274800.0,
+          "changePct": 0.0,
+          "volRatio": 1.01,
+          "rsScore": 33.7,
+          "conditions": 8,
+          "contractions": [
+            7.0,
+            6.5,
+            3.9
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PET",
+          "name": "PetroVietnam General Services",
+          "price": 53800.0,
+          "pivot": 54400.0,
+          "stopPrice": 52600.0,
+          "targetPrice": 59800.0,
+          "changePct": -0.19,
+          "volRatio": 1.03,
+          "rsScore": 106.8,
+          "conditions": 8,
+          "contractions": [
+            9.1,
+            4.9,
+            3.3
+          ],
+          "match": "NEAR"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-KR-2026-12-29",
+      "market": "KR",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 89개 중 89개 분석 · 조건 충족 6종목 중 상위 3종목",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 89,
+      "qualifiedCount": 6,
+      "picks": [
+        {
+          "ticker": "028050",
+          "name": "삼성E&A",
+          "price": 71600.0,
+          "pivot": 71600.0,
+          "stopPrice": 63200.0,
+          "targetPrice": 96800.0,
+          "changePct": 3.32,
+          "volRatio": 0.86,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "012330",
+          "name": "현대모비스",
+          "price": 463000.0,
+          "pivot": 463000.0,
+          "stopPrice": 371000.0,
+          "targetPrice": 739000.0,
+          "changePct": 2.77,
+          "volRatio": 0.52,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "138040",
+          "name": "메리츠금융지주",
+          "price": 138700.0,
+          "pivot": 138700.0,
+          "stopPrice": 116100.0,
+          "targetPrice": 206500.0,
+          "changePct": 3.28,
+          "volRatio": 1.55,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-30",
+          "close": [
+            68100.0,
+            462500.0,
+            138400.0
+          ],
+          "high": [
+            73000.0,
+            466500.0,
+            144000.0
+          ],
+          "low": [
+            66900.0,
+            457000.0,
+            137900.0
+          ]
+        }
+      ],
+      "round": 3
+    },
+    {
+      "id": "scan-JP-2026-12-29",
+      "market": "JP",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 97개 중 96개 분석 · 조건 충족 24종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 97,
+      "qualifiedCount": 24,
+      "picks": [
+        {
+          "ticker": "6902",
+          "name": "デンソー",
+          "price": 2088.0,
+          "pivot": 2088.0,
+          "stopPrice": 1921.0,
+          "targetPrice": 2589.0,
+          "changePct": 1.58,
+          "volRatio": 4.7,
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "9201",
+          "name": "日本航空",
+          "price": 3720.0,
+          "pivot": 3720.0,
+          "stopPrice": 3603.0,
+          "targetPrice": 4071.0,
+          "changePct": 0.59,
+          "volRatio": 1.0,
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "7741",
+          "name": "HOYA",
+          "price": 25075.0,
+          "pivot": 25075.0,
+          "stopPrice": 23940.0,
+          "targetPrice": 28480.0,
+          "changePct": 1.33,
+          "volRatio": 1.07,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-30",
+          "close": [
+            2115.5,
+            3757.0,
+            24800.0
+          ],
+          "high": [
+            2121.0,
+            3778.0,
+            25100.0
+          ],
+          "low": [
+            2094.5,
+            3730.0,
+            24800.0
+          ]
+        }
+      ],
+      "round": 3
+    },
+    {
+      "id": "scan-US-2026-12-29",
+      "market": "US",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 132개 중 130개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 2개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 132,
+      "qualifiedCount": 22,
+      "picks": [
+        {
+          "ticker": "ABBV",
+          "name": "AbbVie",
+          "price": 295.04,
+          "pivot": 289.0,
+          "stopPrice": 275.78,
+          "targetPrice": 328.66,
+          "changePct": 0.62,
+          "volRatio": 0.51,
+          "rsScore": 24.4,
+          "conditions": 8,
+          "contractions": [
+            6.5,
+            5.6,
+            4.6
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks",
+          "price": 232.72,
+          "pivot": 231.83,
+          "stopPrice": 221.1,
+          "targetPrice": 264.02,
+          "changePct": -0.84,
+          "volRatio": 0.61,
+          "rsScore": 61.4,
+          "conditions": 8,
+          "contractions": [
+            8.1,
+            5.2,
+            4.6
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "price": 208.53,
+          "pivot": 209.55,
+          "stopPrice": 203.05,
+          "targetPrice": 229.05,
+          "changePct": 0.83,
+          "volRatio": 0.61,
+          "rsScore": 41.9,
+          "conditions": 8,
+          "contractions": [
+            5.9,
+            4.3,
+            3.1
+          ],
+          "match": "PERFECT"
+        }
+      ],
+      "track": [],
+      "round": 3
+    },
+    {
+      "id": "scan-TW-2026-12-29",
+      "market": "TW",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 65개 중 64개 분석 · 조건 충족 4종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 65,
+      "qualifiedCount": 4,
+      "picks": [
+        {
+          "ticker": "2049",
+          "name": "上銀科技",
+          "price": 398.0,
+          "pivot": 398.0,
+          "stopPrice": 260.5,
+          "targetPrice": 810.5,
+          "changePct": 3.51,
+          "volRatio": 0.73,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "2603",
+          "name": "長榮海運",
+          "price": 261.0,
+          "pivot": 261.0,
+          "stopPrice": 233.0,
+          "targetPrice": 345.0,
+          "changePct": 2.15,
+          "volRatio": 0.66,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "2395",
+          "name": "研華",
+          "price": 838.0,
+          "pivot": 838.0,
+          "stopPrice": 628.0,
+          "targetPrice": 1468.0,
+          "changePct": 3.97,
+          "volRatio": 0.55,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-30",
+          "close": [
+            386.0,
+            269.5,
+            805.0
+          ],
+          "high": [
+            400.5,
+            270.5,
+            843.0
+          ],
+          "low": [
+            379.0,
+            259.0,
+            798.0
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "scan-DE-2026-12-29",
+      "market": "DE",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 50개 중 49개 분석 · 충족 13종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 50,
+      "qualifiedCount": 13,
+      "picks": [
+        {
+          "ticker": "BAYN",
+          "name": "Bayer",
+          "price": 55.38,
+          "pivot": 55.34,
+          "stopPrice": 53.5,
+          "targetPrice": 60.86,
+          "changePct": -1.04,
+          "volRatio": 0.46,
+          "rsScore": 29.0,
+          "conditions": 8,
+          "contractions": [
+            9.4,
+            5.4,
+            3.3
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "CON",
+          "name": "Continental",
+          "price": 78.18,
+          "pivot": 77.22,
+          "stopPrice": 74.42,
+          "targetPrice": 85.62,
+          "changePct": -0.36,
+          "volRatio": 0.58,
+          "rsScore": 10.2,
+          "conditions": 8,
+          "contractions": [
+            5.5,
+            4.6,
+            3.6
+          ],
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "QIA",
+          "name": "Qiagen",
+          "price": 45.71,
+          "pivot": 43.04,
+          "stopPrice": 41.5,
+          "targetPrice": 47.66,
+          "changePct": 0.18,
+          "volRatio": 0.4,
+          "rsScore": 20.1,
+          "conditions": 8,
+          "contractions": [
+            6.8,
+            7.9,
+            3.6
+          ],
+          "match": "NEAR"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-FR-2026-12-29",
+      "market": "FR",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 46개 중 45개 분석 · 충족 9종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 46,
+      "qualifiedCount": 9,
+      "picks": [
+        {
+          "ticker": "ERF",
+          "name": "Eurofins Scientific",
+          "price": 94.4,
+          "pivot": 93.8,
+          "stopPrice": 89.04,
+          "targetPrice": 108.08,
+          "changePct": 0.08,
+          "volRatio": 0.36,
+          "rsScore": 38.8,
+          "conditions": 8,
+          "contractions": [
+            3.7,
+            5.9,
+            5.1
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PUB",
+          "name": "Publicis Groupe",
+          "price": 105.35,
+          "pivot": 107.0,
+          "stopPrice": 99.96,
+          "targetPrice": 128.12,
+          "changePct": -0.19,
+          "volRatio": 0.37,
+          "rsScore": 21.1,
+          "conditions": 8,
+          "contractions": [
+            3.0,
+            5.3,
+            6.6
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "OR",
+          "name": "L'Oréal",
+          "price": 451.45,
+          "pivot": 465.4,
+          "stopPrice": 444.45,
+          "targetPrice": 528.25,
+          "changePct": -1.08,
+          "volRatio": 0.38,
+          "rsScore": 21.8,
+          "conditions": 8,
+          "contractions": [
+            5.0,
+            4.0,
+            4.5
+          ],
+          "match": "NEAR"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-ES-2026-12-29",
+      "market": "ES",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 36개 중 35개 분석 · 충족 5종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "candidatesCount": 36,
+      "qualifiedCount": 5,
+      "picks": [
+        {
+          "ticker": "REP",
+          "name": "Repsol",
+          "price": 28.71,
+          "pivot": 27.07,
+          "stopPrice": 25.55,
+          "targetPrice": 31.63,
+          "changePct": 1.2,
+          "volRatio": 0.33,
+          "rsScore": 52.9,
+          "conditions": 8,
+          "contractions": [
+            7.5,
+            10.5,
+            5.6
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "IDR",
+          "name": "Indra Sistemas",
+          "price": 72.4,
+          "pivot": 69.6,
+          "stopPrice": 65.76,
+          "targetPrice": 81.12,
+          "changePct": 1.12,
+          "volRatio": 0.42,
+          "rsScore": 36.2,
+          "conditions": 8,
+          "contractions": [
+            4.6,
+            4.6,
+            5.5
+          ],
+          "match": "NEAR"
+        },
+        {
+          "ticker": "IBE",
+          "name": "Iberdrola",
+          "price": 23.82,
+          "pivot": 24.19,
+          "stopPrice": 22.78,
+          "targetPrice": 28.42,
+          "changePct": -0.5,
+          "volRatio": 0.45,
+          "rsScore": 20.5,
+          "conditions": 8,
+          "contractions": [
+            3.9,
+            5.4,
+            5.8
+          ],
+          "match": "NEAR"
+        }
+      ],
+      "track": [],
+      "round": 4
+    },
+    {
+      "id": "scan-ID-2026-12-29",
+      "market": "ID",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 58개 중 58개 분석 · 조건 충족 2종목뿐 — 억지로 채우지 않음",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 58,
+      "qualifiedCount": 2,
+      "picks": [
+        {
+          "ticker": "ACES",
+          "name": "Aspirasi Hidup Indonesia",
+          "price": 378.0,
+          "pivot": 378.0,
+          "stopPrice": 356.0,
+          "targetPrice": 444.0,
+          "changePct": 2.16,
+          "volRatio": 0.9,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PWON",
+          "name": "Pakuwon Jati",
+          "price": 314.0,
+          "pivot": 314.0,
+          "stopPrice": 302.0,
+          "targetPrice": 350.0,
+          "changePct": -1.26,
+          "volRatio": 0.2,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-30",
+          "close": [
+            376.0,
+            316.0
+          ],
+          "high": [
+            382.0,
+            318.0
+          ],
+          "low": [
+            374.0,
+            310.0
+          ]
+        }
+      ],
+      "round": 3
+    },
+    {
+      "id": "scan-VN-2026-12-29",
+      "market": "VN",
+      "asOfDate": "2026-12-29",
+      "source": "scan",
+      "note": "후보 63개 중 56개 분석 · 조건 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 63,
+      "qualifiedCount": 2,
+      "picks": [
+        {
+          "ticker": "VJC",
+          "name": "Vietjet Aviation",
+          "price": 142200.0,
+          "pivot": 142200.0,
+          "stopPrice": 131900.0,
+          "targetPrice": 173100.0,
+          "changePct": 0.0,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PET",
+          "name": "PetroVietnam General Services",
+          "price": 53900.0,
+          "pivot": 53900.0,
+          "stopPrice": 49900.0,
+          "targetPrice": 65900.0,
+          "changePct": 0.0,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-30",
+          "close": [
+            143900.0,
+            53800.0
+          ],
+          "high": [
+            143900.0,
+            53800.0
+          ],
+          "low": [
+            143900.0,
+            53800.0
+          ]
+        }
+      ],
+      "round": 3
+    },
+    {
+      "id": "scan-KR-2026-12-28",
+      "market": "KR",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 89개 중 89개 분석 · 조건 충족 3종목",
+      "updatedAt": "2026-12-29T14:56:23+09:00",
+      "candidatesCount": 89,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "218410",
+          "name": "RFHIC",
+          "price": 94100.0,
+          "pivot": 94100.0,
+          "stopPrice": 68600.0,
+          "targetPrice": 170600.0,
+          "changePct": 4.91,
+          "volRatio": 1.36,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "112040",
+          "name": "위메이드",
+          "price": 16800.0,
+          "pivot": 16800.0,
+          "stopPrice": 14770.0,
+          "targetPrice": 22890.0,
+          "changePct": 0.96,
+          "volRatio": 0.91,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "018260",
+          "name": "삼성에스디에스",
+          "price": 303500.0,
+          "pivot": 303500.0,
+          "stopPrice": 264000.0,
+          "targetPrice": 422000.0,
+          "changePct": -0.82,
+          "volRatio": 0.6,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            91600.0,
+            17120.0,
+            295500.0
+          ],
+          "high": [
+            94600.0,
+            17140.0,
+            309000.0
+          ],
+          "low": [
+            88600.0,
+            16590.0,
+            287500.0
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            92400.0,
+            16580.0,
+            298000.0
+          ],
+          "high": [
+            94400.0,
+            17420.0,
+            315000.0
+          ],
+          "low": [
+            90000.0,
+            16270.0,
+            292000.0
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "scan-JP-2026-12-28",
+      "market": "JP",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 97개 중 96개 분석 · 조건 충족 20종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-29T14:57:09+09:00",
+      "candidatesCount": 97,
+      "qualifiedCount": 20,
+      "picks": [
+        {
+          "ticker": "4704",
+          "name": "トレンドマイクロ",
+          "price": 8226.0,
+          "pivot": 8226.0,
+          "stopPrice": 7250.0,
+          "targetPrice": 11154.0,
+          "changePct": -1.0,
+          "volRatio": 1.12,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "7751",
+          "name": "キヤノン",
+          "price": 5044.0,
+          "pivot": 5044.0,
+          "stopPrice": 4784.0,
+          "targetPrice": 5824.0,
+          "changePct": -0.3,
+          "volRatio": 1.12,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "5108",
+          "name": "ブリヂストン",
+          "price": 4421.0,
+          "pivot": 4421.0,
+          "stopPrice": 4246.0,
+          "targetPrice": 4946.0,
+          "changePct": 0.29,
+          "volRatio": 1.05,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            8231.0,
+            5002.0,
+            4324.0
+          ],
+          "high": [
+            8284.0,
+            5007.0,
+            4376.0
+          ],
+          "low": [
+            8107.0,
+            4948.0,
+            4306.0
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            8404.0,
+            4987.0,
+            4356.0
+          ],
+          "high": [
+            8492.0,
+            5024.0,
+            4382.0
+          ],
+          "low": [
+            8350.0,
+            4955.0,
+            4331.0
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "scan-US-2026-12-28",
+      "market": "US",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 132개 중 130개 분석 · 조건 충족 26종목 중 상위 3종목 · 조회 불가 2개",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 132,
+      "qualifiedCount": 26,
+      "picks": [
+        {
+          "ticker": "NXPI",
+          "name": "NXP Semiconductors",
+          "price": 271.95,
+          "pivot": 271.95,
+          "stopPrice": 240.3,
+          "targetPrice": 366.9,
+          "changePct": 1.66,
+          "volRatio": 0.49,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "DHR",
+          "name": "Danaher",
+          "price": 239.1,
+          "pivot": 239.1,
+          "stopPrice": 220.2,
+          "targetPrice": 295.8,
+          "changePct": -0.16,
+          "volRatio": 0.75,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks",
+          "price": 234.69,
+          "pivot": 234.69,
+          "stopPrice": 187.54,
+          "targetPrice": 376.14,
+          "changePct": 0.06,
+          "volRatio": 0.72,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            269.14,
+            239.68,
+            232.72
+          ],
+          "high": [
+            271.54,
+            240.02,
+            237.46
+          ],
+          "low": [
+            267.01,
+            238.1,
+            232.35
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            266.3,
+            237.23,
+            233.24
+          ],
+          "high": [
+            272.53,
+            240.71,
+            238.28
+          ],
+          "low": [
+            264.85,
+            236.33,
+            232.1
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "scan-BR-2026-12-28",
+      "market": "BR",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 67개 중 56개 분석 · 조건 충족 1종목뿐 — 억지로 채우지 않음 · 조회 불가 11개",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 67,
+      "qualifiedCount": 1,
+      "picks": [
+        {
+          "ticker": "VIVT3",
+          "name": "Telefônica Brasil",
+          "price": 35.93,
+          "pivot": 35.93,
+          "stopPrice": 34.38,
+          "targetPrice": 40.58,
+          "changePct": -0.47,
+          "volRatio": 0.54,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            35.78
+          ],
+          "high": [
+            35.97
+          ],
+          "low": [
+            35.59
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            35.67
+          ],
+          "high": [
+            36.11
+          ],
+          "low": [
+            35.66
+          ]
+        }
+      ],
+      "round": 3
+    },
+    {
+      "id": "scan-DE-2026-12-28",
+      "market": "DE",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 50개 중 49개 분석 · 조건 충족 18종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 50,
+      "qualifiedCount": 18,
+      "picks": [
+        {
+          "ticker": "QIA",
+          "name": "Qiagen",
+          "price": 45.63,
+          "pivot": 45.63,
+          "stopPrice": 45.15,
+          "targetPrice": 47.07,
+          "changePct": 0.23,
+          "volRatio": 0.55,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "CON",
+          "name": "Continental",
+          "price": 78.46,
+          "pivot": 78.46,
+          "stopPrice": 72.98,
+          "targetPrice": 94.9,
+          "changePct": -0.33,
+          "volRatio": 0.53,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "AIR",
+          "name": "Airbus",
+          "price": 209.5,
+          "pivot": 209.5,
+          "stopPrice": 193.1,
+          "targetPrice": 258.7,
+          "changePct": -0.43,
+          "volRatio": 0.53,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            45.71,
+            78.18,
+            209.05
+          ],
+          "high": [
+            45.71,
+            78.6,
+            210.1
+          ],
+          "low": [
+            45.53,
+            78.02,
+            207.5
+          ]
+        }
+      ],
+      "round": 3
+    },
+    {
+      "id": "scan-FR-2026-12-28",
+      "market": "FR",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 46개 중 45개 분석 · 조건 충족 13종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 46,
+      "qualifiedCount": 13,
+      "picks": [
+        {
+          "ticker": "ERF",
+          "name": "Eurofins Scientific",
+          "price": 94.32,
+          "pivot": 94.32,
+          "stopPrice": 89.72,
+          "targetPrice": 108.12,
+          "changePct": 0.19,
+          "volRatio": 0.66,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SAN",
+          "name": "Sanofi",
+          "price": 100.68,
+          "pivot": 100.68,
+          "stopPrice": 95.84,
+          "targetPrice": 115.2,
+          "changePct": -0.12,
+          "volRatio": 0.6,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "AIR",
+          "name": "Airbus",
+          "price": 209.4,
+          "pivot": 209.4,
+          "stopPrice": 193.12,
+          "targetPrice": 258.24,
+          "changePct": -0.38,
+          "volRatio": 0.59,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            94.4,
+            100.5,
+            208.95
+          ],
+          "high": [
+            94.88,
+            101.08,
+            210.1
+          ],
+          "low": [
+            93.78,
+            100.42,
+            207.45
+          ]
+        }
+      ],
+      "round": 3
+    },
+    {
+      "id": "scan-ES-2026-12-28",
+      "market": "ES",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 36개 중 35개 분석 · 조건 충족 14종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-30T11:27:43+09:00",
+      "candidatesCount": 36,
+      "qualifiedCount": 14,
+      "picks": [
+        {
+          "ticker": "FCC",
+          "name": "FCC",
+          "price": 10.98,
+          "pivot": 10.98,
+          "stopPrice": 10.44,
+          "targetPrice": 12.6,
+          "changePct": -0.54,
+          "volRatio": 1.27,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "CIE",
+          "name": "CIE Automotive",
+          "price": 30.45,
+          "pivot": 30.45,
+          "stopPrice": 28.2,
+          "targetPrice": 37.2,
+          "changePct": -0.98,
+          "volRatio": 0.95,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SCYR",
+          "name": "Sacyr",
+          "price": 4.6,
+          "pivot": 4.6,
+          "stopPrice": 4.32,
+          "targetPrice": 5.44,
+          "changePct": -0.22,
+          "volRatio": 0.67,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            11.06,
+            30.7,
+            4.6
+          ],
+          "high": [
+            11.18,
+            30.85,
+            4.63
+          ],
+          "low": [
+            11.04,
+            30.55,
+            4.6
+          ]
+        }
+      ],
+      "round": 3
+    },
+    {
+      "id": "scan-ID-2026-12-28",
+      "market": "ID",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 58개 중 58개 분석 · 조건 충족 3종목",
+      "updatedAt": "2026-12-29T17:05:36+09:00",
+      "candidatesCount": 58,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "PWON",
+          "name": "Pakuwon Jati",
+          "price": 318.0,
+          "pivot": 318.0,
+          "stopPrice": 296.0,
+          "targetPrice": 384.0,
+          "changePct": 1.92,
+          "volRatio": 1.16,
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "PGAS",
+          "name": "Perusahaan Gas Negara",
+          "price": 1575.0,
+          "pivot": 1575.0,
+          "stopPrice": 1520.0,
+          "targetPrice": 1740.0,
+          "changePct": 0.64,
+          "volRatio": 0.48,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "ASII",
+          "name": "Astra International",
+          "price": 5675.0,
+          "pivot": 5675.0,
+          "stopPrice": 5450.0,
+          "targetPrice": 6350.0,
+          "changePct": 0.44,
+          "volRatio": 0.44,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            314.0,
+            1560.0,
+            5500.0
+          ],
+          "high": [
+            320.0,
+            1575.0,
+            5650.0
+          ],
+          "low": [
+            312.0,
+            1525.0,
+            5400.0
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            316.0,
+            1570.0,
+            5525.0
+          ],
+          "high": [
+            318.0,
+            1570.0,
+            5575.0
+          ],
+          "low": [
+            310.0,
+            1535.0,
+            5500.0
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "scan-VN-2026-12-28",
+      "market": "VN",
+      "asOfDate": "2026-12-28",
+      "source": "scan",
+      "note": "후보 63개 중 56개 분석 · 조건 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개",
+      "updatedAt": "2026-12-29T16:52:52+09:00",
+      "candidatesCount": 63,
+      "qualifiedCount": 2,
+      "picks": [
+        {
+          "ticker": "PET",
+          "name": "PetroVietnam General Services",
+          "price": 53900.0,
+          "pivot": 53900.0,
+          "stopPrice": 49500.0,
+          "targetPrice": 67100.0,
+          "changePct": 1.13,
+          "volRatio": 1.38,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "VJC",
+          "name": "Vietjet Aviation",
+          "price": 142200.0,
+          "pivot": 142200.0,
+          "stopPrice": 131900.0,
+          "targetPrice": 173100.0,
+          "changePct": 1.72,
+          "volRatio": 1.08,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            53900.0,
+            142200.0
+          ],
+          "high": [
+            53900.0,
+            142200.0
+          ],
+          "low": [
+            53900.0,
+            142200.0
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            53800.0,
+            143900.0
+          ],
+          "high": [
+            53800.0,
+            143900.0
+          ],
+          "low": [
+            53800.0,
+            143900.0
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "r1-JP-2026-12-28",
+      "market": "JP",
+      "asOfDate": "2026-12-28",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 71,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "5108",
+          "name": "ブリヂストン",
+          "price": 4424.0,
+          "pivot": 4424.0,
+          "stopPrice": 4246.0,
+          "targetPrice": 4958.0,
+          "changePct": 0.36,
+          "volRatio": 0.37,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "4568",
+          "name": "第一三共",
+          "price": 3043.0,
+          "pivot": 3043.0,
+          "stopPrice": 2828.0,
+          "targetPrice": 3688.0,
+          "changePct": 0.6,
+          "volRatio": 0.25,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "7267",
+          "name": "本田技研工業",
+          "price": 1883.5,
+          "pivot": 1883.5,
+          "stopPrice": 1765.0,
+          "targetPrice": 2239.0,
+          "changePct": 0.72,
+          "volRatio": 0.34,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            4324.0,
+            3015.0,
+            1891.5
+          ],
+          "high": [
+            4376.0,
+            3059.0,
+            1903.5
+          ],
+          "low": [
+            4306.0,
+            3000.0,
+            1882.5
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            4356.0,
+            3067.0,
+            1928.0
+          ],
+          "high": [
+            4382.0,
+            3080.0,
+            1943.0
+          ],
+          "low": [
+            4331.0,
+            3030.0,
+            1901.5
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "r1-TW-2026-12-28",
+      "market": "TW",
+      "asOfDate": "2026-12-28",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 155,
+      "qualifiedCount": 2,
+      "picks": [
+        {
+          "ticker": "2207",
+          "name": "和泰車",
+          "price": 568.0,
+          "pivot": 568.0,
+          "stopPrice": 542.0,
+          "targetPrice": 646.0,
+          "changePct": 0.89,
+          "volRatio": 0.56,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "5522",
+          "name": "遠雄",
+          "price": 66.5,
+          "pivot": 66.5,
+          "stopPrice": 59.6,
+          "targetPrice": 87.2,
+          "changePct": 1.53,
+          "volRatio": 1.01,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            571.0,
+            65.0
+          ],
+          "high": [
+            574.0,
+            65.9
+          ],
+          "low": [
+            561.0,
+            65.0
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            570.0,
+            63.6
+          ],
+          "high": [
+            575.0,
+            64.6
+          ],
+          "low": [
+            569.0,
+            63.6
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "r1-ID-2026-12-28",
+      "market": "ID",
+      "asOfDate": "2026-12-28",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 129,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "PWON",
+          "name": "Pakuwon Jati",
+          "price": 318.0,
+          "pivot": 318.0,
+          "stopPrice": 296.0,
+          "targetPrice": 384.0,
+          "changePct": 1.92,
+          "volRatio": 0.66,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "KKGI",
+          "name": "Resource Alam Indonesia",
+          "price": 344.0,
+          "pivot": 344.0,
+          "stopPrice": 310.0,
+          "targetPrice": 446.0,
+          "changePct": 1.18,
+          "volRatio": 0.51,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "ASII",
+          "name": "Astra International",
+          "price": 5650.0,
+          "pivot": 5650.0,
+          "stopPrice": 5450.0,
+          "targetPrice": 6250.0,
+          "changePct": 0.0,
+          "volRatio": 0.11,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            314.0,
+            322.0,
+            5500.0
+          ],
+          "high": [
+            320.0,
+            350.0,
+            5650.0
+          ],
+          "low": [
+            312.0,
+            322.0,
+            5400.0
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            316.0,
+            332.0,
+            5525.0
+          ],
+          "high": [
+            318.0,
+            332.0,
+            5575.0
+          ],
+          "low": [
+            310.0,
+            310.0,
+            5500.0
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "r1-VN-2026-12-28",
+      "market": "VN",
+      "asOfDate": "2026-12-28",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 137,
+      "qualifiedCount": 2,
+      "picks": [
+        {
+          "ticker": "VJC",
+          "name": "Vietjet Aviation",
+          "price": 141000.0,
+          "pivot": 141000.0,
+          "stopPrice": 131900.0,
+          "targetPrice": 168300.0,
+          "changePct": 1.08,
+          "volRatio": 0.6,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "PET",
+          "name": "PetroVietnam General Services",
+          "price": 54400.0,
+          "pivot": 54400.0,
+          "stopPrice": 50000.0,
+          "targetPrice": 67600.0,
+          "changePct": 4.02,
+          "volRatio": 0.51,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-29",
+          "close": [
+            142200.0,
+            53900.0
+          ],
+          "high": [
+            142200.0,
+            53900.0
+          ],
+          "low": [
+            142200.0,
+            53900.0
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            143900.0,
+            53800.0
+          ],
+          "high": [
+            143900.0,
+            53800.0
+          ],
+          "low": [
+            143900.0,
+            53800.0
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "scan-FR-2026-12-24",
+      "market": "FR",
+      "asOfDate": "2026-12-24",
+      "source": "scan",
+      "note": "후보 46개 중 45개 분석 · 조건 충족 12종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-29T17:05:36+09:00",
+      "candidatesCount": 46,
+      "qualifiedCount": 12,
+      "picks": [
+        {
+          "ticker": "HO",
+          "name": "Thales",
+          "price": 283.1,
+          "pivot": 283.1,
+          "stopPrice": 261.1,
+          "targetPrice": 349.1,
+          "changePct": -0.04,
+          "volRatio": 0.17,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "ERF",
+          "name": "Eurofins Scientific",
+          "price": 94.14,
+          "pivot": 94.14,
+          "stopPrice": 89.04,
+          "targetPrice": 109.44,
+          "changePct": 0.0,
+          "volRatio": 0.17,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SAN",
+          "name": "Sanofi",
+          "price": 100.8,
+          "pivot": 100.8,
+          "stopPrice": 95.84,
+          "targetPrice": 115.68,
+          "changePct": 0.14,
+          "volRatio": 0.16,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            286.2,
+            94.32,
+            100.68
+          ],
+          "high": [
+            286.7,
+            94.64,
+            101.38
+          ],
+          "low": [
+            283.0,
+            94.1,
+            100.4
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            286.9,
+            94.4,
+            100.5
+          ],
+          "high": [
+            288.5,
+            94.88,
+            101.08
+          ],
+          "low": [
+            284.5,
+            93.78,
+            100.42
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "scan-ES-2026-12-24",
+      "market": "ES",
+      "asOfDate": "2026-12-24",
+      "source": "scan",
+      "note": "후보 36개 중 35개 분석 · 조건 충족 12종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-29T17:05:36+09:00",
+      "candidatesCount": 36,
+      "qualifiedCount": 12,
+      "picks": [
+        {
+          "ticker": "GEST",
+          "name": "Gestamp Automoción",
+          "price": 3.3,
+          "pivot": 3.3,
+          "stopPrice": 3.03,
+          "targetPrice": 4.11,
+          "changePct": 1.38,
+          "volRatio": 0.93,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "CIE",
+          "name": "CIE Automotive",
+          "price": 30.75,
+          "pivot": 30.75,
+          "stopPrice": 28.2,
+          "targetPrice": 38.4,
+          "changePct": 2.16,
+          "volRatio": 0.65,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "ROVI",
+          "name": "Laboratorios Rovi",
+          "price": 69.35,
+          "pivot": 69.35,
+          "stopPrice": 63.5,
+          "targetPrice": 86.9,
+          "changePct": 0.58,
+          "volRatio": 0.38,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            3.29,
+            30.45,
+            68.5
+          ],
+          "high": [
+            3.33,
+            30.8,
+            69.85
+          ],
+          "low": [
+            3.29,
+            30.4,
+            68.25
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            3.33,
+            30.7,
+            68.0
+          ],
+          "high": [
+            3.34,
+            30.85,
+            68.8
+          ],
+          "low": [
+            3.28,
+            30.55,
+            67.45
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "r1-KR-2026-12-24",
+      "market": "KR",
+      "asOfDate": "2026-12-24",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 67,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "018260",
+          "name": "삼성에스디에스",
+          "price": 305500.0,
+          "pivot": 305500.0,
+          "stopPrice": 267000.0,
+          "targetPrice": 421000.0,
+          "changePct": 5.53,
+          "volRatio": 1.22,
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "086280",
+          "name": "현대글로비스",
+          "price": 234500.0,
+          "pivot": 234500.0,
+          "stopPrice": 207500.0,
+          "targetPrice": 315500.0,
+          "changePct": 1.96,
+          "volRatio": 1.87,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "218410",
+          "name": "RFHIC",
+          "price": 89900.0,
+          "pivot": 89900.0,
+          "stopPrice": 79500.0,
+          "targetPrice": 121100.0,
+          "changePct": 4.29,
+          "volRatio": 0.62,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            303500.0,
+            223500.0,
+            94100.0
+          ],
+          "high": [
+            311000.0,
+            234500.0,
+            95000.0
+          ],
+          "low": [
+            299500.0,
+            221500.0,
+            86800.0
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            295500.0,
+            226500.0,
+            91600.0
+          ],
+          "high": [
+            309000.0,
+            226750.0,
+            94600.0
+          ],
+          "low": [
+            287500.0,
+            223000.0,
+            88600.0
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            298000.0,
+            228500.0,
+            92400.0
+          ],
+          "high": [
+            315000.0,
+            231500.0,
+            94400.0
+          ],
+          "low": [
+            292000.0,
+            224000.0,
+            90000.0
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "r1-US-2026-12-24",
+      "market": "US",
+      "asOfDate": "2026-12-24",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 91,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "RTX",
+          "name": "RTX Corporation",
+          "price": 211.38,
+          "pivot": 211.38,
+          "stopPrice": 194.32,
+          "targetPrice": 262.56,
+          "changePct": 0.95,
+          "volRatio": 0.42,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "MA",
+          "name": "Mastercard",
+          "price": 685.49,
+          "pivot": 685.49,
+          "stopPrice": 631.25,
+          "targetPrice": 848.21,
+          "changePct": 1.8,
+          "volRatio": 0.32,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "GE",
+          "name": "GE Aerospace",
+          "price": 360.12,
+          "pivot": 360.12,
+          "stopPrice": 320.08,
+          "targetPrice": 480.24,
+          "changePct": 1.14,
+          "volRatio": 0.36,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            210.25,
+            682.01,
+            359.23
+          ],
+          "high": [
+            213.3,
+            686.0,
+            360.87
+          ],
+          "low": [
+            210.04,
+            680.76,
+            357.65
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            208.96,
+            683.18,
+            354.47
+          ],
+          "high": [
+            210.48,
+            685.05,
+            358.74
+          ],
+          "low": [
+            208.32,
+            681.39,
+            352.51
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            209.3,
+            676.52,
+            351.43
+          ],
+          "high": [
+            210.26,
+            685.0,
+            355.5
+          ],
+          "low": [
+            207.4,
+            675.29,
+            349.42
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "r1-FR-2026-12-24",
+      "market": "FR",
+      "asOfDate": "2026-12-24",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 47,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "CAP",
+          "name": "Capgemini",
+          "price": 129.75,
+          "pivot": 129.75,
+          "stopPrice": 119.05,
+          "targetPrice": 161.85,
+          "changePct": 0.62,
+          "volRatio": 0.16,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "CS",
+          "name": "AXA",
+          "price": 48.73,
+          "pivot": 48.73,
+          "stopPrice": 45.61,
+          "targetPrice": 58.09,
+          "changePct": 0.47,
+          "volRatio": 0.12,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "ENGI",
+          "name": "Engie",
+          "price": 26.61,
+          "pivot": 26.61,
+          "stopPrice": 25.66,
+          "targetPrice": 29.46,
+          "changePct": 0.26,
+          "volRatio": 0.11,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            130.05,
+            48.9,
+            26.76
+          ],
+          "high": [
+            130.6,
+            48.92,
+            26.78
+          ],
+          "low": [
+            128.95,
+            48.69,
+            26.54
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            130.8,
+            48.96,
+            26.56
+          ],
+          "high": [
+            131.75,
+            49.08,
+            26.84
+          ],
+          "low": [
+            129.8,
+            48.85,
+            26.56
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "r1-ES-2026-12-24",
+      "market": "ES",
+      "asOfDate": "2026-12-24",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 42,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "GEST",
+          "name": "Gestamp Automoción",
+          "price": 3.3,
+          "pivot": 3.3,
+          "stopPrice": 3.035,
+          "targetPrice": 4.095,
+          "changePct": 1.38,
+          "volRatio": 0.99,
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "ROVI",
+          "name": "Laboratorios Rovi",
+          "price": 69.35,
+          "pivot": 69.35,
+          "stopPrice": 63.5,
+          "targetPrice": 86.9,
+          "changePct": 0.58,
+          "volRatio": 0.57,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "CIE",
+          "name": "CIE Automotive",
+          "price": 30.75,
+          "pivot": 30.75,
+          "stopPrice": 28.2,
+          "targetPrice": 38.4,
+          "changePct": 2.16,
+          "volRatio": 0.44,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            3.29,
+            68.5,
+            30.45
+          ],
+          "high": [
+            3.33,
+            69.85,
+            30.8
+          ],
+          "low": [
+            3.29,
+            68.25,
+            30.4
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            3.33,
+            68.0,
+            30.7
+          ],
+          "high": [
+            3.34,
+            68.8,
+            30.85
+          ],
+          "low": [
+            3.28,
+            67.45,
+            30.55
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "scan-BR-2026-12-23",
+      "market": "BR",
+      "asOfDate": "2026-12-23",
+      "source": "scan",
+      "note": "후보 67개 중 56개 분석 · 조건 충족 1종목뿐 — 억지로 채우지 않음 · 조회 불가 11개",
+      "updatedAt": "2026-12-29T17:05:36+09:00",
+      "candidatesCount": 67,
+      "qualifiedCount": 1,
+      "picks": [
+        {
+          "ticker": "VIVT3",
+          "name": "Telefônica Brasil",
+          "price": 36.1,
+          "pivot": 36.1,
+          "stopPrice": 34.17,
+          "targetPrice": 41.89,
+          "changePct": 0.59,
+          "volRatio": 0.37,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            35.93
+          ],
+          "high": [
+            36.08
+          ],
+          "low": [
+            35.76
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            35.78
+          ],
+          "high": [
+            35.97
+          ],
+          "low": [
+            35.59
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            35.67
+          ],
+          "high": [
+            36.11
+          ],
+          "low": [
+            35.66
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "scan-DE-2026-12-23",
+      "market": "DE",
+      "asOfDate": "2026-12-23",
+      "source": "scan",
+      "note": "후보 50개 중 49개 분석 · 조건 충족 12종목 중 상위 3종목 · 조회 불가 1개",
+      "updatedAt": "2026-12-29T17:05:36+09:00",
+      "candidatesCount": 50,
+      "qualifiedCount": 12,
+      "picks": [
+        {
+          "ticker": "AIR",
+          "name": "Airbus",
+          "price": 210.4,
+          "pivot": 210.4,
+          "stopPrice": 193.1,
+          "targetPrice": 262.3,
+          "changePct": 1.42,
+          "volRatio": 1.14,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "SHL",
+          "name": "Siemens Healthineers",
+          "price": 46.03,
+          "pivot": 46.03,
+          "stopPrice": 42.73,
+          "targetPrice": 55.93,
+          "changePct": 1.66,
+          "volRatio": 0.97,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "DTG",
+          "name": "Daimler Truck",
+          "price": 48.04,
+          "pivot": 48.04,
+          "stopPrice": 43.01,
+          "targetPrice": 63.13,
+          "changePct": 1.24,
+          "volRatio": 0.79,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            209.5,
+            46.3,
+            47.9
+          ],
+          "high": [
+            210.8,
+            46.41,
+            48.35
+          ],
+          "low": [
+            209.5,
+            46.0,
+            47.63
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            209.05,
+            46.08,
+            47.95
+          ],
+          "high": [
+            210.1,
+            46.32,
+            48.2
+          ],
+          "low": [
+            207.5,
+            46.08,
+            47.82
+          ]
+        }
+      ],
+      "round": 2
+    },
+    {
+      "id": "r1-BR-2026-12-23",
+      "market": "BR",
+      "asOfDate": "2026-12-23",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 116,
+      "qualifiedCount": 1,
+      "picks": [
+        {
+          "ticker": "VIVT3",
+          "name": "Telefônica Brasil",
+          "price": 36.1,
+          "pivot": 36.1,
+          "stopPrice": 34.17,
+          "targetPrice": 41.89,
+          "changePct": 0.59,
+          "volRatio": 0.34,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            35.93
+          ],
+          "high": [
+            36.08
+          ],
+          "low": [
+            35.76
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            35.78
+          ],
+          "high": [
+            35.97
+          ],
+          "low": [
+            35.59
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "close": [
+            35.67
+          ],
+          "high": [
+            36.11
+          ],
+          "low": [
+            35.66
+          ]
+        }
+      ],
+      "round": 1
+    },
+    {
+      "id": "r1-DE-2026-12-23",
+      "market": "DE",
+      "asOfDate": "2026-12-23",
+      "source": "builtin",
+      "note": "내장 검증 추천 (2026-12-28 앱 내장값)",
+      "updatedAt": "",
+      "candidatesCount": 56,
+      "qualifiedCount": 3,
+      "picks": [
+        {
+          "ticker": "SHL",
+          "name": "Siemens Healthineers",
+          "price": 46.03,
+          "pivot": 46.03,
+          "stopPrice": 42.73,
+          "targetPrice": 55.93,
+          "changePct": 1.66,
+          "volRatio": 1.23,
+          "match": "PERFECT"
+        },
+        {
+          "ticker": "AIR",
+          "name": "Airbus",
+          "price": 210.4,
+          "pivot": 210.4,
+          "stopPrice": 193.1,
+          "targetPrice": 262.3,
+          "changePct": 1.42,
+          "volRatio": 1.74,
+          "match": "NEAR"
+        },
+        {
+          "ticker": "DTE",
+          "name": "Deutsche Telekom",
+          "price": 29.17,
+          "pivot": 29.17,
+          "stopPrice": 26.7,
+          "targetPrice": 36.58,
+          "changePct": 1.04,
+          "volRatio": 0.74,
+          "match": "NEAR"
+        }
+      ],
+      "track": [
+        {
+          "date": "2026-12-28",
+          "close": [
+            46.3,
+            209.5,
+            29.24
+          ],
+          "high": [
+            46.41,
+            210.8,
+            29.4
+          ],
+          "low": [
+            46.0,
+            209.5,
+            29.15
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "close": [
+            46.08,
+            209.05,
+            29.36
+          ],
+          "high": [
+            46.32,
+            210.1,
+            29.41
+          ],
+          "low": [
+            46.08,
+            207.5,
+            29.13
+          ]
+        }
+      ],
+      "round": 1
+    }
+  ]
+}
