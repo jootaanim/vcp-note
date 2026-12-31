@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">Couldn\'t load the latest picks. Keeping existing data.</string>
     <string name="toast_quotes_fail">Couldn\'t load quotes. Keeping existing data.</string>
     <string name="app_name">VCP Breakout Note</string>
-    <string name="app_subtitle">8 trend conditions, VCP contraction &amp; 3R position sizing</string>
+    <string name="app_subtitle">Legendary US Trader\'s VCP Breakout Method</string>
     <string name="contact_note_body">This app screens stocks by 8 long-term uptrend conditions and the VCP (volatility contraction pattern), and helps you keep a watchlist, backtest and position-sizing journal. It is for study and reference only and does not provide investment advice or recommendations.</string>
     <string name="contact_unofficial">This app is an unofficial study &amp; journal tool based on publicly known technical-analysis principles. It is not affiliated with any person, brand or official app.</string>
     <string name="intro_badge">Stage 2 uptrend + VCP breakout strategy</string>
@@ -268,8 +268,9 @@
     <string name="bt_round_prev">Previous round</string>
     <string name="bt_round_next">Next round</string>
     <string name="bt_round_dialog_close">Close</string>
+    <string name="bt_round_retention_note">The latest 15 rounds are kept. Beyond that, the oldest round is removed automatically.</string>
     <string name="admob_banner_unit_id" translatable="false">ca-app-pub-4656291081553950/8804630546</string>
-    <string name="app_version_label" translatable="false">v1.0.2</string>
+    <string name="app_version_label" translatable="false">v1.0.3</string>
     <string name="unit_kr" translatable="false">원</string>
     <string name="unit_jp" translatable="false">円</string>
     <string name="unit_us" translatable="false">$</string>

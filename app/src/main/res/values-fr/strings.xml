@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">Impossible de charger la dernière sélection. Les données existantes sont conservées.</string>
     <string name="toast_quotes_fail">Impossible de charger les cotations. Les données existantes sont conservées.</string>
     <string name="app_name">Note de Cassure VCP</string>
-    <string name="app_subtitle">8 conditions de tendance, motif VCP et calcul risque/rendement 3R</string>
+    <string name="app_subtitle">Méthode de cassure VCP du légendaire trader américain</string>
     <string name="contact_note_body">Cette application filtre les actions selon 8 conditions de tendance haussière de long terme et le motif VCP (contraction de volatilité), et vous aide pour le journal, le backtest et le calcul de position. Elle est réservée à l\'étude et à la référence et ne fournit ni conseil ni recommandation d\'investissement.</string>
     <string name="contact_unofficial">Cette application est un outil d\'étude et de journal non officiel fondé sur des principes publics d\'analyse technique. Elle n\'est affiliée à aucune personne, marque ou application officielle.</string>
     <string name="intro_badge">Tendance haussière Stage 2 + cassure VCP</string>
@@ -268,4 +268,5 @@
     <string name="bt_round_prev">Tour précédent</string>
     <string name="bt_round_next">Tour suivant</string>
     <string name="bt_round_dialog_close">Fermer</string>
+    <string name="bt_round_retention_note">Les 15 derniers tours sont conservés ; au-delà, le plus ancien est supprimé automatiquement.</string>
 </resources>

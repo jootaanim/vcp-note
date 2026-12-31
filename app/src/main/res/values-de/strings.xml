@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">Die neueste Auswahl konnte nicht geladen werden. Vorhandene Daten bleiben erhalten.</string>
     <string name="toast_quotes_fail">Kurse konnten nicht geladen werden. Vorhandene Daten bleiben erhalten.</string>
     <string name="app_name">VCP-Ausbruch-Notiz</string>
-    <string name="app_subtitle">8 Trendbedingungen, VCP-Kontraktion &amp; 3R-Chance-Risiko-Rechner</string>
+    <string name="app_subtitle">VCP-Ausbruchsmethode des legendären US-Traders</string>
     <string name="contact_note_body">Diese App filtert Aktien nach 8 langfristigen Aufwärtstrend-Bedingungen und dem VCP-Muster (Volatilitätskontraktion) und hilft beim Journal, Backtest und Positionsrechner. Sie dient nur zu Lern- und Referenzzwecken und gibt keine Anlageberatung oder Empfehlungen.</string>
     <string name="contact_unofficial">Diese App ist ein inoffizielles Lern- und Journal-Tool auf Basis öffentlich bekannter technischer Analyseprinzipien. Sie steht in keiner Verbindung zu Personen, Marken oder offiziellen Apps.</string>
     <string name="intro_badge">Stage-2-Aufwärtstrend + VCP-Ausbruch</string>
@@ -268,4 +268,5 @@
     <string name="bt_round_prev">Vorherige Runde</string>
     <string name="bt_round_next">Nächste Runde</string>
     <string name="bt_round_dialog_close">Schließen</string>
+    <string name="bt_round_retention_note">Die neuesten 15 Runden werden gespeichert; darüber hinaus wird die älteste automatisch entfernt.</string>
 </resources>

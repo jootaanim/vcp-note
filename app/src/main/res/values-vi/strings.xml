@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">Không tải được danh sách mới nhất. Dữ liệu hiện có được giữ nguyên.</string>
     <string name="toast_quotes_fail">Không tải được giá. Dữ liệu hiện có được giữ nguyên.</string>
     <string name="app_name">Sổ Tay Đột Phá VCP</string>
-    <string name="app_subtitle">8 điều kiện xu hướng, mô hình VCP &amp; tính tỷ lệ lời/lỗ 3R</string>
+    <string name="app_subtitle">Phương pháp đột phá VCP của huyền thoại trader Mỹ</string>
     <string name="contact_note_body">Ứng dụng lọc cổ phiếu theo 8 điều kiện xu hướng tăng dài hạn và mô hình VCP (co hẹp biến động), đồng thời hỗ trợ ghi chép, backtest và tính vị thế. Chỉ dùng để học tập, tham khảo và không đưa ra lời khuyên hay khuyến nghị đầu tư.</string>
     <string name="contact_unofficial">Đây là công cụ học tập và ghi chép không chính thức dựa trên các nguyên tắc phân tích kỹ thuật phổ biến. Không liên kết với bất kỳ cá nhân, thương hiệu hay ứng dụng chính thức nào.</string>
     <string name="intro_badge">Xu hướng tăng Stage 2 + đột phá VCP</string>
@@ -268,4 +268,5 @@
     <string name="bt_round_prev">Vòng trước</string>
     <string name="bt_round_next">Vòng sau</string>
     <string name="bt_round_dialog_close">Đóng</string>
+    <string name="bt_round_retention_note">Giữ lại 15 vòng gần nhất; nếu vượt quá, vòng cũ nhất sẽ tự động bị xóa.</string>
 </resources>

@@ -5,6 +5,7 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertTextEquals
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
@@ -30,7 +31,7 @@ import java.io.FileOutputStream
 
 /**
  * Robolectric API 35 · 1080×1920(xhdpi 360×640dp) 환경에서 핵심 화면을 실제로 렌더해 PNG 로 저장한다.
- * 저장 위치: downloads/vcp-note-store-v1.0.2/screenshots/
+ * 저장 위치: downloads/vcp-note-store-v1.0.3/screenshots/
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "ko-w360dp-h640dp-xxhdpi")
@@ -47,7 +48,7 @@ class ScreenshotRenderTest {
             val env = System.getenv("SCREENSHOT_OUT_DIR")
             val candidates = listOfNotNull(
                 env?.takeIf { it.isNotBlank() }?.let { File(it) },
-                File("/workspace/downloads/vcp-note-store-v1.0.2/screenshots")
+                File("/workspace/downloads/vcp-note-store-v1.0.3/screenshots")
                     .takeIf { File("/workspace/downloads").isDirectory },
                 File("build/screenshots"),
             )
@@ -288,6 +289,23 @@ class ScreenshotRenderTest {
                 qualified = it.match == MatchLevel.PERFECT,
             )
         }
+
+    /** v1.0.3 — 첫 화면 헤더 부제 `미국 전설적 트레이더의 VCP 돌파 매매법` 캡처·잘림 검수. */
+    @Test
+    fun render_v103_subtitleScreenshot() {
+        refreshWithSample()
+        compose.waitForIdle()
+        val subNode = compose.onNodeWithTag("header_subtitle")
+        subNode.assertIsDisplayed()
+        subNode.assertTextEquals("미국 전설적 트레이더의 VCP 돌파 매매법")
+        val b = subNode.getUnclippedBoundsInRoot()
+        val w = (b.right - b.left).value
+        val h = (b.bottom - b.top).value
+        assertTrue("부제 폭이 화면을 넘지 않아야 한다: $w", w <= 360f && b.left.value >= 0f && b.right.value <= 360f)
+        assertTrue("부제는 최대 2줄 안에 들어와야 한다: $h", h <= 34f)
+        // 첫 화면(스크롤 맨 위) — 헤더 제목·새 부제·ⓘ 버튼이 모두 보이는 상태
+        capture("01_stocks_subtitle.png")
+    }
 
     @Test
     fun render_v101_pickCountScreenshots() {

@@ -292,12 +292,15 @@ private fun AppHeader(onInfo: () -> Unit) {
                 modifier = Modifier.testTag("header_title"),
             )
             Spacer(Modifier.height(2.dp))
+            // v1.0.3 — 부제가 길어도 잘리지 않게 최대 2줄까지 자연스럽게 줄바꿈한다.
             Text(
                 text = stringResource(R.string.app_subtitle),
                 color = c.sub,
                 fontSize = 12.sp,
-                maxLines = 1,
+                lineHeight = 15.sp,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.testTag("header_subtitle"),
             )
         }
         Spacer(Modifier.width(8.dp))

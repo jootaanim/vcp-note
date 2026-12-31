@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">최신 추천을 불러오지 못해 기존 데이터를 유지해요</string>
     <string name="toast_quotes_fail">시세를 불러오지 못해 기존 데이터를 유지해요</string>
     <string name="app_name">VCP돌파 투자노트</string>
-    <string name="app_subtitle">8대 추세 조건 · VCP 수축 패턴 · 손익비 3R 계산·백테스트</string>
+    <string name="app_subtitle">미국 전설적 트레이더의 VCP 돌파 매매법</string>
     <string name="contact_note_body">8대 장기 상승 추세 조건과 VCP(변동성 축소 패턴)로 종목을 걸러 주고, 매매 기록·백테스트·포지션 계산을 돕는 도구입니다. 참고·학습용이며 투자 권유나 자문을 제공하지 않습니다.</string>
     <string name="contact_unofficial">본 앱은 공개적으로 알려진 기술적 분석 원칙을 정리한 비공식 학습·기록 도구입니다. 특정 인물·브랜드·공식 앱과 제휴 관계가 없습니다.</string>
     <string name="intro_badge">Stage 2 상승 추세 + VCP 돌파 매매법</string>
@@ -268,4 +268,5 @@
     <string name="bt_round_prev">이전 회차</string>
     <string name="bt_round_next">다음 회차</string>
     <string name="bt_round_dialog_close">닫기</string>
+    <string name="bt_round_retention_note">최근 15회차까지 보관되며, 초과 시 가장 오래된 회차부터 자동 삭제돼요.</string>
 </resources>

@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">Não foi possível carregar a seleção mais recente. Os dados atuais foram mantidos.</string>
     <string name="toast_quotes_fail">Não foi possível carregar as cotações. Os dados atuais foram mantidos.</string>
     <string name="app_name">Nota de Rompimento VCP</string>
-    <string name="app_subtitle">8 condições de tendência, padrão VCP e cálculo de risco/retorno 3R</string>
+    <string name="app_subtitle">Método de rompimento VCP do lendário trader americano</string>
     <string name="contact_note_body">Este app filtra ações por 8 condições de tendência de alta de longo prazo e pelo padrão VCP (contração de volatilidade), e ajuda no registro, backtest e cálculo de posição. É apenas para estudo e referência e não oferece consultoria nem recomendações de investimento.</string>
     <string name="contact_unofficial">Este app é uma ferramenta não oficial de estudo e registro baseada em princípios públicos de análise técnica. Não tem vínculo com nenhuma pessoa, marca ou app oficial.</string>
     <string name="intro_badge">Tendência de alta Stage 2 + rompimento VCP</string>
@@ -268,4 +268,5 @@
     <string name="bt_round_prev">Rodada anterior</string>
     <string name="bt_round_next">Próxima rodada</string>
     <string name="bt_round_dialog_close">Fechar</string>
+    <string name="bt_round_retention_note">As últimas 15 rodadas são mantidas; ao ultrapassar esse limite, a mais antiga é excluída automaticamente.</string>
 </resources>

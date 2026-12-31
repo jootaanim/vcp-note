@@ -238,6 +238,15 @@ fun BacktestScreen(
                 onNewer = { if (roundIndex > 0) selectedSnapshotId = rounds[roundIndex - 1].id },
                 onOpen = { pickerOpen = true },
             )
+            // v1.0.3: 보관 한도(최근 15회차)와 오래된 회차 자동 삭제 안내.
+            Spacer(Modifier.height(6.dp))
+            Text(
+                text = stringResource(R.string.bt_round_retention_note),
+                color = c.sub,
+                fontSize = 11.5.sp,
+                lineHeight = 16.sp,
+                modifier = Modifier.testTag("bt_round_retention_note"),
+            )
             if (snapshot.stocks.isEmpty()) {
                 Spacer(Modifier.height(8.dp))
                 Text(
@@ -1029,6 +1038,15 @@ private fun RoundPickerDialog(
                     }
                 }
             }
+            // v1.0.3: 다이얼로그 하단에도 15회차 보관 안내를 간결하게 표시.
+            Spacer(Modifier.height(10.dp))
+            Text(
+                text = stringResource(R.string.bt_round_retention_note),
+                color = c.sub,
+                fontSize = 11.5.sp,
+                lineHeight = 16.sp,
+                modifier = Modifier.testTag("bt_round_dialog_retention"),
+            )
         }
     }
 }

@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">最新の推薦を取得できませんでした。既存のデータを表示します。</string>
     <string name="toast_quotes_fail">相場を取得できませんでした。既存のデータを表示します。</string>
     <string name="app_name">VCPブレイクアウト・ノート</string>
-    <string name="app_subtitle">8つの上昇トレンド条件・VCP収縮パターン・3Rリスクリワード計算とバックテスト</string>
+    <string name="app_subtitle">米国の伝説的トレーダーのVCPブレイクアウト手法</string>
     <string name="contact_note_body">8つの長期上昇トレンド条件とVCP（ボラティリティ収縮パターン）で銘柄を絞り込み、記録・バックテスト・ポジション計算を助けるツールです。参考・学習用であり、投資勧誘や助言を提供するものではありません。</string>
     <string name="contact_unofficial">本アプリは公開されているテクニカル分析の原則をまとめた非公式の学習・記録ツールです。特定の人物・ブランド・公式アプリとは提携していません。</string>
     <string name="intro_badge">Stage 2 上昇トレンド＋VCP ブレイクアウト</string>
@@ -268,4 +268,5 @@
     <string name="bt_round_prev">前の回</string>
     <string name="bt_round_next">次の回</string>
     <string name="bt_round_dialog_close">閉じる</string>
+    <string name="bt_round_retention_note">最新15回分を保存し、超えた場合は最も古い回から自動で削除されます。</string>
 </resources>

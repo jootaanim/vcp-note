@@ -676,17 +676,18 @@ O = {}
 O["app_name"] = ("VCP Breakout Note", "VCP돌파 투자노트", "VCPブレイクアウト・ノート", "VCP突破投資筆記",
                  "Nota de Ruptura VCP", "Nota de Rompimento VCP", "VCP-Ausbruch-Notiz", "Note de Cassure VCP",
                  "Catatan Breakout VCP", "Sổ Tay Đột Phá VCP")
+# v1.0.3 — 첫 화면 헤더 부제: "미국 전설적 트레이더의 VCP 돌파 매매법" (10개 언어)
 O["app_subtitle"] = (
-    "8 trend conditions, VCP contraction & 3R position sizing",
-    "8대 추세 조건 · VCP 수축 패턴 · 손익비 3R 계산·백테스트",
-    "8つの上昇トレンド条件・VCP収縮パターン・3Rリスクリワード計算とバックテスト",
-    "8大趨勢條件・VCP收縮型態・3R風險報酬計算與回測",
-    "8 condiciones de tendencia, patrón VCP y cálculo riesgo/beneficio 3R",
-    "8 condições de tendência, padrão VCP e cálculo de risco/retorno 3R",
-    "8 Trendbedingungen, VCP-Kontraktion & 3R-Chance-Risiko-Rechner",
-    "8 conditions de tendance, motif VCP et calcul risque/rendement 3R",
-    "8 kondisi tren, pola VCP & kalkulator rasio risiko/imbal 3R",
-    "8 điều kiện xu hướng, mô hình VCP & tính tỷ lệ lời/lỗ 3R")
+    "Legendary US Trader's VCP Breakout Method",
+    "미국 전설적 트레이더의 VCP 돌파 매매법",
+    "米国の伝説的トレーダーのVCPブレイクアウト手法",
+    "美國傳奇交易者的VCP突破交易法",
+    "Método de ruptura VCP del legendario trader estadounidense",
+    "Método de rompimento VCP do lendário trader americano",
+    "VCP-Ausbruchsmethode des legendären US-Traders",
+    "Méthode de cassure VCP du légendaire trader américain",
+    "Metode breakout VCP dari trader legendaris Amerika",
+    "Phương pháp đột phá VCP của huyền thoại trader Mỹ")
 
 O["contact_note_body"] = (
     "This app screens stocks by 8 long-term uptrend conditions and the VCP (volatility contraction pattern), and helps you keep a watchlist, backtest and position-sizing journal. It is for study and reference only and does not provide investment advice or recommendations.",
@@ -1385,6 +1386,18 @@ O["bt_round_next"] = ("Next round", "다음 회차", "次の回", "下一輪", "
                       "Nächste Runde", "Tour suivant", "Putaran berikutnya", "Vòng sau")
 O["bt_round_dialog_close"] = ("Close", "닫기", "閉じる", "關閉", "Cerrar", "Fechar",
                              "Schließen", "Fermer", "Tutup", "Đóng")
+# v1.0.3 — 회차 15개 보관·초과 시 오래된 회차 자동 삭제 안내
+O["bt_round_retention_note"] = (
+    "The latest 15 rounds are kept. Beyond that, the oldest round is removed automatically.",
+    "최근 15회차까지 보관되며, 초과 시 가장 오래된 회차부터 자동 삭제돼요.",
+    "最新15回分を保存し、超えた場合は最も古い回から自動で削除されます。",
+    "保留最近 15 個輪次，超過時會自動刪除最舊的輪次。",
+    "Se guardan las últimas 15 rondas; al superarlas, la más antigua se elimina automáticamente.",
+    "As últimas 15 rodadas são mantidas; ao ultrapassar esse limite, a mais antiga é excluída automaticamente.",
+    "Die neuesten 15 Runden werden gespeichert; darüber hinaus wird die älteste automatisch entfernt.",
+    "Les 15 derniers tours sont conservés ; au-delà, le plus ancien est supprimé automatiquement.",
+    "15 putaran terbaru disimpan; jika melebihi, putaran paling lama dihapus otomatis.",
+    "Giữ lại 15 vòng gần nhất; nếu vượt quá, vòng cũ nhất sẽ tự động bị xóa.")
 
 for _k, _v in O.items():
     K(_k, *_v)
@@ -1394,7 +1407,7 @@ for _k, _v in O.items():
 NON_TRANSLATABLE = {
     # 2026-12-31 AdMob 에서 발급한 'VCP Breakout Note' 실제 배너 광고 단위(banner_main).
     "admob_banner_unit_id": "ca-app-pub-4656291081553950/8804630546",
-    "app_version_label": "v1.0.2",
+    "app_version_label": "v1.0.3",
     "unit_kr": "원",
     "unit_jp": "円",
     "unit_us": "$",

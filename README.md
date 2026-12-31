@@ -4,7 +4,8 @@
 공개 시장 데이터를 실제로 조회해 계산한 참고용 도구이며, 투자 판단과 책임은 본인에게 있습니다.
 
 - 앱 이름: **VCP돌파 투자노트** (기본 영어: VCP Breakout Note, 日本語: VCPブレイクアウト・ノート)
-- 패키지: `com.jootaanim.vcpnote` · 버전 `1.0.2` (versionCode 3) · minSdk 26 / targetSdk 36
+- 패키지: `com.jootaanim.vcpnote` · 버전 `1.0.3` (versionCode 4) · minSdk 26 / targetSdk 36
+- 첫 화면 헤더 부제: **`미국 전설적 트레이더의 VCP 돌파 매매법`** (10개 언어 현지화 · 최대 2줄 줄바꿈으로 잘림 없이 표시)
 - 웹: https://jootaanim.github.io/vcp-note/ · [문의](https://jootaanim.github.io/vcp-note/contact.html) · [개인정보처리방침](https://jootaanim.github.io/vcp-note/privacy-policy.html)
 - 문의: 운영자 `psdus` · psdus0331@gmail.com
 - 무료 + Google AdMob 배너 광고 전용 (인앱 결제 0건). AdMob 실제 앱 ID(`ca-app-pub-4656291081553950~5304369239`)와 배너 광고 단위 `banner_main`(`ca-app-pub-4656291081553950/8804630546`)을 사용합니다.
@@ -19,6 +20,7 @@
 | 계산기 | 총 계좌·1회 허용 손실 %(기본 1%)·진입가·손절가·저항대(선택) → 최대 허용 손실액, 손절폭, 권장 수량, 투입금(%), 1R(본전)·2R·3R 목표가, 예상 수익금, 저항대 절반 익절 안내 |
 
 - 상단 헤더 ⓘ 버튼 → `문의하기 / 앱 정보` 화면(운영자 psdus, 이메일 mailto·복사, 문의 페이지, 개인정보처리방침, 투자 주의·비공식 안내)
+- 백테스트 회차 보관: 시장별 최근 15회차까지 보관하며 초과 시 가장 오래된 회차부터 자동 삭제 — 회차 선택 바 바로 아래와 회차 선택 다이얼로그 하단에 10개 언어 안내 문구 표시
 - 10개 언어: en(기본), ko, ja, zh-TW, es, pt-BR, de, fr, id, vi + `locales_config.xml`
 - Google AdMob 배너: 루트 세로 3단 `Column`(본문 weight=1 / 배너 슬롯 / 하단 탭바) — 배너 로드 전후 모두 본문·탭바를 가리지 않음
 - 모든 입력·설정은 기기 내부 SharedPreferences에만 저장, 서버 없음
@@ -105,8 +107,8 @@ tools/               scan.py · test_scan.py · gen_builtin.py · gen_strings.py
 
 ## 산출물
 
-- `downloads/vcp-note-v1.0.2.apk` / `.aab` (릴리스 서명, Google Drive `apps` 폴더 업로드·재다운로드 MD5 일치)
-- 스토어 자료: `downloads/vcp-note-store-v1.0.0/` (`icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/01_stocks.png` · `02_backtest.png` · `03_calculator.png` · `04_principles.png`, `playstore_listings_10lang.json/.md`, `NOTES.md`) · `downloads/vcp-note-store-v1.0.1/screenshots/` (`01_top5_default.png` · `02_count_selector.png`) · `downloads/vcp-note-store-v1.0.2/screenshots/` (`01_bt_single_line.png` · `02_bt_picker_open.png`)
+- `downloads/vcp-note-v1.0.3.apk` / `.aab` (릴리스 서명, Google Drive `apps` 폴더 업로드·재다운로드 MD5 일치)
+- 스토어 자료: `downloads/vcp-note-store-v1.0.0/` (`icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/01_stocks.png` · `02_backtest.png` · `03_calculator.png` · `04_principles.png`, `playstore_listings_10lang.json/.md`, `NOTES.md`) · `downloads/vcp-note-store-v1.0.1/screenshots/` (`01_top5_default.png` · `02_count_selector.png`) · `downloads/vcp-note-store-v1.0.2/screenshots/` (`01_bt_single_line.png` · `02_bt_picker_open.png`) · `downloads/vcp-note-store-v1.0.3/screenshots/` (`01_stocks_subtitle.png` — 새 헤더 부제)
 - 키스토어(로컬 전용): `downloads/vcp-note-keystore/` (`vcp-note-upload.jks`, `keystore.properties`, `upload_certificate.pem`, `README.txt`)
 
 ## 고지

@@ -36,8 +36,8 @@ android {
         applicationId = "com.jootaanim.vcpnote"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "1.0.2"
+        versionCode = 4
+        versionName = "1.0.3"
         // Google AdMob 앱 ID — 2026-12-31 AdMob(psdus0331@gmail.com) 에서 발급한
         // 'VCP Breakout Note' 실제 앱 ID(앱 페이지 ID 5304369239).
         // AndroidManifest.xml 의 com.google.android.gms.ads.APPLICATION_ID 로 들어간다.

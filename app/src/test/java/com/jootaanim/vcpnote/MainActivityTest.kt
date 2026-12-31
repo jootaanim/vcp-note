@@ -485,6 +485,12 @@ class MainActivityTest {
         assertShown("bt_round_picker")
         assertShown("bt_round_current")
         compose.onNodeWithTag("bt_round_current").assertTextContains("1회차 · 12/30", substring = true)
+        // 회차 15개 보관·초과 시 오래된 회차 자동 삭제 안내가 선택 바 바로 아래에 보인다
+        assertShown("bt_round_retention_note")
+        compose.onNodeWithTag("bt_round_retention_note").assertTextContains("최근 15회차까지 보관", substring = true)
+        val pickerBottom = compose.onNodeWithTag("bt_round_picker").getUnclippedBoundsInRoot().bottom
+        val noteTop = compose.onNodeWithTag("bt_round_retention_note").getUnclippedBoundsInRoot().top
+        assertTrue("안내 문구는 회차 선택 바 아래에 있어야 한다", noteTop >= pickerBottom)
         // 회차가 1개뿐이면 ‹ / › 둘 다 비활성
         compose.onNodeWithTag("bt_round_prev").assertIsNotEnabled()
         compose.onNodeWithTag("bt_round_next").assertIsNotEnabled()
@@ -549,6 +555,8 @@ class MainActivityTest {
         click("bt_round_current")
         assertShown("bt_round_dialog")
         compose.onNodeWithTag("bt_round_dialog_title").assertTextContains("회차 선택", substring = true)
+        assertShown("bt_round_dialog_retention")
+        compose.onNodeWithTag("bt_round_dialog_retention").assertTextContains("최근 15회차까지 보관", substring = true)
         assertShown("bt_round_option_scan-KR-2026-12-31")
         assertShown("bt_round_option_scan-KR-2026-12-30")
 

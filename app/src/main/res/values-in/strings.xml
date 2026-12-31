@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">Gagal memuat pilihan terbaru. Data yang ada tetap dipertahankan.</string>
     <string name="toast_quotes_fail">Gagal memuat kuotasi. Data yang ada tetap dipertahankan.</string>
     <string name="app_name">Catatan Breakout VCP</string>
-    <string name="app_subtitle">8 kondisi tren, pola VCP &amp; kalkulator rasio risiko/imbal 3R</string>
+    <string name="app_subtitle">Metode breakout VCP dari trader legendaris Amerika</string>
     <string name="contact_note_body">Aplikasi ini menyaring saham dengan 8 kondisi tren naik jangka panjang dan pola VCP (kontraksi volatilitas), serta membantu mencatat, backtest, dan menghitung posisi. Hanya untuk belajar dan referensi dan tidak memberikan nasihat atau rekomendasi investasi.</string>
     <string name="contact_unofficial">Aplikasi ini adalah alat belajar dan catatan tidak resmi berdasarkan prinsip analisis teknikal yang dikenal publik. Tidak berafiliasi dengan orang, merek, atau aplikasi resmi mana pun.</string>
     <string name="intro_badge">Tren naik Stage 2 + breakout VCP</string>
@@ -268,4 +268,5 @@
     <string name="bt_round_prev">Putaran sebelumnya</string>
     <string name="bt_round_next">Putaran berikutnya</string>
     <string name="bt_round_dialog_close">Tutup</string>
+    <string name="bt_round_retention_note">15 putaran terbaru disimpan; jika melebihi, putaran paling lama dihapus otomatis.</string>
 </resources>

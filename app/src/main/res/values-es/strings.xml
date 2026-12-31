@@ -151,7 +151,7 @@
     <string name="toast_picks_fail">No se pudo cargar la última selección. Se mantienen los datos actuales.</string>
     <string name="toast_quotes_fail">No se pudieron cargar las cotizaciones. Se mantienen los datos actuales.</string>
     <string name="app_name">Nota de Ruptura VCP</string>
-    <string name="app_subtitle">8 condiciones de tendencia, patrón VCP y cálculo riesgo/beneficio 3R</string>
+    <string name="app_subtitle">Método de ruptura VCP del legendario trader estadounidense</string>
     <string name="contact_note_body">Esta app filtra acciones por 8 condiciones de tendencia alcista a largo plazo y el patrón VCP (contracción de volatilidad), y ayuda con el registro, el backtest y el cálculo de posición. Solo es para estudio y referencia; no ofrece asesoramiento ni recomendaciones de inversión.</string>
     <string name="contact_unofficial">Esta app es una herramienta no oficial de estudio y registro basada en principios públicos de análisis técnico. No está afiliada a ninguna persona, marca ni app oficial.</string>
     <string name="intro_badge">Tendencia alcista Stage 2 + ruptura VCP</string>
@@ -268,4 +268,5 @@
     <string name="bt_round_prev">Ronda anterior</string>
     <string name="bt_round_next">Ronda siguiente</string>
     <string name="bt_round_dialog_close">Cerrar</string>
+    <string name="bt_round_retention_note">Se guardan las últimas 15 rondas; al superarlas, la más antigua se elimina automáticamente.</string>
 </resources>
