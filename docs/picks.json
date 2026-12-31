@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T10:55:49+09:00",
+  "generatedAt": "2026-12-31T11:53:46+09:00",
   "source": "Yahoo Finance chart API v8 (interval=1d, range=1y), instrumentType=EQUITY only",
   "rule": "8대 추세 조건: ①주가>150·200일선 ②150>200일선 ③200일선 1개월 상승 ④50>150·200일선 ⑤주가>50일선 ⑥52주 저가 대비 +30% ⑦52주 고가 대비 −25% 이내 ⑧6·12개월 수익률 모두 양수. VCP: 최근 65거래일 지그재그 스윙에서 최근 2~3개 수축 파동이 갈수록 좁아지고(최종 ≤12%), 거래량 수축비(5일 평균÷50일 평균) ≤ 0.85, 종가가 피봇 −10%~+3% 안 = 완벽 충족(PERFECT), 그 밖의 후보 = 관심 관찰(NEAR). 손절가=마지막 수축 저점(최대 −7.5%), 목표가=피봇+3R.",
   "markets": {
@@ -15,7 +15,7 @@
       "candidatesCount": 89,
       "analyzedCount": 89,
       "qualifiedCount": 6,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "028050",
@@ -87,7 +87,7 @@
       "candidatesCount": 97,
       "analyzedCount": 96,
       "qualifiedCount": 22,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "8001",
@@ -149,27 +149,27 @@
       ]
     },
     "US": {
-      "asOfDate": "2026-12-29",
-      "asOfBasis": "prev_close",
+      "asOfDate": "2026-12-30",
+      "asOfBasis": "today_close",
       "session": "closed",
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 132개 중 130개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 2개 · 직전 확정 종가 기준",
+      "note": "후보 132개 중 130개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 2개 · 당일 종가 반영",
       "candidatesCount": 132,
       "analyzedCount": 130,
       "qualifiedCount": 22,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "ABBV",
           "name": "AbbVie",
-          "price": 295.04,
-          "changePct": 0.62,
+          "price": 291.99,
+          "changePct": -1.03,
           "pivot": 289.0,
           "stopPrice": 275.78,
           "targetPrice": 328.66,
-          "volRatio": 0.51,
+          "volRatio": 0.47,
           "match": "PERFECT",
           "conditions": 8,
           "contractions": [
@@ -177,18 +177,18 @@
             5.6,
             4.6
           ],
-          "rsScore": 24.4,
-          "reason": "8/8 추세 조건 / 수축 6.5%→5.6%→4.6% / 거래량 수축 0.51x / 피봇 돌파 +2.0% / VCP 완벽 충족"
+          "rsScore": 23.2,
+          "reason": "8/8 추세 조건 / 수축 6.5%→5.6%→4.6% / 거래량 수축 0.47x / 피봇 돌파 +1.0% / VCP 완벽 충족"
         },
         {
           "ticker": "ANET",
           "name": "Arista Networks",
-          "price": 232.72,
-          "changePct": -0.84,
+          "price": 233.24,
+          "changePct": 0.22,
           "pivot": 231.83,
           "stopPrice": 221.1,
           "targetPrice": 264.02,
-          "volRatio": 0.61,
+          "volRatio": 0.55,
           "match": "PERFECT",
           "conditions": 8,
           "contractions": [
@@ -196,27 +196,27 @@
             5.2,
             4.6
           ],
-          "rsScore": 61.4,
-          "reason": "8/8 추세 조건 / 수축 8.1%→5.2%→4.6% / 거래량 수축 0.61x / 피봇 돌파 +0.4% / VCP 완벽 충족"
+          "rsScore": 62.8,
+          "reason": "8/8 추세 조건 / 수축 8.1%→5.2%→4.6% / 거래량 수축 0.55x / 피봇 돌파 +0.6% / VCP 완벽 충족"
         },
         {
-          "ticker": "PLTR",
-          "name": "Palantir",
-          "price": 208.53,
-          "changePct": 0.83,
-          "pivot": 209.55,
-          "stopPrice": 203.05,
-          "targetPrice": 229.05,
-          "volRatio": 0.61,
+          "ticker": "VLO",
+          "name": "Valero Energy",
+          "price": 375.14,
+          "changePct": -0.68,
+          "pivot": 374.95,
+          "stopPrice": 362.92,
+          "targetPrice": 411.04,
+          "volRatio": 0.65,
           "match": "PERFECT",
           "conditions": 8,
           "contractions": [
-            5.9,
-            4.3,
-            3.1
+            7.5,
+            3.4,
+            3.2
           ],
-          "rsScore": 41.9,
-          "reason": "8/8 추세 조건 / 수축 5.9%→4.3%→3.1% / 거래량 수축 0.61x / 피봇까지 +0.5% / VCP 완벽 충족"
+          "rsScore": 94.0,
+          "reason": "8/8 추세 조건 / 수축 7.5%→3.4%→3.2% / 거래량 수축 0.65x / 피봇 돌파 +0.1% / VCP 완벽 충족"
         }
       ]
     },
@@ -231,7 +231,7 @@
       "candidatesCount": 65,
       "analyzedCount": 64,
       "qualifiedCount": 8,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "2615",
@@ -303,7 +303,7 @@
       "candidatesCount": 67,
       "analyzedCount": 55,
       "qualifiedCount": 4,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "TUPY3",
@@ -375,7 +375,7 @@
       "candidatesCount": 50,
       "analyzedCount": 49,
       "qualifiedCount": 13,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "BAYN",
@@ -447,7 +447,7 @@
       "candidatesCount": 46,
       "analyzedCount": 45,
       "qualifiedCount": 9,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "ERF",
@@ -509,76 +509,18 @@
       ]
     },
     "ES": {
-      "asOfDate": "2026-12-29",
+      "asOfDate": "2026-12-30",
       "asOfBasis": "prev_close",
       "session": "pre",
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 36개 중 35개 분석 · 충족 5종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "note": "후보 36개 중 2개 분석 · 8대 추세 조건·VCP 충족 종목 없음 — 억지로 채우지 않음 · 최신 거래일 이전 종목 33개 제외 · 조회 불가 1개 · 직전 확정 종가 기준",
       "candidatesCount": 36,
-      "analyzedCount": 35,
-      "qualifiedCount": 5,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
-      "picks": [
-        {
-          "ticker": "REP",
-          "name": "Repsol",
-          "price": 28.71,
-          "changePct": 1.2,
-          "pivot": 27.07,
-          "stopPrice": 25.55,
-          "targetPrice": 31.63,
-          "volRatio": 0.33,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            7.5,
-            10.5,
-            5.6
-          ],
-          "rsScore": 52.9,
-          "reason": "8/8 추세 조건 / 수축 7.5%→10.5%→5.6% / 거래량 수축 0.33x / 피봇 돌파 +5.7% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
-        },
-        {
-          "ticker": "IDR",
-          "name": "Indra Sistemas",
-          "price": 72.4,
-          "changePct": 1.12,
-          "pivot": 69.6,
-          "stopPrice": 65.76,
-          "targetPrice": 81.12,
-          "volRatio": 0.42,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            4.6,
-            4.6,
-            5.5
-          ],
-          "rsScore": 36.2,
-          "reason": "8/8 추세 조건 / 수축 4.6%→4.6%→5.5% / 거래량 수축 0.42x / 피봇 돌파 +3.9% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
-        },
-        {
-          "ticker": "IBE",
-          "name": "Iberdrola",
-          "price": 23.82,
-          "changePct": -0.5,
-          "pivot": 24.19,
-          "stopPrice": 22.78,
-          "targetPrice": 28.42,
-          "volRatio": 0.45,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            3.9,
-            5.4,
-            5.8
-          ],
-          "rsScore": 20.5,
-          "reason": "8/8 추세 조건 / 수축 3.9%→5.4%→5.8% / 거래량 수축 0.45x / 피봇까지 +1.6% / 수축 파동이 갈수록 좁아지지 않음"
-        }
-      ]
+      "analyzedCount": 2,
+      "qualifiedCount": 0,
+      "updatedAt": "2026-12-31T11:53:46+09:00",
+      "picks": []
     },
     "ID": {
       "asOfDate": "2026-12-30",
@@ -591,7 +533,7 @@
       "candidatesCount": 58,
       "analyzedCount": 58,
       "qualifiedCount": 1,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "INDF",
@@ -617,7 +559,7 @@
     "VN": {
       "asOfDate": "2026-12-30",
       "asOfBasis": "prev_close",
-      "session": "pre",
+      "session": "open",
       "status": "ok",
       "stale": false,
       "lastError": null,
@@ -625,17 +567,17 @@
       "candidatesCount": 63,
       "analyzedCount": 56,
       "qualifiedCount": 2,
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "picks": [
         {
           "ticker": "VIC",
           "name": "Vingroup",
-          "price": 244000.0,
-          "changePct": 0.0,
+          "price": 245000.0,
+          "changePct": 0.41,
           "pivot": 245700.0,
           "stopPrice": 236000.0,
           "targetPrice": 274800.0,
-          "volRatio": 1.01,
+          "volRatio": 1.11,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -643,27 +585,27 @@
             6.5,
             3.9
           ],
-          "rsScore": 33.7,
-          "reason": "8/8 추세 조건 / 수축 7.0%→6.5%→3.9% / 거래량 수축 1.01x / 피봇까지 +0.7% / 거래량 마름 부족"
+          "rsScore": 34.3,
+          "reason": "8/8 추세 조건 / 수축 7.0%→6.5%→3.9% / 거래량 수축 1.11x / 피봇까지 +0.3% / 거래량 마름 부족"
         },
         {
           "ticker": "PET",
           "name": "PetroVietnam General Services",
-          "price": 53800.0,
-          "changePct": -0.19,
+          "price": 52000.0,
+          "changePct": -3.35,
           "pivot": 54400.0,
-          "stopPrice": 52600.0,
-          "targetPrice": 59800.0,
-          "volRatio": 1.03,
+          "stopPrice": 51000.0,
+          "targetPrice": 64600.0,
+          "volRatio": 2.21,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
             9.1,
             4.9,
-            3.3
+            6.2
           ],
-          "rsScore": 106.8,
-          "reason": "8/8 추세 조건 / 수축 9.1%→4.9%→3.3% / 거래량 수축 1.03x / 피봇까지 +1.1% / 거래량 마름 부족"
+          "rsScore": 99.9,
+          "reason": "8/8 추세 조건 / 수축 9.1%→4.9%→6.2% / 거래량 수축 2.21x / 피봇까지 +4.6% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
         }
       ]
     }
@@ -675,7 +617,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 89개 중 89개 분석 · 충족 6종목 중 상위 3종목 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 89,
       "qualifiedCount": 6,
       "picks": [
@@ -743,7 +685,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 97개 중 96개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 97,
       "qualifiedCount": 22,
       "picks": [
@@ -810,43 +752,64 @@
       "market": "US",
       "asOfDate": "2026-12-30",
       "source": "scan",
-      "note": "후보 132개 중 130개 분석 · 조건 충족 10종목 중 상위 3종목 · 조회 불가 2개 · 당일 종가 반영",
-      "updatedAt": "2026-12-31T08:03:37+09:00",
+      "note": "후보 132개 중 130개 분석 · 충족 22종목 중 상위 3종목 · 조회 불가 2개 · 당일 종가 반영",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 132,
-      "qualifiedCount": 10,
+      "qualifiedCount": 22,
       "picks": [
         {
-          "ticker": "PANW",
-          "name": "Palo Alto Networks",
-          "price": 522.92,
-          "pivot": 522.92,
-          "stopPrice": 439.7,
-          "targetPrice": 772.58,
-          "changePct": 3.0,
-          "volRatio": 1.82,
-          "match": "NEAR"
+          "ticker": "ABBV",
+          "name": "AbbVie",
+          "price": 291.99,
+          "pivot": 289.0,
+          "stopPrice": 275.78,
+          "targetPrice": 328.66,
+          "changePct": -1.03,
+          "volRatio": 0.47,
+          "rsScore": 23.2,
+          "conditions": 8,
+          "contractions": [
+            6.5,
+            5.6,
+            4.6
+          ],
+          "match": "PERFECT"
         },
         {
-          "ticker": "LMT",
-          "name": "Lockheed Martin",
-          "price": 634.31,
-          "pivot": 634.31,
-          "stopPrice": 570.26,
-          "targetPrice": 826.46,
-          "changePct": 1.11,
-          "volRatio": 1.73,
-          "match": "NEAR"
+          "ticker": "ANET",
+          "name": "Arista Networks",
+          "price": 233.24,
+          "pivot": 231.83,
+          "stopPrice": 221.1,
+          "targetPrice": 264.02,
+          "changePct": 0.22,
+          "volRatio": 0.55,
+          "rsScore": 62.8,
+          "conditions": 8,
+          "contractions": [
+            8.1,
+            5.2,
+            4.6
+          ],
+          "match": "PERFECT"
         },
         {
-          "ticker": "PLTR",
-          "name": "Palantir",
-          "price": 212.92,
-          "pivot": 212.92,
-          "stopPrice": 177.23,
-          "targetPrice": 319.99,
-          "changePct": 2.11,
-          "volRatio": 1.55,
-          "match": "NEAR"
+          "ticker": "VLO",
+          "name": "Valero Energy",
+          "price": 375.14,
+          "pivot": 374.95,
+          "stopPrice": 362.92,
+          "targetPrice": 411.04,
+          "changePct": -0.68,
+          "volRatio": 0.65,
+          "rsScore": 94.0,
+          "conditions": 8,
+          "contractions": [
+            7.5,
+            3.4,
+            3.2
+          ],
+          "match": "PERFECT"
         }
       ],
       "track": [],
@@ -858,7 +821,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 65개 중 64개 분석 · 충족 8종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 65,
       "qualifiedCount": 8,
       "picks": [
@@ -926,7 +889,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 67개 중 55개 분석 · 충족 4종목 중 상위 3종목 · 조회 불가 12개 · 당일 종가 반영",
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 67,
       "qualifiedCount": 4,
       "picks": [
@@ -994,7 +957,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 58개 중 58개 분석 · 충족 1종목뿐 — 억지로 채우지 않음 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 58,
       "qualifiedCount": 1,
       "picks": [
@@ -1026,20 +989,20 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 63개 중 56개 분석 · 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 63,
       "qualifiedCount": 2,
       "picks": [
         {
           "ticker": "VIC",
           "name": "Vingroup",
-          "price": 244000.0,
+          "price": 245000.0,
           "pivot": 245700.0,
           "stopPrice": 236000.0,
           "targetPrice": 274800.0,
-          "changePct": 0.0,
-          "volRatio": 1.01,
-          "rsScore": 33.7,
+          "changePct": 0.41,
+          "volRatio": 1.11,
+          "rsScore": 34.3,
           "conditions": 8,
           "contractions": [
             7.0,
@@ -1051,18 +1014,18 @@
         {
           "ticker": "PET",
           "name": "PetroVietnam General Services",
-          "price": 53800.0,
+          "price": 52000.0,
           "pivot": 54400.0,
-          "stopPrice": 52600.0,
-          "targetPrice": 59800.0,
-          "changePct": -0.19,
-          "volRatio": 1.03,
-          "rsScore": 106.8,
+          "stopPrice": 51000.0,
+          "targetPrice": 64600.0,
+          "changePct": -3.35,
+          "volRatio": 2.21,
+          "rsScore": 99.9,
           "conditions": 8,
           "contractions": [
             9.1,
             4.9,
-            3.3
+            6.2
           ],
           "match": "NEAR"
         }
@@ -1267,7 +1230,26 @@
           "match": "PERFECT"
         }
       ],
-      "track": [],
+      "track": [
+        {
+          "date": "2026-12-30",
+          "close": [
+            291.99,
+            233.24,
+            212.92
+          ],
+          "high": [
+            296.7,
+            238.28,
+            216.19
+          ],
+          "low": [
+            291.63,
+            232.02,
+            208.2
+          ]
+        }
+      ],
       "round": 3
     },
     {
@@ -1342,7 +1324,7 @@
       "asOfDate": "2026-12-29",
       "source": "scan",
       "note": "후보 50개 중 49개 분석 · 충족 13종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 50,
       "qualifiedCount": 13,
       "picks": [
@@ -1410,7 +1392,7 @@
       "asOfDate": "2026-12-29",
       "source": "scan",
       "note": "후보 46개 중 45개 분석 · 충족 9종목 중 상위 3종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2026-12-31T10:55:49+09:00",
+      "updatedAt": "2026-12-31T11:53:46+09:00",
       "candidatesCount": 46,
       "qualifiedCount": 9,
       "picks": [
@@ -1627,16 +1609,16 @@
         {
           "date": "2026-12-30",
           "close": [
-            143900.0,
-            53800.0
+            148000.0,
+            52000.0
           ],
           "high": [
-            143900.0,
-            53800.0
+            148000.0,
+            54000.0
           ],
           "low": [
-            143900.0,
-            53800.0
+            142200.0,
+            51000.0
           ]
         }
       ],
@@ -1888,7 +1870,7 @@
           "low": [
             264.85,
             236.33,
-            232.1
+            232.02
           ]
         }
       ],
@@ -2263,31 +2245,31 @@
         {
           "date": "2026-12-29",
           "close": [
-            53900.0,
-            142200.0
+            53800.0,
+            143900.0
           ],
           "high": [
-            53900.0,
-            142200.0
+            54100.0,
+            144100.0
           ],
           "low": [
-            53900.0,
-            142200.0
+            52800.0,
+            140300.0
           ]
         },
         {
           "date": "2026-12-30",
           "close": [
-            53800.0,
-            143900.0
+            52000.0,
+            148000.0
           ],
           "high": [
-            53800.0,
-            143900.0
+            54000.0,
+            148000.0
           ],
           "low": [
-            53800.0,
-            143900.0
+            51000.0,
+            142200.0
           ]
         }
       ],
@@ -2565,31 +2547,31 @@
         {
           "date": "2026-12-29",
           "close": [
-            142200.0,
-            53900.0
+            143900.0,
+            53800.0
           ],
           "high": [
-            142200.0,
-            53900.0
+            144100.0,
+            54100.0
           ],
           "low": [
-            142200.0,
-            53900.0
+            140300.0,
+            52800.0
           ]
         },
         {
           "date": "2026-12-30",
           "close": [
-            143900.0,
-            53800.0
+            148000.0,
+            52000.0
           ],
           "high": [
-            143900.0,
-            53800.0
+            148000.0,
+            54000.0
           ],
           "low": [
-            143900.0,
-            53800.0
+            142200.0,
+            51000.0
           ]
         }
       ],
@@ -2954,12 +2936,12 @@
             351.43
           ],
           "high": [
-            210.26,
-            685.0,
+            210.27,
+            685.03,
             355.5
           ],
           "low": [
-            207.4,
+            207.39,
             675.29,
             349.42
           ]
