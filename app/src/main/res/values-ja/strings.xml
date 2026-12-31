@@ -260,4 +260,12 @@
     <string name="calc_profit">想定利益（3R目標到達時）</string>
     <string name="calc_formula">R = 買値 − 損切り価格。推奨数量 = 許容最大損失 ÷ R（口座上限内で切り捨て）。1R・2R・3R = 買値 + R×n。</string>
     <string name="calc_context">%1$s のピボット買値と損切りを入力しました。数値を変えて他の銘柄も試せます。</string>
+    <string name="bt_round_picker_title">回を選択</string>
+    <string name="bt_round_picker_sub">%1$d件・新しい順</string>
+    <string name="bt_round_option_fmt">第%1$d回・%2$s・%3$d銘柄</string>
+    <string name="bt_round_latest_badge">最新</string>
+    <string name="bt_round_empty">この回に条件を満たす銘柄はありません。別の回を選んでください。</string>
+    <string name="bt_round_prev">前の回</string>
+    <string name="bt_round_next">次の回</string>
+    <string name="bt_round_dialog_close">閉じる</string>
 </resources>

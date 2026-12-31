@@ -260,8 +260,16 @@
     <string name="calc_profit">Expected profit (at 3R target)</string>
     <string name="calc_formula">R = entry − stop. Quantity = max allowed loss ÷ R (rounded down within the account limit). 1R·2R·3R = entry + R×n.</string>
     <string name="calc_context">Filled the pivot entry and stop for %1$s. Change the numbers to test other stocks.</string>
+    <string name="bt_round_picker_title">Select round</string>
+    <string name="bt_round_picker_sub">%1$d rounds · newest first</string>
+    <string name="bt_round_option_fmt">Round %1$d · %2$s · %3$d stocks</string>
+    <string name="bt_round_latest_badge">Latest</string>
+    <string name="bt_round_empty">No qualifying stocks in this round. Try another round.</string>
+    <string name="bt_round_prev">Previous round</string>
+    <string name="bt_round_next">Next round</string>
+    <string name="bt_round_dialog_close">Close</string>
     <string name="admob_banner_unit_id" translatable="false">ca-app-pub-4656291081553950/8804630546</string>
-    <string name="app_version_label" translatable="false">v1.0.1</string>
+    <string name="app_version_label" translatable="false">v1.0.2</string>
     <string name="unit_kr" translatable="false">원</string>
     <string name="unit_jp" translatable="false">円</string>
     <string name="unit_us" translatable="false">$</string>

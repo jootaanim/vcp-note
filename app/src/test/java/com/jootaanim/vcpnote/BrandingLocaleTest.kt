@@ -69,6 +69,7 @@ class BrandingLocaleTest {
         val storeDirs = listOf(
             File("/workspace/downloads/vcp-note-store-v1.0.0"),
             File("/workspace/downloads/vcp-note-store-v1.0.1"),
+            File("/workspace/downloads/vcp-note-store-v1.0.2"),
         )
         for (storeDir in storeDirs) {
             storeDir.listFiles()?.forEach {
@@ -128,7 +129,7 @@ class BrandingLocaleTest {
             for ((k, v) in map) assertTrue("$lang/$k blank", v.isNotBlank())
         }
         assertEquals(10, locales.size)
-        assertEquals("v1.0.1", enStrings["app_version_label"])
+        assertEquals("v1.0.2", enStrings["app_version_label"])
         // 2026-12-31 AdMob 에서 발급한 실제 배너 광고 단위(banner_main)
         assertEquals("ca-app-pub-4656291081553950/8804630546", enStrings["admob_banner_unit_id"])
         // 8개 체크리스트 항목
@@ -176,21 +177,47 @@ class BrandingLocaleTest {
     }
 
     @Test
-    fun packageAndVersion_areVcpNote101() {
+    fun packageAndVersion_areVcpNote102() {
         val build = File(root, "app/build.gradle.kts").readText()
         assertTrue(build.contains("namespace = \"com.jootaanim.vcpnote\""))
         assertTrue(build.contains("applicationId = \"com.jootaanim.vcpnote\""))
-        assertTrue(build.contains("versionCode = 2\n"))
-        assertTrue(build.contains("versionName = \"1.0.1\""))
+        assertTrue(build.contains("versionCode = 3\n"))
+        assertTrue(build.contains("versionName = \"1.0.2\""))
         assertTrue(build.contains("ca-app-pub-4656291081553950~5304369239"))
-        // 문서·README·앱 버전 라벨도 1.0.1
+        // 문서·README·앱 버전 라벨도 1.0.2
         for (f in listOf("docs/index.html", "docs/privacy-policy.html", "docs/contact.html")) {
             val text = File(root, f).readText()
-            assertTrue("$f missing 1.0.1", text.contains("1.0.1"))
-            assertFalse("$f still has 1.0.0", text.contains("1.0.0"))
+            assertTrue("$f missing 1.0.2", text.contains("1.0.2"))
+            assertFalse("$f still has 1.0.1", text.contains("1.0.1"))
         }
         val readme = File(root, "README.md").readText()
-        assertTrue(readme.contains("버전 `1.0.1` (versionCode 2)"))
+        assertTrue(readme.contains("버전 `1.0.2` (versionCode 3)"))
+    }
+
+    @Test
+    fun roundPickerStrings_inAllTenLocales() {
+        val keys = listOf(
+            "bt_round_picker_title", "bt_round_picker_sub", "bt_round_option_fmt",
+            "bt_round_latest_badge", "bt_round_empty", "bt_round_prev", "bt_round_next", "bt_round_dialog_close",
+        )
+        for ((lang, dir) in locales) {
+            val map = parseStrings(dir)
+            for (k in keys) {
+                val v = map[k]
+                assertTrue("$lang/$k missing", v != null)
+                assertTrue("$lang/$k blank", v!!.isNotBlank())
+            }
+            val option = map.getValue("bt_round_option_fmt")
+            assertTrue("$lang option missing %1\$d: $option", option.contains("%1\$d"))
+            assertTrue("$lang option missing %2\$s: $option", option.contains("%2\$s"))
+            assertTrue("$lang option missing %3\$d: $option", option.contains("%3\$d"))
+            val sub = map.getValue("bt_round_picker_sub")
+            assertTrue("$lang sub missing %1\$d: $sub", sub.contains("%1\$d"))
+        }
+        val ko = parseStrings("values-ko")
+        assertEquals("회차 선택", ko["bt_round_picker_title"])
+        assertEquals("%1\$d회차 · %2\$s · 종목 %3\$d개", ko["bt_round_option_fmt"])
+        assertEquals("최신", ko["bt_round_latest_badge"])
     }
 
     @Test

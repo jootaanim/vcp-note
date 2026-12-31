@@ -260,4 +260,12 @@
     <string name="calc_profit">예상 수익금 (3R 목표 도달 시)</string>
     <string name="calc_formula">R = 진입가 − 손절가. 권장 수량 = 최대 허용 손실액 ÷ R (계좌 금액 한도 내 내림). 1R·2R·3R = 진입가 + R×n.</string>
     <string name="calc_context">%1$s 기준으로 피봇 진입가·손절가를 채워 두었어요. 금액을 바꿔 다른 종목도 계산해 보세요.</string>
+    <string name="bt_round_picker_title">회차 선택</string>
+    <string name="bt_round_picker_sub">%1$d개 회차 · 최신순</string>
+    <string name="bt_round_option_fmt">%1$d회차 · %2$s · 종목 %3$d개</string>
+    <string name="bt_round_latest_badge">최신</string>
+    <string name="bt_round_empty">이 회차에는 충족 종목이 없습니다. 다른 회차를 선택해 보세요.</string>
+    <string name="bt_round_prev">이전 회차</string>
+    <string name="bt_round_next">다음 회차</string>
+    <string name="bt_round_dialog_close">닫기</string>
 </resources>

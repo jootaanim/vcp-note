@@ -260,4 +260,12 @@
     <string name="calc_profit">Lucro esperado (no alvo 3R)</string>
     <string name="calc_formula">R = entrada − stop. Quantidade = perda máx. ÷ R (arredondado para baixo dentro da conta). 1R·2R·3R = entrada + R×n.</string>
     <string name="calc_context">Preenchi a entrada do pivô e o stop de %1$s. Altere os números para experimentar outras ações.</string>
+    <string name="bt_round_picker_title">Escolher rodada</string>
+    <string name="bt_round_picker_sub">%1$d rodadas · mais recentes primeiro</string>
+    <string name="bt_round_option_fmt">Rodada %1$d · %2$s · %3$d ações</string>
+    <string name="bt_round_latest_badge">Mais recente</string>
+    <string name="bt_round_empty">Esta rodada não tem ações que atendam às condições. Tente outra rodada.</string>
+    <string name="bt_round_prev">Rodada anterior</string>
+    <string name="bt_round_next">Próxima rodada</string>
+    <string name="bt_round_dialog_close">Fechar</string>
 </resources>

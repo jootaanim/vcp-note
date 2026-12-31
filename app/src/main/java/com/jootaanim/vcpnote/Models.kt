@@ -141,6 +141,16 @@ data class BacktestSnapshot(
     val days: List<BacktestDay>,
 )
 
+/**
+ * 회차 선택기용 정렬 — 최신 회차가 맨 앞(최신순).
+ * 기준일(asOfDate)이 늦을수록, 같은 날짜면 회차 번호가 클수록 최신이다.
+ * 진입 시·시장 전환 시 기본 선택은 항상 이 목록의 첫 번째(가장 최근 생성한 회차)다.
+ */
+fun snapshotsNewestFirst(snapshots: List<BacktestSnapshot>): List<BacktestSnapshot> =
+    snapshots.sortedWith(
+        compareByDescending<BacktestSnapshot> { it.recDate }.thenByDescending { it.round }
+    )
+
 /** 시장 1개의 화면용 메타데이터. */
 data class MarketSpec(
     val market: Market,

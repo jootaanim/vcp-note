@@ -1353,12 +1353,48 @@ O["calc_context"] = ("Filled the pivot entry and stop for %1$s. Change the numbe
 for _k, _v in O.items():
     K(_k, *_v)
 
+# ───────────── v1.0.2 백테스트 회차 한 줄 선택 바 · 전체 회차 선택 다이얼로그 ─────────────
+O["bt_round_picker_title"] = ("Select round", "회차 선택", "回を選択", "選擇輪次",
+                             "Elegir ronda", "Escolher rodada", "Runde wählen", "Choisir le tour",
+                             "Pilih putaran", "Chọn vòng")
+O["bt_round_picker_sub"] = ("%1$d rounds · newest first", "%1$d개 회차 · 최신순", "%1$d件・新しい順", "%1$d 個回合・由新到舊",
+                            "%1$d rondas · más recientes primero", "%1$d rodadas · mais recentes primeiro",
+                            "%1$d Runden · neueste zuerst", "%1$d tours · plus récents d'abord",
+                            "%1$d putaran · terbaru dulu", "%1$d vòng · mới nhất trước")
+O["bt_round_option_fmt"] = ("Round %1$d · %2$s · %3$d stocks", "%1$d회차 · %2$s · 종목 %3$d개",
+                            "第%1$d回・%2$s・%3$d銘柄", "第 %1$d 輪・%2$s・%3$d 檔",
+                            "Ronda %1$d · %2$s · %3$d acciones", "Rodada %1$d · %2$s · %3$d ações",
+                            "Runde %1$d · %2$s · %3$d Aktien", "Tour %1$d · %2$s · %3$d titres",
+                            "Putaran %1$d · %2$s · %3$d saham", "Vòng %1$d · %2$s · %3$d mã")
+O["bt_round_latest_badge"] = ("Latest", "최신", "最新", "最新", "Última", "Mais recente",
+                             "Neueste", "Dernier", "Terbaru", "Mới nhất")
+O["bt_round_empty"] = (
+    "No qualifying stocks in this round. Try another round.",
+    "이 회차에는 충족 종목이 없습니다. 다른 회차를 선택해 보세요.",
+    "この回に条件を満たす銘柄はありません。別の回を選んでください。",
+    "此輪次沒有符合條件的個股，請選擇其他輪次。",
+    "Esta ronda no tiene acciones que cumplan las condiciones. Prueba otra ronda.",
+    "Esta rodada não tem ações que atendam às condições. Tente outra rodada.",
+    "In dieser Runde gibt es keine qualifizierten Aktien. Wähle eine andere Runde.",
+    "Aucun titre qualifié pour ce tour. Essayez un autre tour.",
+    "Tidak ada saham yang memenuhi syarat di putaran ini. Coba putaran lain.",
+    "Vòng này không có mã nào đạt điều kiện. Hãy chọn vòng khác.")
+O["bt_round_prev"] = ("Previous round", "이전 회차", "前の回", "上一輪", "Ronda anterior", "Rodada anterior",
+                      "Vorherige Runde", "Tour précédent", "Putaran sebelumnya", "Vòng trước")
+O["bt_round_next"] = ("Next round", "다음 회차", "次の回", "下一輪", "Ronda siguiente", "Próxima rodada",
+                      "Nächste Runde", "Tour suivant", "Putaran berikutnya", "Vòng sau")
+O["bt_round_dialog_close"] = ("Close", "닫기", "閉じる", "關閉", "Cerrar", "Fechar",
+                             "Schließen", "Fermer", "Tutup", "Đóng")
+
+for _k, _v in O.items():
+    K(_k, *_v)
+
 
 # ───────────── 기본 strings.xml 에만 두는 비번역 항목 (단위·버전·광고 ID) ─────────────
 NON_TRANSLATABLE = {
     # 2026-12-31 AdMob 에서 발급한 'VCP Breakout Note' 실제 배너 광고 단위(banner_main).
     "admob_banner_unit_id": "ca-app-pub-4656291081553950/8804630546",
-    "app_version_label": "v1.0.1",
+    "app_version_label": "v1.0.2",
     "unit_kr": "원",
     "unit_jp": "円",
     "unit_us": "$",

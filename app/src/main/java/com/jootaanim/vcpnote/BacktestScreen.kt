@@ -3,7 +3,6 @@ package com.jootaanim.vcpnote
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -13,9 +12,12 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -39,14 +41,17 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
 import kotlin.math.abs
 import kotlin.math.max
 
@@ -75,9 +80,13 @@ fun BacktestScreen(
     val res = context.resources
     val spec = AppData.spec(market)
     // v1.0.5: 시장의 모든 회차(과거 회차 + 최신 회차). 회차 칩으로 골라 본다.
+    // v1.0.2: 최신 회차가 맨 앞인 최신순 목록 — 진입·시장 전환 시 항상 최신 회차(가장 최근 생성)를 기본 선택한다.
     val snapshots = spec.snapshots.ifEmpty { listOf(spec.snapshot) }
+    val rounds = remember(snapshots) { snapshotsNewestFirst(snapshots) }
     var selectedSnapshotId by remember(market) { mutableStateOf<String?>(null) }
-    val snapshot = snapshots.firstOrNull { it.id == selectedSnapshotId } ?: snapshots.last()
+    val roundIndex = rounds.indexOfFirst { it.id == selectedSnapshotId }.let { if (it >= 0) it else 0 }
+    val snapshot = rounds[roundIndex]
+    var pickerOpen by remember(market) { mutableStateOf(false) }
     val siteName = stringResource(spec.siteNameRes)
 
     var principalText by remember(market) {
@@ -210,35 +219,37 @@ fun BacktestScreen(
                 lineHeight = 19.sp,
             )
             Spacer(Modifier.height(12.dp))
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState())
-                    .testTag("bt_round_chip"),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                snapshots.forEach { snap ->
-                    val isSelected = snap.id == snapshot.id
-                    val label = if (snapshots.size == 1) {
-                        res.getString(
-                            R.string.bt_round_fmt,
-                            snap.round,
-                            Fmt.shortDate(snap.recDate),
-                            res.getString(snap.recNoteRes),
-                        )
-                    } else {
-                        res.getString(R.string.bt_round_chip_fmt, snap.round, Fmt.shortDate(snap.recDate))
-                    }
-                    PillChip(
-                        text = label,
-                        selected = isSelected,
-                        onClick = { if (!isSelected) selectedSnapshotId = snap.id },
-                        modifier = Modifier.testTag("bt_round_chip_${snap.id}"),
-                    )
-                }
+            // v1.0.2: 회차가 쌓여도 항상 한 줄 — ‹ [N회차 · MM/dd ▾] › 선택 바 + 탭하면 전체 회차 목록 다이얼로그.
+            val barLabel = if (rounds.size == 1) {
+                res.getString(
+                    R.string.bt_round_fmt,
+                    snapshot.round,
+                    Fmt.shortDate(snapshot.recDate),
+                    res.getString(snapshot.recNoteRes),
+                )
+            } else {
+                res.getString(R.string.bt_round_chip_fmt, snapshot.round, Fmt.shortDate(snapshot.recDate))
+            }
+            BacktestRoundBar(
+                label = barLabel,
+                canOlder = roundIndex < rounds.lastIndex,
+                canNewer = roundIndex > 0,
+                onOlder = { if (roundIndex < rounds.lastIndex) selectedSnapshotId = rounds[roundIndex + 1].id },
+                onNewer = { if (roundIndex > 0) selectedSnapshotId = rounds[roundIndex - 1].id },
+                onOpen = { pickerOpen = true },
+            )
+            if (snapshot.stocks.isEmpty()) {
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    text = stringResource(R.string.bt_round_empty),
+                    color = c.amberText,
+                    fontSize = 12.5.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    lineHeight = 18.sp,
+                    modifier = Modifier.testTag("bt_round_empty"),
+                )
             }
             Spacer(Modifier.height(10.dp))
-
             val basisParts = ArrayList<String>()
             basisParts += res.getString(R.string.bt_basis_rec, snapshot.recDate, res.getString(snapshot.recNoteRes))
             if (latest != null) {
@@ -804,6 +815,220 @@ fun BacktestScreen(
                 fontSize = 12.5.sp,
                 lineHeight = 18.sp,
             )
+        }
+    }
+
+    // v1.0.2: 회차 선택 다이얼로그 — 최신 회차가 맨 위(최신순), 현재 선택된 회차에 체크·청록 강조.
+    if (pickerOpen) {
+        RoundPickerDialog(
+            rounds = rounds,
+            selectedId = snapshot.id,
+            onSelect = { picked ->
+                selectedSnapshotId = picked.id
+                pickerOpen = false
+            },
+            onDismiss = { pickerOpen = false },
+        )
+    }
+}
+
+/**
+ * 백테스트 회차 한 줄 선택 바 — `‹` · `N회차 · MM/dd ▾` · `›`.
+ * 회차가 아무리 쌓여도 항상 1줄 높이(46dp)를 유지한다.
+ */
+@Composable
+private fun BacktestRoundBar(
+    label: String,
+    canOlder: Boolean,
+    canNewer: Boolean,
+    onOlder: () -> Unit,
+    onNewer: () -> Unit,
+    onOpen: () -> Unit,
+) {
+    val c = finColors
+    val prevDesc = stringResource(R.string.bt_round_prev)
+    val nextDesc = stringResource(R.string.bt_round_next)
+    Row(
+        modifier = Modifier.fillMaxWidth().height(46.dp).testTag("bt_round_picker"),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        RoundStepButton(
+            glyph = "‹",
+            desc = prevDesc,
+            enabled = canOlder,
+            onClick = onOlder,
+            modifier = Modifier.testTag("bt_round_prev"),
+        )
+        Row(
+            modifier = Modifier
+                .weight(1f)
+                .height(46.dp)
+                .clip(RoundedCornerShape(14.dp))
+                .background(c.fill)
+                .clickable(onClick = onOpen)
+                .semantics(mergeDescendants = true) {}
+                .padding(horizontal = 12.dp)
+                .testTag("bt_round_current"),
+            horizontalArrangement = Arrangement.Center,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(
+                text = label,
+                color = c.text,
+                fontSize = 14.5.sp,
+                fontWeight = FontWeight.Bold,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f, fill = false).testTag("bt_round_current_text"),
+            )
+            Spacer(Modifier.width(4.dp))
+            Text(
+                text = "▾",
+                color = c.blueDeep,
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Bold,
+                maxLines = 1,
+            )
+        }
+        RoundStepButton(
+            glyph = "›",
+            desc = nextDesc,
+            enabled = canNewer,
+            onClick = onNewer,
+            modifier = Modifier.testTag("bt_round_next"),
+        )
+    }
+}
+
+@Composable
+private fun RoundStepButton(
+    glyph: String,
+    desc: String,
+    enabled: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val c = finColors
+    Box(
+        modifier = modifier
+            .size(46.dp)
+            .clip(RoundedCornerShape(14.dp))
+            .background(c.fill)
+            .clickable(enabled = enabled, onClick = onClick)
+            .semantics { contentDescription = desc },
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            text = glyph,
+            color = if (enabled) c.text else c.muted.copy(alpha = 0.5f),
+            fontSize = 22.sp,
+            fontWeight = FontWeight.Bold,
+            lineHeight = 22.sp,
+            maxLines = 1,
+        )
+    }
+}
+
+/** 전체 회차 선택 다이얼로그 — 최신순 목록, 각 행에 회차 · 날짜 · 종목 수, 선택된 회차는 체크·청록 강조. */
+@Composable
+private fun RoundPickerDialog(
+    rounds: List<BacktestSnapshot>,
+    selectedId: String,
+    onSelect: (BacktestSnapshot) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val c = finColors
+    val res = LocalContext.current.resources
+    Dialog(onDismissRequest = onDismiss) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(24.dp))
+                .background(c.card)
+                .padding(18.dp)
+                .testTag("bt_round_dialog"),
+        ) {
+            Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = stringResource(R.string.bt_round_picker_title),
+                        color = c.text,
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.Bold,
+                        modifier = Modifier.testTag("bt_round_dialog_title"),
+                    )
+                    Spacer(Modifier.height(2.dp))
+                    Text(
+                        text = stringResource(R.string.bt_round_picker_sub, rounds.size),
+                        color = c.sub,
+                        fontSize = 12.5.sp,
+                    )
+                }
+                Box(
+                    modifier = Modifier
+                        .size(34.dp)
+                        .clip(RoundedCornerShape(999.dp))
+                        .background(c.fill)
+                        .clickable(onClick = onDismiss)
+                        .semantics { contentDescription = res.getString(R.string.bt_round_dialog_close) }
+                        .testTag("bt_round_dialog_close"),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(text = "✕", color = c.sub, fontSize = 14.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+                }
+            }
+            Spacer(Modifier.height(12.dp))
+            LazyColumn(
+                modifier = Modifier.fillMaxWidth().heightIn(max = 360.dp).testTag("bt_round_list"),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                itemsIndexed(rounds, key = { _, snap -> snap.id }) { idx, snap ->
+                    val isSelected = snap.id == selectedId
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(if (isSelected) c.blueSoft else c.fill)
+                            .clickable { onSelect(snap) }
+                            .padding(horizontal = 14.dp, vertical = 12.dp)
+                            .testTag("bt_round_option_${snap.id}"),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            text = res.getString(
+                                R.string.bt_round_option_fmt,
+                                snap.round,
+                                Fmt.shortDate(snap.recDate),
+                                snap.stocks.size,
+                            ),
+                            color = if (isSelected) c.blueDeep else c.text,
+                            fontSize = 14.5.sp,
+                            fontWeight = if (isSelected) FontWeight.ExtraBold else FontWeight.SemiBold,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f, fill = false),
+                        )
+                        if (idx == 0) {
+                            Spacer(Modifier.width(6.dp))
+                            SmallBadge(
+                                text = stringResource(R.string.bt_round_latest_badge),
+                                fg = c.blueDeep,
+                                bg = c.card,
+                            )
+                        }
+                        Spacer(Modifier.width(8.dp))
+                        Text(
+                            text = if (isSelected) "✓" else "",
+                            color = c.blue,
+                            fontSize = 18.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            maxLines = 1,
+                            modifier = Modifier.testTag("bt_round_option_check_${snap.id}"),
+                        )
+                    }
+                }
+            }
         }
     }
 }

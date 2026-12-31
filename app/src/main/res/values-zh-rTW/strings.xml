@@ -260,4 +260,12 @@
     <string name="calc_profit">預期獲利（觸及 3R 目標時）</string>
     <string name="calc_formula">R = 進場價 − 停損價。建議股數 = 最大允許損失 ÷ R（在帳戶上限內向下取整）。1R·2R·3R = 進場價 + R×n。</string>
     <string name="calc_context">已依 %1$s 填入樞紐進場價與停損價，可改數字測試其他個股。</string>
+    <string name="bt_round_picker_title">選擇輪次</string>
+    <string name="bt_round_picker_sub">%1$d 個回合・由新到舊</string>
+    <string name="bt_round_option_fmt">第 %1$d 輪・%2$s・%3$d 檔</string>
+    <string name="bt_round_latest_badge">最新</string>
+    <string name="bt_round_empty">此輪次沒有符合條件的個股，請選擇其他輪次。</string>
+    <string name="bt_round_prev">上一輪</string>
+    <string name="bt_round_next">下一輪</string>
+    <string name="bt_round_dialog_close">關閉</string>
 </resources>

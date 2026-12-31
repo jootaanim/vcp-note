@@ -5,6 +5,7 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
@@ -28,8 +29,8 @@ import java.io.File
 import java.io.FileOutputStream
 
 /**
- * Robolectric API 35 · 1080×1920(xhdpi 360×640dp) 환경에서 핵심 화면 4장을 실제로 렌더해 PNG 로 저장한다.
- * 저장 위치: downloads/vcp-note-store-v1.0.1/screenshots/
+ * Robolectric API 35 · 1080×1920(xhdpi 360×640dp) 환경에서 핵심 화면을 실제로 렌더해 PNG 로 저장한다.
+ * 저장 위치: downloads/vcp-note-store-v1.0.2/screenshots/
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "ko-w360dp-h640dp-xxhdpi")
@@ -46,7 +47,7 @@ class ScreenshotRenderTest {
             val env = System.getenv("SCREENSHOT_OUT_DIR")
             val candidates = listOfNotNull(
                 env?.takeIf { it.isNotBlank() }?.let { File(it) },
-                File("/workspace/downloads/vcp-note-store-v1.0.1/screenshots")
+                File("/workspace/downloads/vcp-note-store-v1.0.2/screenshots")
                     .takeIf { File("/workspace/downloads").isDirectory },
                 File("build/screenshots"),
             )
@@ -112,11 +113,48 @@ class ScreenshotRenderTest {
     }
 
     /** stocks_screen 스크롤 컨테이너를 지정한 dp 만큼 추가로 스크롤한다(음수 = 위로). */
-    private fun scrollByDp(dyDp: Float) {
+    private fun scrollByDp(dyDp: Float, containerTag: String = "stocks_screen") {
         val px = with(compose.density) { dyDp.dp.toPx() }
-        compose.onNodeWithTag("stocks_screen")
+        compose.onNodeWithTag(containerTag)
             .performSemanticsAction(SemanticsActions.ScrollBy) { it(0f, px) }
         compose.waitForIdle()
+    }
+
+    /** 현재 화면 위에 다이얼로그 창을 어둡게 처리해 가운데 합성한 1080×1920 PNG 로 저장한다(v1.0.2 회차 선택 다이얼로그). */
+    private fun captureWithDialog(name: String, dialogWidthPx: Int = 960): File {
+        compose.waitForIdle()
+        val dialog = org.robolectric.shadows.ShadowDialog.getLatestDialog() ?: error("no dialog shown")
+        val dDecor = dialog.window!!.decorView
+        dDecor.measure(
+            android.view.View.MeasureSpec.makeMeasureSpec(dialogWidthPx, android.view.View.MeasureSpec.EXACTLY),
+            android.view.View.MeasureSpec.makeMeasureSpec(0, android.view.View.MeasureSpec.UNSPECIFIED),
+        )
+        val dw = dDecor.measuredWidth
+        val dh = dDecor.measuredHeight
+        assertTrue("dialog width > 0 ($dw)", dw > 0)
+        assertTrue("dialog height > 0 ($dh)", dh > 0 && dh <= 1920)
+        dDecor.layout(0, 0, dw, dh)
+        compose.waitForIdle()
+
+        val decor = compose.activity.window.decorView
+        val w = if (decor.width > 0) decor.width else 1080
+        val h = if (decor.height > 0) decor.height else 1920
+        val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(bmp)
+        canvas.drawColor(Color.rgb(242, 244, 246))
+        decor.draw(canvas)
+        canvas.drawColor(Color.argb(120, 0, 0, 0))
+        canvas.save()
+        canvas.translate(((w - dw) / 2).toFloat(), ((h - dh) / 2).toFloat())
+        dDecor.draw(canvas)
+        canvas.restore()
+        val file = File(outDir, name)
+        FileOutputStream(file).use { out -> bmp.compress(Bitmap.CompressFormat.PNG, 100, out) }
+        assertEquals(1080, bmp.width)
+        assertEquals(1920, bmp.height)
+        assertTrue(file.length() > 10_000)
+        println("SCREENSHOT ${file.absolutePath} ${bmp.width}x${bmp.height} ${file.length()} bytes (dialog ${dw}x${dh})")
+        return file
     }
 
     private fun sampleFeed(): String = """ 
@@ -214,6 +252,32 @@ class ScreenshotRenderTest {
         """.trimIndent()
     }
 
+    /** v1.0.2 — 17개 회차 피드(2026-12-01 ~ 12-17, 1회차 ~ 17회차). */
+    private fun feedWithRounds(n: Int): String {
+        val hist = (1..n).joinToString(",") { i ->
+            val date = "2026-12-%02d".format(i)
+            val price = 70000.0 + i * 500
+            """{"id":"scan-KR-$date","market":"KR","asOfDate":"$date","source":"scan","round":$i,
+               "picks":[{"ticker":"005930","name":"삼성전자","price":$price,"changePct":1.0,"pivot":${price + 1000},
+                 "stopPrice":${price - 3000},"targetPrice":${price + 4000},"volRatio":0.6,"match":"PERFECT","conditions":8,
+                 "contractions":[9.5,5.5,3.8]}],
+               "track":[]}"""
+        }
+        val lastDate = "2026-12-%02d".format(n)
+        val lastPrice = 70000.0 + n * 500
+        return """
+            {"schemaVersion":1,"generatedAt":"2026-12-31T16:05:00+09:00","source":"test",
+             "markets":{"KR":{"asOfDate":"$lastDate","asOfBasis":"today_close","session":"closed",
+               "status":"ok","stale":false,"lastError":null,"note":"테스트 피드",
+               "candidatesCount":90,"analyzedCount":90,"qualifiedCount":1,
+               "updatedAt":"2026-12-31T16:05:00+09:00",
+               "picks":[{"ticker":"005930","name":"삼성전자","price":$lastPrice,"changePct":1.0,"pivot":${lastPrice + 1000},
+                 "stopPrice":${lastPrice - 3000},"targetPrice":${lastPrice + 4000},"volRatio":0.6,"match":"PERFECT","conditions":8,
+                 "contractions":[9.5,5.5,3.8],"rsScore":20.0,"reason":"8/8 추세 조건 / 수축 9.5%→5.5%→3.8% / 거래량 수축 0.6x / VCP 완벽 충족"}]}},
+             "history":[$hist]}
+        """.trimIndent()
+    }
+
     private fun quotesFor(list: List<StockPick>): Map<String, LiveQuote> =
         list.associate {
             it.code to LiveQuote(
@@ -246,6 +310,37 @@ class ScreenshotRenderTest {
         capture("02_count_selector.png")
     }
 
+    /** v1.0.2 — 백테스트 회차 한 줄 선택 바 + 열린 전체 회차 선택 다이얼로그 스크린샷 2장. */
+    @Test
+    fun render_v102_roundPickerScreenshots() {
+        PicksFetcher.testOverride = { feedWithRounds(17) }
+        QuoteFetcher.testOverride = { _, list -> quotesFor(list) }
+        tap("btn_refresh_stocks")
+        waitUntil { compose.onAllNodesWithTag("stocks_picks_updated").fetchSemanticsNodes().isNotEmpty() }
+
+        // 백테스트 탭 → 최신 회차(17회차 · 12/17)가 기본 선택된 한 줄 선택 바
+        tap("tab_backtest")
+        compose.waitForIdle()
+        waitUntil { compose.onAllNodesWithTag("bt_round_picker").fetchSemanticsNodes().isNotEmpty() }
+        compose.onNodeWithTag("bt_round_current").assertIsDisplayed()
+        val bar = compose.onNodeWithTag("bt_round_picker").getUnclippedBoundsInRoot()
+        val barH = (bar.bottom - bar.top).value
+        assertTrue("선택 바는 한 줄(46dp) 높이: $barH", barH <= 46.5f)
+        runCatching { compose.onNodeWithTag("bt_round_picker").performScrollTo() }
+        compose.waitForIdle()
+        scrollByDp(-120f, "backtest_screen")
+        capture("01_bt_single_line.png")
+
+        // 가운데 선택 바를 눌러 전제 회차 목록(최신순) 다이얼로그를 연 화면
+        tap("bt_round_current")
+        compose.waitForIdle()
+        assertTrue(
+            "다이얼로그가 열려야 한다",
+            compose.onAllNodesWithTag("bt_round_dialog").fetchSemanticsNodes().isNotEmpty(),
+        )
+        captureWithDialog("02_bt_picker_open.png")
+    }
+
     @Test
     fun render_allFourStoreScreenshots() {
         // 01 종목 — 첫 번째 VCP 완벽 충족 후보 카드가 보이도록 스크롤
@@ -261,12 +356,16 @@ class ScreenshotRenderTest {
         compose.waitForIdle()
         capture("03_calculator.png")
 
-        // 02 백테스트 — 과거 회차(12-29) 선택 + 오늘 시세 반영
+        // 02 백테스트 — 한 줄 선택 바를 눌러 연 목록에서 과거 회차(12-29) 선택 + 오늘 시세 반영
         tap("tab_backtest")
         compose.waitForIdle()
-        waitUntil { compose.onAllNodesWithTag("bt_round_chip_scan-KR-2026-12-29").fetchSemanticsNodes().isNotEmpty() }
-        tap("bt_round_chip_scan-KR-2026-12-29")
+        waitUntil { compose.onAllNodesWithTag("bt_round_current").fetchSemanticsNodes().isNotEmpty() }
+        tap("bt_round_current")
         compose.waitForIdle()
+        waitUntil { compose.onAllNodesWithTag("bt_round_option_scan-KR-2026-12-29").fetchSemanticsNodes().isNotEmpty() }
+        tap("bt_round_option_scan-KR-2026-12-29")
+        compose.waitForIdle()
+        // → 12-29 선택 후 화면
         runCatching { compose.onNodeWithTag("bt_mae").performScrollTo() }
         compose.waitForIdle()
         capture("02_backtest.png")

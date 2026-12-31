@@ -260,4 +260,12 @@
     <string name="calc_profit">Gain attendu (à l\'objectif 3R)</string>
     <string name="calc_formula">R = entrée − stop. Quantité = perte max ÷ R (arrondi vers le bas dans la limite du compte). 1R·2R·3R = entrée + R×n.</string>
     <string name="calc_context">Entrée au pivot et stop remplis pour %1$s. Modifiez les chiffres pour tester d\'autres actions.</string>
+    <string name="bt_round_picker_title">Choisir le tour</string>
+    <string name="bt_round_picker_sub">%1$d tours · plus récents d\'abord</string>
+    <string name="bt_round_option_fmt">Tour %1$d · %2$s · %3$d titres</string>
+    <string name="bt_round_latest_badge">Dernier</string>
+    <string name="bt_round_empty">Aucun titre qualifié pour ce tour. Essayez un autre tour.</string>
+    <string name="bt_round_prev">Tour précédent</string>
+    <string name="bt_round_next">Tour suivant</string>
+    <string name="bt_round_dialog_close">Fermer</string>
 </resources>

@@ -36,8 +36,8 @@ android {
         applicationId = "com.jootaanim.vcpnote"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.0.1"
+        versionCode = 3
+        versionName = "1.0.2"
         // Google AdMob 앱 ID — 2026-12-31 AdMob(psdus0331@gmail.com) 에서 발급한
         // 'VCP Breakout Note' 실제 앱 ID(앱 페이지 ID 5304369239).
         // AndroidManifest.xml 의 com.google.android.gms.ads.APPLICATION_ID 로 들어간다.
@@ -119,7 +119,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
     // Google AdMob (하단 배너 광고) — Kotlin 2.1.21 호환 검증된 24.9.0
     implementation("com.google.android.gms:play-services-ads:24.9.0")
-    // 무료 + AdMob 광고 전용(v1.0.1) — 인앱 결제 라이브러리 없음.
+    // 무료 + AdMob 광고 전용(v1.0.2) — 인앱 결제 라이브러리 없음.
 
     testImplementation(platform("androidx.compose:compose-bom:2025.06.00"))
     testImplementation("junit:junit:4.13.2")

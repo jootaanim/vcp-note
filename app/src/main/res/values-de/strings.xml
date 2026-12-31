@@ -260,4 +260,12 @@
     <string name="calc_profit">Erwarteter Gewinn (beim 3R-Ziel)</string>
     <string name="calc_formula">R = Einstieg − Stop. Stückzahl = max. Verlust ÷ R (abgerundet im Kontolimit). 1R·2R·3R = Einstieg + R×n.</string>
     <string name="calc_context">Pivot-Einstieg und Stop für %1$s eingetragen. Zahlen ändern, um andere Aktien zu testen.</string>
+    <string name="bt_round_picker_title">Runde wählen</string>
+    <string name="bt_round_picker_sub">%1$d Runden · neueste zuerst</string>
+    <string name="bt_round_option_fmt">Runde %1$d · %2$s · %3$d Aktien</string>
+    <string name="bt_round_latest_badge">Neueste</string>
+    <string name="bt_round_empty">In dieser Runde gibt es keine qualifizierten Aktien. Wähle eine andere Runde.</string>
+    <string name="bt_round_prev">Vorherige Runde</string>
+    <string name="bt_round_next">Nächste Runde</string>
+    <string name="bt_round_dialog_close">Schließen</string>
 </resources>

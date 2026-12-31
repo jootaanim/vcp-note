@@ -260,4 +260,12 @@
     <string name="calc_profit">Perkiraan untung (di target 3R)</string>
     <string name="calc_formula">R = harga masuk − stop. Jumlah = kerugian maks ÷ R (dibulatkan ke bawah dalam batas akun). 1R·2R·3R = masuk + R×n.</string>
     <string name="calc_context">Entri pivot dan stop untuk %1$s sudah diisi. Ubah angka untuk mencoba saham lain.</string>
+    <string name="bt_round_picker_title">Pilih putaran</string>
+    <string name="bt_round_picker_sub">%1$d putaran · terbaru dulu</string>
+    <string name="bt_round_option_fmt">Putaran %1$d · %2$s · %3$d saham</string>
+    <string name="bt_round_latest_badge">Terbaru</string>
+    <string name="bt_round_empty">Tidak ada saham yang memenuhi syarat di putaran ini. Coba putaran lain.</string>
+    <string name="bt_round_prev">Putaran sebelumnya</string>
+    <string name="bt_round_next">Putaran berikutnya</string>
+    <string name="bt_round_dialog_close">Tutup</string>
 </resources>
