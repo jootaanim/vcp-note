@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T11:19:47+09:00",
+  "generatedAt": "2027-01-01T16:00:42+09:00",
   "source": "Yahoo Finance chart API v8 (interval=1d, range=1y), instrumentType=EQUITY only",
   "rule": "8대 추세 조건: ①주가>150·200일선 ②150>200일선 ③200일선 1개월 상승 ④50>150·200일선 ⑤주가>50일선 ⑥52주 저가 대비 +30% ⑦52주 고가 대비 −25% 이내 ⑧6·12개월 수익률 모두 양수. VCP: 최근 65거래일 지그재그 스윙에서 최근 2~3개 수축 파동이 갈수록 좁아지고(최종 ≤12%), 거래량 수축비(5일 평균÷50일 평균) ≤ 0.85, 종가가 피봇 −10%~+3% 안 = 완벽 충족(PERFECT), 그 밖의 후보 = 관심 관찰(NEAR). 손절가=마지막 수축 저점(최대 −7.5%), 목표가=피봇+3R.",
   "markets": {
@@ -15,7 +15,7 @@
       "candidatesCount": 89,
       "analyzedCount": 89,
       "qualifiedCount": 6,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
         {
           "ticker": "028050",
@@ -144,7 +144,7 @@
       "candidatesCount": 97,
       "analyzedCount": 96,
       "qualifiedCount": 22,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
         {
           "ticker": "8001",
@@ -567,23 +567,42 @@
       ]
     },
     "US": {
-      "asOfDate": "2026-12-30",
+      "asOfDate": "2026-12-31",
       "asOfBasis": "prev_close",
       "session": "closed",
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 132개 중 130개 분석 · 충족 22종목 · 조회 불가 2개 · 직전 확정 종가 기준",
+      "note": "후보 132개 중 130개 분석 · 충족 21종목 · 조회 불가 2개 · 직전 확정 종가 기준",
       "candidatesCount": 132,
       "analyzedCount": 130,
-      "qualifiedCount": 22,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "qualifiedCount": 21,
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
+        {
+          "ticker": "CTAS",
+          "name": "Cintas",
+          "price": 225.65,
+          "changePct": -1.44,
+          "pivot": 231.99,
+          "stopPrice": 224.84,
+          "targetPrice": 253.44,
+          "volRatio": 0.46,
+          "match": "PERFECT",
+          "conditions": 8,
+          "contractions": [
+            6.3,
+            5.3,
+            3.1
+          ],
+          "rsScore": 23.0,
+          "reason": "8/8 추세 조건 / 수축 6.3%→5.3%→3.1% / 거래량 수축 0.46x / 피봇까지 +2.8% / VCP 완벽 충족"
+        },
         {
           "ticker": "ABBV",
           "name": "AbbVie",
-          "price": 291.99,
-          "changePct": -1.03,
+          "price": 290.78,
+          "changePct": -0.41,
           "pivot": 289.0,
           "stopPrice": 275.78,
           "targetPrice": 328.66,
@@ -595,37 +614,37 @@
             5.6,
             4.6
           ],
-          "rsScore": 22.9,
-          "reason": "8/8 추세 조건 / 수축 6.5%→5.6%→4.6% / 거래량 수축 0.47x / 피봇 돌파 +1.0% / VCP 완벽 충족"
+          "rsScore": 20.6,
+          "reason": "8/8 추세 조건 / 수축 6.5%→5.6%→4.6% / 거래량 수축 0.47x / 피봇 돌파 +0.6% / VCP 완벽 충족"
         },
         {
-          "ticker": "ANET",
-          "name": "Arista Networks",
-          "price": 233.24,
-          "changePct": 0.22,
-          "pivot": 231.83,
-          "stopPrice": 221.1,
-          "targetPrice": 264.02,
-          "volRatio": 0.55,
+          "ticker": "V",
+          "name": "Visa",
+          "price": 434.24,
+          "changePct": -2.0,
+          "pivot": 448.63,
+          "stopPrice": 433.59,
+          "targetPrice": 493.75,
+          "volRatio": 0.58,
           "match": "PERFECT",
           "conditions": 8,
           "contractions": [
-            8.1,
-            5.2,
-            4.6
+            5.7,
+            3.8,
+            3.4
           ],
-          "rsScore": 60.7,
-          "reason": "8/8 추세 조건 / 수축 8.1%→5.2%→4.6% / 거래량 수축 0.55x / 피봇 돌파 +0.6% / VCP 완벽 충족"
+          "rsScore": 23.2,
+          "reason": "8/8 추세 조건 / 수축 5.7%→3.8%→3.4% / 거래량 수축 0.58x / 피봇까지 +3.3% / VCP 완벽 충족"
         },
         {
           "ticker": "VLO",
           "name": "Valero Energy",
-          "price": 375.14,
-          "changePct": -0.68,
+          "price": 378.55,
+          "changePct": 0.91,
           "pivot": 374.95,
           "stopPrice": 362.92,
           "targetPrice": 411.04,
-          "volRatio": 0.65,
+          "volRatio": 0.66,
           "match": "PERFECT",
           "conditions": 8,
           "contractions": [
@@ -633,18 +652,18 @@
             3.4,
             3.2
           ],
-          "rsScore": 91.9,
-          "reason": "8/8 추세 조건 / 수축 7.5%→3.4%→3.2% / 거래량 수축 0.65x / 피봇 돌파 +0.1% / VCP 완벽 충족"
+          "rsScore": 93.9,
+          "reason": "8/8 추세 조건 / 수축 7.5%→3.4%→3.2% / 거래량 수축 0.66x / 피봇 돌파 +1.0% / VCP 완벽 충족"
         },
         {
           "ticker": "AJG",
           "name": "Arthur J. Gallagher",
-          "price": 284.88,
-          "changePct": -1.21,
+          "price": 282.79,
+          "changePct": -0.73,
           "pivot": 281.79,
           "stopPrice": 268.48,
           "targetPrice": 321.72,
-          "volRatio": 0.36,
+          "volRatio": 0.4,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -652,33 +671,14 @@
             8.1,
             4.7
           ],
-          "rsScore": 14.3,
-          "reason": "8/8 추세 조건 / 수축 4.6%→8.1%→4.7% / 거래량 수축 0.36x / 피봇 돌파 +1.1% / 수축 파동이 갈수록 좁아지지 않음"
-        },
-        {
-          "ticker": "EMR",
-          "name": "Emerson",
-          "price": 162.81,
-          "changePct": -1.3,
-          "pivot": 157.27,
-          "stopPrice": 150.17,
-          "targetPrice": 178.57,
-          "volRatio": 0.42,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            11.4,
-            4.7,
-            4.5
-          ],
-          "rsScore": 18.6,
-          "reason": "8/8 추세 조건 / 수축 11.4%→4.7%→4.5% / 거래량 수축 0.42x / 피봇 돌파 +3.4% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+          "rsScore": 11.1,
+          "reason": "8/8 추세 조건 / 수축 4.6%→8.1%→4.7% / 거래량 수축 0.40x / 피봇 돌파 +0.4% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "PSX",
           "name": "Phillips 66",
-          "price": 260.14,
-          "changePct": -0.65,
+          "price": 260.28,
+          "changePct": 0.05,
           "pivot": 241.89,
           "stopPrice": 234.14,
           "targetPrice": 265.14,
@@ -690,18 +690,18 @@
             5.5,
             3.2
           ],
-          "rsScore": 79.2,
-          "reason": "8/8 추세 조건 / 수축 8.6%→5.5%→3.2% / 거래량 수축 0.43x / 피봇 돌파 +7.0% / 피봇에서 멀어짐"
+          "rsScore": 78.6,
+          "reason": "8/8 추세 조건 / 수축 8.6%→5.5%→3.2% / 거래량 수축 0.43x / 피봇 돌파 +7.1% / 피봇에서 멀어짐"
         },
         {
           "ticker": "TMO",
           "name": "Thermo Fisher",
-          "price": 724.79,
-          "changePct": -0.67,
+          "price": 720.36,
+          "changePct": -0.61,
           "pivot": 726.15,
           "stopPrice": 700.43,
           "targetPrice": 803.31,
-          "volRatio": 0.44,
+          "volRatio": 0.45,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -709,75 +709,18 @@
             6.3,
             3.5
           ],
-          "rsScore": 29.9,
-          "reason": "8/8 추세 조건 / 수축 6.4%→6.3%→3.5% / 거래량 수축 0.44x / 피봇까지 +0.2% / 수축 파동이 갈수록 좁아지지 않음"
-        },
-        {
-          "ticker": "META",
-          "name": "Meta Platforms",
-          "price": 705.19,
-          "changePct": -2.34,
-          "pivot": 744.64,
-          "stopPrice": 699.2,
-          "targetPrice": 880.96,
-          "volRatio": 0.44,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            5.0,
-            3.5,
-            6.1
-          ],
-          "rsScore": 11.1,
-          "reason": "8/8 추세 조건 / 수축 5.0%→3.5%→6.1% / 거래량 수축 0.44x / 피봇까지 +5.6% / 수축 파동이 갈수록 좁아지지 않음"
-        },
-        {
-          "ticker": "AMZN",
-          "name": "Amazon",
-          "price": 271.84,
-          "changePct": -0.78,
-          "pivot": 259.52,
-          "stopPrice": 245.56,
-          "targetPrice": 301.4,
-          "volRatio": 0.44,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            5.5,
-            4.7,
-            5.4
-          ],
-          "rsScore": 17.0,
-          "reason": "8/8 추세 조건 / 수축 5.5%→4.7%→5.4% / 거래량 수축 0.44x / 피봇 돌파 +4.5% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
-        },
-        {
-          "ticker": "CTAS",
-          "name": "Cintas",
-          "price": 228.95,
-          "changePct": -1.24,
-          "pivot": 225.81,
-          "stopPrice": 213.87,
-          "targetPrice": 261.63,
-          "volRatio": 0.46,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            6.0,
-            6.3,
-            5.3
-          ],
-          "rsScore": 26.9,
-          "reason": "8/8 추세 조건 / 수축 6.0%→6.3%→5.3% / 거래량 수축 0.46x / 피봇 돌파 +1.4% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 28.0,
+          "reason": "8/8 추세 조건 / 수축 6.4%→6.3%→3.5% / 거래량 수축 0.45x / 피봇까지 +0.8% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "DHR",
           "name": "Danaher",
-          "price": 237.23,
-          "changePct": -1.02,
+          "price": 236.33,
+          "changePct": -0.38,
           "pivot": 229.92,
           "stopPrice": 220.2,
           "targetPrice": 259.08,
-          "volRatio": 0.46,
+          "volRatio": 0.45,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -785,56 +728,37 @@
             6.3,
             4.2
           ],
-          "rsScore": 10.8,
-          "reason": "8/8 추세 조건 / 수축 4.0%→6.3%→4.2% / 거래량 수축 0.46x / 피봇 돌파 +3.1% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+          "rsScore": 9.3,
+          "reason": "8/8 추세 조건 / 수축 4.0%→6.3%→4.2% / 거래량 수축 0.45x / 피봇 돌파 +2.7% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
-          "ticker": "V",
-          "name": "Visa",
-          "price": 443.11,
-          "changePct": -0.85,
-          "pivot": 428.99,
-          "stopPrice": 412.56,
-          "targetPrice": 478.28,
-          "volRatio": 0.47,
+          "ticker": "AMZN",
+          "name": "Amazon",
+          "price": 270.02,
+          "changePct": -0.67,
+          "pivot": 259.52,
+          "stopPrice": 245.56,
+          "targetPrice": 301.4,
+          "volRatio": 0.45,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
-            3.1,
-            5.7,
-            3.8
+            5.5,
+            4.7,
+            5.4
           ],
-          "rsScore": 27.2,
-          "reason": "8/8 추세 조건 / 수축 3.1%→5.7%→3.8% / 거래량 수축 0.47x / 피봇 돌파 +3.2% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
-        },
-        {
-          "ticker": "COP",
-          "name": "ConocoPhillips",
-          "price": 138.39,
-          "changePct": -0.84,
-          "pivot": 129.58,
-          "stopPrice": 122.0,
-          "targetPrice": 152.32,
-          "volRatio": 0.5,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            4.3,
-            12.3,
-            5.8
-          ],
-          "rsScore": 39.5,
-          "reason": "8/8 추세 조건 / 수축 4.3%→12.3%→5.8% / 거래량 수축 0.50x / 피봇 돌파 +6.4% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+          "rsScore": 16.0,
+          "reason": "8/8 추세 조건 / 수축 5.5%→4.7%→5.4% / 거래량 수축 0.45x / 피봇 돌파 +3.9% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
         },
         {
           "ticker": "AMGN",
           "name": "Amgen",
-          "price": 472.89,
-          "changePct": -0.78,
+          "price": 470.33,
+          "changePct": -0.54,
           "pivot": 488.53,
           "stopPrice": 459.44,
           "targetPrice": 575.8,
-          "volRatio": 0.51,
+          "volRatio": 0.5,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -842,75 +766,132 @@
             3.4,
             6.0
           ],
-          "rsScore": 38.9,
-          "reason": "8/8 추세 조건 / 수축 5.1%→3.4%→6.0% / 거래량 수축 0.51x / 피봇까지 +3.3% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 36.4,
+          "reason": "8/8 추세 조건 / 수축 5.1%→3.4%→6.0% / 거래량 수축 0.50x / 피봇까지 +3.9% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
-          "ticker": "MA",
-          "name": "Mastercard",
-          "price": 676.52,
-          "changePct": -0.97,
-          "pivot": 682.16,
-          "stopPrice": 631.25,
-          "targetPrice": 834.89,
+          "ticker": "META",
+          "name": "Meta Platforms",
+          "price": 703.13,
+          "changePct": -0.29,
+          "pivot": 721.4,
+          "stopPrice": 693.25,
+          "targetPrice": 805.85,
           "volRatio": 0.51,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
-            6.6,
-            3.6,
-            7.5
+            3.5,
+            6.1,
+            3.9
           ],
-          "rsScore": 23.9,
-          "reason": "8/8 추세 조건 / 수축 6.6%→3.6%→7.5% / 거래량 수축 0.51x / 피봇까지 +0.8% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 13.1,
+          "reason": "8/8 추세 조건 / 수축 3.5%→6.1%→3.9% / 거래량 수축 0.51x / 피봇까지 +2.6% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "DIS",
+          "name": "Disney",
+          "price": 133.12,
+          "changePct": -1.29,
+          "pivot": 136.64,
+          "stopPrice": 131.92,
+          "targetPrice": 150.8,
+          "volRatio": 0.53,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.2,
+            8.0,
+            3.5
+          ],
+          "rsScore": 24.9,
+          "reason": "8/8 추세 조건 / 수축 4.2%→8.0%→3.5% / 거래량 수축 0.53x / 피봇까지 +2.6% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks",
+          "price": 228.02,
+          "changePct": -2.24,
+          "pivot": 238.28,
+          "stopPrice": 226.17,
+          "targetPrice": 274.61,
+          "volRatio": 0.56,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            5.2,
+            4.6,
+            5.1
+          ],
+          "rsScore": 59.4,
+          "reason": "8/8 추세 조건 / 수축 5.2%→4.6%→5.1% / 거래량 수축 0.56x / 피봇까지 +4.5% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "CRWD",
           "name": "CrowdStrike",
-          "price": 272.1,
-          "changePct": 3.41,
+          "price": 269.57,
+          "changePct": -0.93,
           "pivot": 280.66,
-          "stopPrice": 269.85,
-          "targetPrice": 313.09,
-          "volRatio": 0.55,
+          "stopPrice": 265.29,
+          "targetPrice": 326.77,
+          "volRatio": 0.6,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
             5.0,
             3.8,
-            3.9
+            5.5
           ],
-          "rsScore": 100.3,
-          "reason": "8/8 추세 조건 / 수축 5.0%→3.8%→3.9% / 거래량 수축 0.55x / 피봇까지 +3.1% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 98.2,
+          "reason": "8/8 추세 조건 / 수축 5.0%→3.8%→5.5% / 거래량 수축 0.60x / 피봇까지 +4.1% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
-          "ticker": "DIS",
-          "name": "Disney",
-          "price": 134.86,
-          "changePct": -0.47,
-          "pivot": 134.39,
-          "stopPrice": 124.31,
-          "targetPrice": 164.63,
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "price": 210.54,
+          "changePct": -1.12,
+          "pivot": 216.19,
+          "stopPrice": 207.15,
+          "targetPrice": 243.31,
           "volRatio": 0.61,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
-            4.8,
-            4.2,
-            8.0
+            4.3,
+            3.1,
+            4.2
           ],
-          "rsScore": 28.7,
-          "reason": "8/8 추세 조건 / 수축 4.8%→4.2%→8.0% / 거래량 수축 0.61x / 피봇 돌파 +0.3% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 40.4,
+          "reason": "8/8 추세 조건 / 수축 4.3%→3.1%→4.2% / 거래량 수축 0.61x / 피봇까지 +2.7% / 수축 파동이 갈수록 좁아지지 않음"
+        },
+        {
+          "ticker": "COP",
+          "name": "ConocoPhillips",
+          "price": 139.42,
+          "changePct": 0.74,
+          "pivot": 129.58,
+          "stopPrice": 122.0,
+          "targetPrice": 152.32,
+          "volRatio": 0.61,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            4.3,
+            12.3,
+            5.8
+          ],
+          "rsScore": 39.8,
+          "reason": "8/8 추세 조건 / 수축 4.3%→12.3%→5.8% / 거래량 수축 0.61x / 피봇 돌파 +7.1% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
         },
         {
           "ticker": "ALL",
           "name": "Allstate",
-          "price": 263.38,
-          "changePct": -0.51,
+          "price": 262.09,
+          "changePct": -0.49,
           "pivot": 259.23,
           "stopPrice": 243.8,
           "targetPrice": 305.52,
-          "volRatio": 0.61,
+          "volRatio": 0.62,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -918,75 +899,75 @@
             9.4,
             6.0
           ],
-          "rsScore": 20.9,
-          "reason": "8/8 추세 조건 / 수축 5.5%→9.4%→6.0% / 거래량 수축 0.61x / 피봇 돌파 +1.6% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 19.0,
+          "reason": "8/8 추세 조건 / 수축 5.5%→9.4%→6.0% / 거래량 수축 0.62x / 피봇 돌파 +1.1% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "PANW",
           "name": "Palo Alto Networks",
-          "price": 522.92,
-          "changePct": 3.0,
+          "price": 514.17,
+          "changePct": -1.67,
           "pivot": 535.85,
-          "stopPrice": 516.09,
-          "targetPrice": 595.13,
-          "volRatio": 0.62,
+          "stopPrice": 507.78,
+          "targetPrice": 620.06,
+          "volRatio": 0.66,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
             3.2,
             4.8,
-            3.7
+            5.2
           ],
-          "rsScore": 134.3,
-          "reason": "8/8 추세 조건 / 수축 3.2%→4.8%→3.7% / 거래량 수축 0.62x / 피봇까지 +2.5% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 131.1,
+          "reason": "8/8 추세 조건 / 수축 3.2%→4.8%→5.2% / 거래량 수축 0.66x / 피봇까지 +4.2% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
-          "ticker": "PLTR",
-          "name": "Palantir",
-          "price": 212.92,
-          "changePct": 2.11,
-          "pivot": 216.19,
-          "stopPrice": 208.2,
-          "targetPrice": 240.16,
-          "volRatio": 0.64,
+          "ticker": "MA",
+          "name": "Mastercard",
+          "price": 663.6,
+          "changePct": -1.91,
+          "pivot": 686.0,
+          "stopPrice": 663.0,
+          "targetPrice": 755.0,
+          "volRatio": 0.67,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
-            4.3,
-            3.1,
-            3.7
+            3.6,
+            7.5,
+            3.4
           ],
-          "rsScore": 43.8,
-          "reason": "8/8 추세 조건 / 수축 4.3%→3.1%→3.7% / 거래량 수축 0.64x / 피봇까지 +1.5% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 19.9,
+          "reason": "8/8 추세 조건 / 수축 3.6%→7.5%→3.4% / 거래량 수축 0.67x / 피봇까지 +3.4% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
-          "ticker": "NXPI",
-          "name": "NXP Semiconductors",
-          "price": 266.3,
-          "changePct": -1.06,
-          "pivot": 273.24,
-          "stopPrice": 264.56,
-          "targetPrice": 299.28,
-          "volRatio": 0.38,
+          "ticker": "CVX",
+          "name": "Chevron",
+          "price": 215.87,
+          "changePct": 1.29,
+          "pivot": 217.83,
+          "stopPrice": 201.49,
+          "targetPrice": 266.85,
+          "volRatio": 0.75,
           "match": "NEAR",
-          "conditions": 7,
+          "conditions": 8,
           "contractions": [
-            6.6,
-            3.9,
-            3.2
+            7.6,
+            6.7,
+            12.6
           ],
-          "rsScore": 10.4,
-          "reason": "7/8 추세 조건 / 수축 6.6%→3.9%→3.2% / 거래량 수축 0.38x / 피봇까지 +2.6% / 추세 조건 1개 미충족"
+          "rsScore": 34.1,
+          "reason": "8/8 추세 조건 / 수축 7.6%→6.7%→12.6% / 거래량 수축 0.75x / 피봇까지 +0.9% / 수축 파동이 갈수록 좁아지지 않음, 최종 수축이 12%보다 넓음"
         },
         {
           "ticker": "MPC",
           "name": "Marathon Petroleum",
-          "price": 376.13,
-          "changePct": -0.12,
+          "price": 379.12,
+          "changePct": 0.79,
           "pivot": 377.75,
           "stopPrice": 365.71,
           "targetPrice": 413.87,
-          "volRatio": 0.45,
+          "volRatio": 0.4,
           "match": "NEAR",
           "conditions": 7,
           "contractions": [
@@ -994,8 +975,8 @@
             4.9,
             3.2
           ],
-          "rsScore": 93.5,
-          "reason": "7/8 추세 조건 / 수축 6.7%→4.9%→3.2% / 거래량 수축 0.45x / 피봇까지 +0.4% / 추세 조건 1개 미충족"
+          "rsScore": 94.7,
+          "reason": "7/8 추세 조건 / 수축 6.7%→4.9%→3.2% / 거래량 수축 0.40x / 피봇 돌파 +0.4% / 추세 조건 1개 미충족"
         }
       ]
     },
@@ -1010,7 +991,7 @@
       "candidatesCount": 65,
       "analyzedCount": 64,
       "qualifiedCount": 8,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
         {
           "ticker": "2615",
@@ -1177,7 +1158,7 @@
       "candidatesCount": 67,
       "analyzedCount": 55,
       "qualifiedCount": 4,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
         {
           "ticker": "TUPY3",
@@ -1268,7 +1249,7 @@
       "candidatesCount": 50,
       "analyzedCount": 49,
       "qualifiedCount": 13,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
         {
           "ticker": "BAYN",
@@ -1530,7 +1511,7 @@
       "candidatesCount": 46,
       "analyzedCount": 45,
       "qualifiedCount": 11,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
         {
           "ticker": "DSY",
@@ -1754,7 +1735,7 @@
       "candidatesCount": 36,
       "analyzedCount": 35,
       "qualifiedCount": 5,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
         {
           "ticker": "REP",
@@ -1864,7 +1845,7 @@
       "candidatesCount": 58,
       "analyzedCount": 58,
       "qualifiedCount": 1,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
         {
           "ticker": "INDF",
@@ -1894,21 +1875,40 @@
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 63개 중 56개 분석 · 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개 · 직전 확정 종가 기준",
+      "note": "후보 63개 중 56개 분석 · 충족 3종목 · 조회 불가 7개 · 직전 확정 종가 기준",
       "candidatesCount": 63,
       "analyzedCount": 56,
-      "qualifiedCount": 2,
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "qualifiedCount": 3,
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "picks": [
+        {
+          "ticker": "VJC",
+          "name": "Vietjet Aviation",
+          "price": 158000.0,
+          "changePct": 6.76,
+          "pivot": 148000.0,
+          "stopPrice": 142200.0,
+          "targetPrice": 165400.0,
+          "volRatio": 1.16,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            3.4,
+            3.6,
+            3.9
+          ],
+          "rsScore": 8.7,
+          "reason": "8/8 추세 조건 / 수축 3.4%→3.6%→3.9% / 거래량 수축 1.16x / 피봇 돌파 +6.3% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족, 피봇에서 멀어짐"
+        },
         {
           "ticker": "VIC",
           "name": "Vingroup",
-          "price": 245000.0,
-          "changePct": 0.0,
+          "price": 246800.0,
+          "changePct": 0.73,
           "pivot": 245700.0,
           "stopPrice": 236000.0,
           "targetPrice": 274800.0,
-          "volRatio": 1.27,
+          "volRatio": 1.22,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1916,27 +1916,27 @@
             6.5,
             3.9
           ],
-          "rsScore": 32.0,
-          "reason": "8/8 추세 조건 / 수축 7.0%→6.5%→3.9% / 거래량 수축 1.27x / 피봇까지 +0.3% / 거래량 마름 부족"
+          "rsScore": 32.9,
+          "reason": "8/8 추세 조건 / 수축 7.0%→6.5%→3.9% / 거래량 수축 1.22x / 피봇 돌파 +0.4% / 거래량 마름 부족"
         },
         {
           "ticker": "PET",
           "name": "PetroVietnam General Services",
-          "price": 52000.0,
-          "changePct": 0.0,
+          "price": 53000.0,
+          "changePct": 1.92,
           "pivot": 54000.0,
-          "stopPrice": 52000.0,
-          "targetPrice": 60000.0,
-          "volRatio": 2.66,
+          "stopPrice": 49950.0,
+          "targetPrice": 66150.0,
+          "volRatio": 2.41,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
             4.9,
             6.2,
-            3.7
+            8.5
           ],
-          "rsScore": 90.6,
-          "reason": "8/8 추세 조건 / 수축 4.9%→6.2%→3.7% / 거래량 수축 2.66x / 피봇까지 +3.8% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
+          "rsScore": 94.3,
+          "reason": "8/8 추세 조건 / 수축 4.9%→6.2%→8.5% / 거래량 수축 2.41x / 피봇까지 +1.9% / 수축 파동이 갈수록 좁아지지 않음, 거래량 마름 부족"
         }
       ]
     }
@@ -1947,8 +1947,8 @@
       "market": "US",
       "asOfDate": "2026-12-31",
       "source": "scan",
-      "note": "후보 132개 중 130개 분석 · 충족 21종목 · 조회 불가 2개 · 당일 종가 반영",
-      "updatedAt": "2027-01-01T06:30:53+09:00",
+      "note": "후보 132개 중 130개 분석 · 충족 21종목 · 조회 불가 2개 · 직전 확정 종가 기준",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 132,
       "qualifiedCount": 21,
       "picks": [
@@ -2014,7 +2014,7 @@
           "stopPrice": 362.92,
           "targetPrice": 411.04,
           "changePct": 0.91,
-          "volRatio": 0.65,
+          "volRatio": 0.66,
           "rsScore": 93.9,
           "conditions": 8,
           "contractions": [
@@ -2140,7 +2140,7 @@
           "stopPrice": 693.25,
           "targetPrice": 805.85,
           "changePct": -0.29,
-          "volRatio": 0.5,
+          "volRatio": 0.51,
           "rsScore": 13.1,
           "conditions": 8,
           "contractions": [
@@ -2158,7 +2158,7 @@
           "stopPrice": 131.92,
           "targetPrice": 150.8,
           "changePct": -1.29,
-          "volRatio": 0.52,
+          "volRatio": 0.53,
           "rsScore": 24.9,
           "conditions": 8,
           "contractions": [
@@ -2176,7 +2176,7 @@
           "stopPrice": 226.17,
           "targetPrice": 274.61,
           "changePct": -2.24,
-          "volRatio": 0.55,
+          "volRatio": 0.56,
           "rsScore": 59.4,
           "conditions": 8,
           "contractions": [
@@ -2191,8 +2191,8 @@
           "name": "CrowdStrike",
           "price": 269.57,
           "pivot": 280.66,
-          "stopPrice": 265.3,
-          "targetPrice": 326.74,
+          "stopPrice": 265.29,
+          "targetPrice": 326.77,
           "changePct": -0.93,
           "volRatio": 0.6,
           "rsScore": 98.2,
@@ -2201,24 +2201,6 @@
             5.0,
             3.8,
             5.5
-          ],
-          "match": "NEAR"
-        },
-        {
-          "ticker": "COP",
-          "name": "ConocoPhillips",
-          "price": 139.42,
-          "pivot": 129.58,
-          "stopPrice": 122.0,
-          "targetPrice": 152.32,
-          "changePct": 0.74,
-          "volRatio": 0.6,
-          "rsScore": 39.8,
-          "conditions": 8,
-          "contractions": [
-            4.3,
-            12.3,
-            5.8
           ],
           "match": "NEAR"
         },
@@ -2241,6 +2223,24 @@
           "match": "NEAR"
         },
         {
+          "ticker": "COP",
+          "name": "ConocoPhillips",
+          "price": 139.42,
+          "pivot": 129.58,
+          "stopPrice": 122.0,
+          "targetPrice": 152.32,
+          "changePct": 0.74,
+          "volRatio": 0.61,
+          "rsScore": 39.8,
+          "conditions": 8,
+          "contractions": [
+            4.3,
+            12.3,
+            5.8
+          ],
+          "match": "NEAR"
+        },
+        {
           "ticker": "ALL",
           "name": "Allstate",
           "price": 262.09,
@@ -2248,7 +2248,7 @@
           "stopPrice": 243.8,
           "targetPrice": 305.52,
           "changePct": -0.49,
-          "volRatio": 0.61,
+          "volRatio": 0.62,
           "rsScore": 19.0,
           "conditions": 8,
           "contractions": [
@@ -2266,7 +2266,7 @@
           "stopPrice": 507.78,
           "targetPrice": 620.06,
           "changePct": -1.67,
-          "volRatio": 0.65,
+          "volRatio": 0.66,
           "rsScore": 131.1,
           "conditions": 8,
           "contractions": [
@@ -2281,8 +2281,8 @@
           "name": "Mastercard",
           "price": 663.6,
           "pivot": 686.0,
-          "stopPrice": 663.05,
-          "targetPrice": 754.85,
+          "stopPrice": 663.0,
+          "targetPrice": 755.0,
           "changePct": -1.91,
           "volRatio": 0.67,
           "rsScore": 19.9,
@@ -2290,7 +2290,7 @@
           "contractions": [
             3.6,
             7.5,
-            3.3
+            3.4
           ],
           "match": "NEAR"
         },
@@ -2302,7 +2302,7 @@
           "stopPrice": 201.49,
           "targetPrice": 266.85,
           "changePct": 1.29,
-          "volRatio": 0.74,
+          "volRatio": 0.75,
           "rsScore": 34.1,
           "conditions": 8,
           "contractions": [
@@ -2340,7 +2340,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 65개 중 64개 분석 · 충족 8종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 65,
       "qualifiedCount": 8,
       "picks": [
@@ -2777,21 +2777,39 @@
       "market": "VN",
       "asOfDate": "2026-12-31",
       "source": "scan",
-      "note": "후보 63개 중 56개 분석 · 충족 2종목뿐 — 억지로 채우지 않음 · 조회 불가 7개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "note": "후보 63개 중 56개 분석 · 충족 3종목 · 조회 불가 7개 · 직전 확정 종가 기준",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 63,
-      "qualifiedCount": 2,
+      "qualifiedCount": 3,
       "picks": [
+        {
+          "ticker": "VJC",
+          "name": "Vietjet Aviation",
+          "price": 158000.0,
+          "pivot": 148000.0,
+          "stopPrice": 142200.0,
+          "targetPrice": 165400.0,
+          "changePct": 6.76,
+          "volRatio": 1.16,
+          "rsScore": 8.7,
+          "conditions": 8,
+          "contractions": [
+            3.4,
+            3.6,
+            3.9
+          ],
+          "match": "NEAR"
+        },
         {
           "ticker": "VIC",
           "name": "Vingroup",
-          "price": 245000.0,
+          "price": 246800.0,
           "pivot": 245700.0,
           "stopPrice": 236000.0,
           "targetPrice": 274800.0,
-          "changePct": 0.0,
-          "volRatio": 1.27,
-          "rsScore": 32.0,
+          "changePct": 0.73,
+          "volRatio": 1.22,
+          "rsScore": 32.9,
           "conditions": 8,
           "contractions": [
             7.0,
@@ -2803,18 +2821,18 @@
         {
           "ticker": "PET",
           "name": "PetroVietnam General Services",
-          "price": 52000.0,
+          "price": 53000.0,
           "pivot": 54000.0,
-          "stopPrice": 52000.0,
-          "targetPrice": 60000.0,
-          "changePct": 0.0,
-          "volRatio": 2.66,
-          "rsScore": 90.6,
+          "stopPrice": 49950.0,
+          "targetPrice": 66150.0,
+          "changePct": 1.92,
+          "volRatio": 2.41,
+          "rsScore": 94.3,
           "conditions": 8,
           "contractions": [
             4.9,
             6.2,
-            3.7
+            8.5
           ],
           "match": "NEAR"
         }
@@ -2828,7 +2846,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 89개 중 89개 분석 · 충족 6종목 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 89,
       "qualifiedCount": 6,
       "picks": [
@@ -2950,7 +2968,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 97개 중 96개 분석 · 충족 22종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 97,
       "qualifiedCount": 22,
       "picks": [
@@ -3790,23 +3808,23 @@
           ],
           "high": [
             293.0,
-            233.0,
-            384.52,
-            284.99,
+            233.24,
+            384.53,
+            285.0,
             162.5,
             264.23,
             724.77,
-            705.0,
+            705.05,
             271.97,
-            228.95,
+            229.01,
             236.98,
             442.87,
-            140.42,
+            140.46,
             473.77,
             676.11,
             278.1,
             134.67,
-            263.48,
+            263.49,
             531.4,
             215.2,
             266.82,
@@ -3821,14 +3839,14 @@
             259.54,
             715.51,
             693.25,
-            267.48,
+            267.47,
             224.84,
             234.79,
             433.59,
             138.42,
             468.83,
-            663.05,
-            265.3,
+            663.0,
+            265.29,
             131.92,
             261.49,
             507.78,
@@ -4038,7 +4056,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 67개 중 55개 분석 · 충족 4종목 · 조회 불가 12개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 67,
       "qualifiedCount": 4,
       "picks": [
@@ -4124,7 +4142,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 50개 중 49개 분석 · 충족 13종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 50,
       "qualifiedCount": 13,
       "picks": [
@@ -4372,7 +4390,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 46개 중 45개 분석 · 충족 11종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 46,
       "qualifiedCount": 11,
       "picks": [
@@ -4584,7 +4602,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 36개 중 35개 분석 · 충족 5종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 36,
       "qualifiedCount": 5,
       "picks": [
@@ -4688,7 +4706,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 58개 중 58개 분석 · 충족 1종목뿐 — 억지로 채우지 않음 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T11:19:47+09:00",
+      "updatedAt": "2027-01-01T16:00:42+09:00",
       "candidatesCount": 58,
       "qualifiedCount": 1,
       "picks": [
@@ -4765,16 +4783,16 @@
         {
           "date": "2026-12-31",
           "close": [
-            245000.0,
-            52000.0
+            246800.0,
+            53000.0
           ],
           "high": [
-            245000.0,
-            52000.0
+            247300.0,
+            53000.0
           ],
           "low": [
-            245000.0,
-            52000.0
+            244900.0,
+            49400.0
           ]
         }
       ],
@@ -5005,7 +5023,7 @@
           ],
           "high": [
             293.0,
-            233.0,
+            233.24,
             215.2
           ],
           "low": [
@@ -5962,16 +5980,16 @@
         {
           "date": "2026-12-31",
           "close": [
-            148000.0,
-            52000.0
+            158000.0,
+            53000.0
           ],
           "high": [
-            148000.0,
-            52000.0
+            158000.0,
+            53000.0
           ],
           "low": [
-            148000.0,
-            52000.0
+            147200.0,
+            49400.0
           ]
         }
       ],
@@ -6236,7 +6254,7 @@
           "high": [
             266.82,
             236.98,
-            233.0
+            233.24
           ],
           "low": [
             258.8,
@@ -6736,16 +6754,16 @@
         {
           "date": "2026-12-31",
           "close": [
-            52000.0,
-            148000.0
+            53000.0,
+            158000.0
           ],
           "high": [
-            52000.0,
-            148000.0
+            53000.0,
+            158000.0
           ],
           "low": [
-            52000.0,
-            148000.0
+            49400.0,
+            147200.0
           ]
         }
       ],
@@ -7068,16 +7086,16 @@
         {
           "date": "2026-12-31",
           "close": [
-            148000.0,
-            52000.0
+            158000.0,
+            53000.0
           ],
           "high": [
-            148000.0,
-            52000.0
+            158000.0,
+            53000.0
           ],
           "low": [
-            148000.0,
-            52000.0
+            147200.0,
+            49400.0
           ]
         }
       ],
@@ -7534,11 +7552,11 @@
           "high": [
             209.41,
             676.11,
-            348.21
+            348.22
           ],
           "low": [
             206.07,
-            663.05,
+            663.0,
             338.6
           ]
         }
