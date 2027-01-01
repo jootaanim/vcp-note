@@ -269,4 +269,12 @@
     <string name="bt_round_next">次の回</string>
     <string name="bt_round_dialog_close">閉じる</string>
     <string name="bt_round_retention_note">最新15回分を保存し、超えた場合は最も古い回から自動で削除されます。</string>
+    <string name="settings_share_title">アプリを共有する</string>
+    <string name="settings_share_sub">友だちにこのアプリを紹介</string>
+    <string name="settings_more_apps_title">開発者の他のアプリを見る</string>
+    <string name="settings_more_apps_sub">開発者が作った他のアプリを見る</string>
+    <string name="share_chooser_title">アプリを共有</string>
+    <string name="share_app_desc">8つの上昇トレンド条件とVCP収縮パターンで銘柄を選ぶ投資学習ノート</string>
+    <string name="toast_share_failed">共有できるアプリが見つかりません</string>
+    <string name="toast_browser_failed">ブラウザを開けません</string>
 </resources>

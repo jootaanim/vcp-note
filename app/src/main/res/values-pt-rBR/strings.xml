@@ -269,4 +269,12 @@
     <string name="bt_round_next">Próxima rodada</string>
     <string name="bt_round_dialog_close">Fechar</string>
     <string name="bt_round_retention_note">As últimas 15 rodadas são mantidas; ao ultrapassar esse limite, a mais antiga é excluída automaticamente.</string>
+    <string name="settings_share_title">Compartilhar este app</string>
+    <string name="settings_share_sub">Conte a um amigo</string>
+    <string name="settings_more_apps_title">Ver outros apps do desenvolvedor</string>
+    <string name="settings_more_apps_sub">Explore mais apps do desenvolvedor</string>
+    <string name="share_chooser_title">Compartilhar app</string>
+    <string name="share_app_desc">Nota de estudo de ações que filtra 8 condições de tendência de alta e o padrão de contração VCP</string>
+    <string name="toast_share_failed">Nenhum app encontrado para compartilhar</string>
+    <string name="toast_browser_failed">Não foi possível abrir o navegador</string>
 </resources>

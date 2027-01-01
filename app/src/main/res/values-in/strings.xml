@@ -269,4 +269,12 @@
     <string name="bt_round_next">Putaran berikutnya</string>
     <string name="bt_round_dialog_close">Tutup</string>
     <string name="bt_round_retention_note">15 putaran terbaru disimpan; jika melebihi, putaran paling lama dihapus otomatis.</string>
+    <string name="settings_share_title">Bagikan aplikasi ini</string>
+    <string name="settings_share_sub">Ceritakan aplikasi ini kepada teman</string>
+    <string name="settings_more_apps_title">Lihat aplikasi lain dari pengembang</string>
+    <string name="settings_more_apps_sub">Jelajahi aplikasi lain buatan pengembang</string>
+    <string name="share_chooser_title">Bagikan aplikasi</string>
+    <string name="share_app_desc">Catatan belajar saham yang menyaring 8 kondisi tren naik dan pola kontraksi VCP</string>
+    <string name="toast_share_failed">Tidak ada aplikasi untuk berbagi</string>
+    <string name="toast_browser_failed">Tidak dapat membuka browser</string>
 </resources>

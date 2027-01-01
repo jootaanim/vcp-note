@@ -269,8 +269,16 @@
     <string name="bt_round_next">Next round</string>
     <string name="bt_round_dialog_close">Close</string>
     <string name="bt_round_retention_note">The latest 15 rounds are kept. Beyond that, the oldest round is removed automatically.</string>
+    <string name="settings_share_title">Share this app</string>
+    <string name="settings_share_sub">Tell a friend about this app</string>
+    <string name="settings_more_apps_title">See the developer\'s other apps</string>
+    <string name="settings_more_apps_sub">Browse more apps by the developer</string>
+    <string name="share_chooser_title">Share this app</string>
+    <string name="share_app_desc">A stock study note that screens 8 uptrend conditions and the VCP contraction pattern</string>
+    <string name="toast_share_failed">No app found to share with</string>
+    <string name="toast_browser_failed">Couldn\'t open a browser</string>
     <string name="admob_banner_unit_id" translatable="false">ca-app-pub-4656291081553950/8804630546</string>
-    <string name="app_version_label" translatable="false">v1.0.3</string>
+    <string name="app_version_label" translatable="false">v1.0.4</string>
     <string name="unit_kr" translatable="false">원</string>
     <string name="unit_jp" translatable="false">円</string>
     <string name="unit_us" translatable="false">$</string>

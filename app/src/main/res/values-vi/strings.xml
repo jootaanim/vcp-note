@@ -269,4 +269,12 @@
     <string name="bt_round_next">Vòng sau</string>
     <string name="bt_round_dialog_close">Đóng</string>
     <string name="bt_round_retention_note">Giữ lại 15 vòng gần nhất; nếu vượt quá, vòng cũ nhất sẽ tự động bị xóa.</string>
+    <string name="settings_share_title">Chia sẻ ứng dụng này</string>
+    <string name="settings_share_sub">Giới thiệu ứng dụng này cho bạn bè</string>
+    <string name="settings_more_apps_title">Xem các ứng dụng khác của nhà phát triển</string>
+    <string name="settings_more_apps_sub">Khám phá các ứng dụng khác của nhà phát triển</string>
+    <string name="share_chooser_title">Chia sẻ ứng dụng</string>
+    <string name="share_app_desc">Sổ tay học đầu tư chứng khoán lọc cổ phiếu theo 8 điều kiện xu hướng tăng và mô hình co hẹp VCP</string>
+    <string name="toast_share_failed">Không tìm thấy ứng dụng để chia sẻ</string>
+    <string name="toast_browser_failed">Không thể mở trình duyệt</string>
 </resources>

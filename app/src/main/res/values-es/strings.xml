@@ -269,4 +269,12 @@
     <string name="bt_round_next">Ronda siguiente</string>
     <string name="bt_round_dialog_close">Cerrar</string>
     <string name="bt_round_retention_note">Se guardan las últimas 15 rondas; al superarlas, la más antigua se elimina automáticamente.</string>
+    <string name="settings_share_title">Compartir esta app</string>
+    <string name="settings_share_sub">Cuéntaselo a un amigo</string>
+    <string name="settings_more_apps_title">Ver otras apps del desarrollador</string>
+    <string name="settings_more_apps_sub">Explora más apps del desarrollador</string>
+    <string name="share_chooser_title">Compartir app</string>
+    <string name="share_app_desc">Nota de estudio bursátil que filtra 8 condiciones de tendencia alcista y el patrón de contracción VCP</string>
+    <string name="toast_share_failed">No se encontró una app para compartir</string>
+    <string name="toast_browser_failed">No se pudo abrir el navegador</string>
 </resources>

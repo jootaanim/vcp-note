@@ -1403,11 +1403,52 @@ for _k, _v in O.items():
     K(_k, *_v)
 
 
+# ───────────── v1.0.4 설정(문의하기 / 앱 정보) 제일 상단 — 앱 공유하기 · 개발자의 다른 앱 보기 (가이드 14번) ─────────────
+K("settings_share_title",
+  "Share this app", "앱 공유하기", "アプリを共有する", "分享此應用程式",
+  "Compartir esta app", "Compartilhar este app", "Diese App teilen", "Partager cette application",
+  "Bagikan aplikasi ini", "Chia sẻ ứng dụng này")
+K("settings_share_sub",
+  "Tell a friend about this app", "친구에게 이 앱을 소개해 보세요", "友だちにこのアプリを紹介", "向朋友介紹這個應用程式",
+  "Cuéntaselo a un amigo", "Conte a um amigo", "Freunden diese App empfehlen",
+  "Parlez de cette application à un ami", "Ceritakan aplikasi ini kepada teman", "Giới thiệu ứng dụng này cho bạn bè")
+K("settings_more_apps_title",
+  "See the developer's other apps", "개발자의 다른 앱 보기", "開発者の他のアプリを見る", "查看開發者的其他應用程式",
+  "Ver otras apps del desarrollador", "Ver outros apps do desenvolvedor", "Weitere Apps des Entwicklers ansehen",
+  "Voir les autres applications du développeur", "Lihat aplikasi lain dari pengembang", "Xem các ứng dụng khác của nhà phát triển")
+K("settings_more_apps_sub",
+  "Browse more apps by the developer", "만든 사람의 다른 앱을 둘러보세요", "開発者が作った他のアプリを見る", "逛逛開發者製作的其他應用程式",
+  "Explora más apps del desarrollador", "Explore mais apps do desenvolvedor", "Weitere Apps des Entwicklers entdecken",
+  "Parcourir d'autres applications du développeur", "Jelajahi aplikasi lain buatan pengembang", "Khám phá các ứng dụng khác của nhà phát triển")
+K("share_chooser_title",
+  "Share this app", "앱 공유하기", "アプリを共有", "分享應用程式",
+  "Compartir app", "Compartilhar app", "App teilen", "Partager l'application",
+  "Bagikan aplikasi", "Chia sẻ ứng dụng")
+K("share_app_desc",
+  "A stock study note that screens 8 uptrend conditions and the VCP contraction pattern",
+  "8대 상승 추세 조건과 VCP 수축 패턴으로 종목을 골라 주는 투자 학습 노트",
+  "8つの上昇トレンド条件とVCP収縮パターンで銘柄を選ぶ投資学習ノート",
+  "以8大上升趨勢條件與VCP收縮型態篩選個股的投資學習筆記",
+  "Nota de estudio bursátil que filtra 8 condiciones de tendencia alcista y el patrón de contracción VCP",
+  "Nota de estudo de ações que filtra 8 condições de tendência de alta e o padrão de contração VCP",
+  "Börsen-Lernnotiz, die Aktien nach 8 Aufwärtstrend-Bedingungen und dem VCP-Kontraktionsmuster filtert",
+  "Note d'étude boursière qui filtre 8 conditions de tendance haussière et le motif de contraction VCP",
+  "Catatan belajar saham yang menyaring 8 kondisi tren naik dan pola kontraksi VCP",
+  "Sổ tay học đầu tư chứng khoán lọc cổ phiếu theo 8 điều kiện xu hướng tăng và mô hình co hẹp VCP")
+K("toast_share_failed",
+  "No app found to share with", "공유할 앱을 찾을 수 없어요", "共有できるアプリが見つかりません", "找不到可分享的應用程式",
+  "No se encontró una app para compartir", "Nenhum app encontrado para compartilhar", "Keine App zum Teilen gefunden",
+  "Aucune application trouvée pour partager", "Tidak ada aplikasi untuk berbagi", "Không tìm thấy ứng dụng để chia sẻ")
+K("toast_browser_failed",
+  "Couldn't open a browser", "브라우저를 열 수 없어요", "ブラウザを開けません", "無法開啟瀏覽器",
+  "No se pudo abrir el navegador", "Não foi possível abrir o navegador", "Browser konnte nicht geöffnet werden",
+  "Impossible d'ouvrir un navigateur", "Tidak dapat membuka browser", "Không thể mở trình duyệt")
+
 # ───────────── 기본 strings.xml 에만 두는 비번역 항목 (단위·버전·광고 ID) ─────────────
 NON_TRANSLATABLE = {
     # 2026-12-31 AdMob 에서 발급한 'VCP Breakout Note' 실제 배너 광고 단위(banner_main).
     "admob_banner_unit_id": "ca-app-pub-4656291081553950/8804630546",
-    "app_version_label": "v1.0.3",
+    "app_version_label": "v1.0.4",
     "unit_kr": "원",
     "unit_jp": "円",
     "unit_us": "$",

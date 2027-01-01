@@ -1,10 +1,12 @@
 package com.jootaanim.vcpnote
 
+import android.content.ActivityNotFoundException
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -17,6 +19,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
@@ -81,7 +84,25 @@ fun ContactScreen(onClose: () -> Unit, onOpenUrl: (String) -> Unit) {
                 .padding(bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            FinCard {
+            // 가이드 14번 — 문의하기 / 앱 정보 화면(설정 역할)의 제일 상단(첫 카드).
+            // 앱 공유하기 · 개발자의 다른 앱 보기.
+            FinCard(padding = 8.dp, modifier = Modifier.testTag("contact_share_card")) {
+                ShareActionRow(
+                    title = stringResource(R.string.settings_share_title),
+                    sub = stringResource(R.string.settings_share_sub),
+                    tag = "btn_share_app",
+                    onClick = { shareApp(context) },
+                )
+                BoxDivider()
+                ShareActionRow(
+                    title = stringResource(R.string.settings_more_apps_title),
+                    sub = stringResource(R.string.settings_more_apps_sub),
+                    tag = "btn_more_apps",
+                    onClick = { openDeveloperApps(context) },
+                )
+            }
+
+            FinCard(modifier = Modifier.testTag("contact_operator_card")) {
                 Text(
                     text = stringResource(R.string.contact_operator_label),
                     color = c.sub,
@@ -221,6 +242,27 @@ private fun BoxDivider() {
 }
 
 @Composable
+private fun ShareActionRow(title: String, sub: String, tag: String, onClick: () -> Unit) {
+    val c = finColors
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .testTag(tag)
+            .padding(horizontal = 12.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(text = title, color = c.text, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(2.dp))
+            Text(text = sub, color = c.sub, fontSize = 12.5.sp, lineHeight = 18.sp)
+        }
+        Spacer(Modifier.width(8.dp))
+        Text(text = "↗", color = c.sub, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+    }
+}
+
+@Composable
 private fun LinkRow(label: String, title: String, url: String, onOpenUrl: (String) -> Unit, tag: String) {
     val c = finColors
     Row(
@@ -239,6 +281,44 @@ private fun LinkRow(label: String, title: String, url: String, onOpenUrl: (Strin
             Text(text = url, color = c.blue, fontSize = 12.sp)
         }
         Text(text = "↗", color = c.sub, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+    }
+}
+
+/**
+ * 가이드 14번 — 앱 공유하기.
+ * 시스템 공유 시트(ACTION_SEND · text/plain)로 앱 이름·간단 소개·Play 스토어 링크를 공유한다.
+ */
+fun shareApp(context: Context) {
+    val appName = context.getString(R.string.app_name)
+    val desc = context.getString(R.string.share_app_desc)
+    val message = "$appName\n$desc\n${AppInfo.PLAY_STORE_URL}"
+    val send = Intent(Intent.ACTION_SEND).apply {
+        type = "text/plain"
+        putExtra(Intent.EXTRA_SUBJECT, appName)
+        putExtra(Intent.EXTRA_TEXT, message)
+    }
+    try {
+        val chooser = Intent.createChooser(send, context.getString(R.string.share_chooser_title)).apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
+        context.startActivity(chooser)
+    } catch (_: ActivityNotFoundException) {
+        Toast.makeText(context, R.string.toast_share_failed, Toast.LENGTH_SHORT).show()
+    }
+}
+
+/**
+ * 가이드 14번 — 개발자의 다른 앱 보기.
+ * ACTION_VIEW 로 개발자 페이지(https://jootaanim.github.io/)를 연다.
+ */
+fun openDeveloperApps(context: Context) {
+    try {
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(AppInfo.DEVELOPER_APPS_URL)).apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
+        context.startActivity(intent)
+    } catch (_: ActivityNotFoundException) {
+        Toast.makeText(context, R.string.toast_browser_failed, Toast.LENGTH_SHORT).show()
     }
 }
 

@@ -31,7 +31,7 @@ import java.io.FileOutputStream
 
 /**
  * Robolectric API 35 · 1080×1920(xhdpi 360×640dp) 환경에서 핵심 화면을 실제로 렌더해 PNG 로 저장한다.
- * 저장 위치: downloads/vcp-note-store-v1.0.3/screenshots/
+ * 저장 위치: downloads/vcp-note-store-v1.0.4/screenshots/
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "ko-w360dp-h640dp-xxhdpi")
@@ -48,7 +48,7 @@ class ScreenshotRenderTest {
             val env = System.getenv("SCREENSHOT_OUT_DIR")
             val candidates = listOfNotNull(
                 env?.takeIf { it.isNotBlank() }?.let { File(it) },
-                File("/workspace/downloads/vcp-note-store-v1.0.3/screenshots")
+                File("/workspace/downloads/vcp-note-store-v1.0.4/screenshots")
                     .takeIf { File("/workspace/downloads").isDirectory },
                 File("build/screenshots"),
             )
@@ -357,6 +357,19 @@ class ScreenshotRenderTest {
             compose.onAllNodesWithTag("bt_round_dialog").fetchSemanticsNodes().isNotEmpty(),
         )
         captureWithDialog("02_bt_picker_open.png")
+    }
+
+    /** v1.0.4 — 문의하기 / 앱 정보(설정 역할) 제일 상단 카드: 앱 공유하기 · 개발자의 다른 앱 보기. */
+    @Test
+    fun render_v104_contactShareTopScreenshot() {
+        tap("btn_info")
+        compose.waitForIdle()
+        compose.onNodeWithTag("contact_screen").assertIsDisplayed()
+        compose.onNodeWithTag("contact_share_card").assertIsDisplayed()
+        val share = compose.onNodeWithTag("contact_share_card").getUnclippedBoundsInRoot()
+        val operator = compose.onNodeWithTag("contact_operator_card").getUnclippedBoundsInRoot()
+        assertTrue("공유 카드가 운영자 카드보다 위", share.top < operator.top)
+        capture("01_contact_share_top.png")
     }
 
     @Test

@@ -7,6 +7,12 @@ object AppInfo {
     const val CONTACT_URL = "https://jootaanim.github.io/vcp-note/contact.html"
     const val PRIVACY_URL = "https://jootaanim.github.io/vcp-note/privacy-policy.html"
     const val MARKET_URL_PREFIX = "https://jootaanim.github.io/vcp-note/"
+
+    /** 앱 공유하기 메시지에 붙는 Play 스토어 링크. */
+    const val PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.jootaanim.vcpnote"
+
+    /** 개발자의 다른 앱 보기 버튼이 여는 개발자 페이지. */
+    const val DEVELOPER_APPS_URL = "https://jootaanim.github.io/"
 }
 
 object AppData {

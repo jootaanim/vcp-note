@@ -269,4 +269,12 @@
     <string name="bt_round_next">Nächste Runde</string>
     <string name="bt_round_dialog_close">Schließen</string>
     <string name="bt_round_retention_note">Die neuesten 15 Runden werden gespeichert; darüber hinaus wird die älteste automatisch entfernt.</string>
+    <string name="settings_share_title">Diese App teilen</string>
+    <string name="settings_share_sub">Freunden diese App empfehlen</string>
+    <string name="settings_more_apps_title">Weitere Apps des Entwicklers ansehen</string>
+    <string name="settings_more_apps_sub">Weitere Apps des Entwicklers entdecken</string>
+    <string name="share_chooser_title">App teilen</string>
+    <string name="share_app_desc">Börsen-Lernnotiz, die Aktien nach 8 Aufwärtstrend-Bedingungen und dem VCP-Kontraktionsmuster filtert</string>
+    <string name="toast_share_failed">Keine App zum Teilen gefunden</string>
+    <string name="toast_browser_failed">Browser konnte nicht geöffnet werden</string>
 </resources>
