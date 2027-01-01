@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:33:29+09:00",
+  "generatedAt": "2027-01-02T02:00:44+09:00",
   "source": "Yahoo Finance chart API v8 (interval=1d, range=1y), instrumentType=EQUITY only",
   "rule": "8대 추세 조건: ①주가>150·200일선 ②150>200일선 ③200일선 1개월 상승 ④50>150·200일선 ⑤주가>50일선 ⑥52주 저가 대비 +30% ⑦52주 고가 대비 −25% 이내 ⑧6·12개월 수익률 모두 양수. VCP: 최근 65거래일 지그재그 스윙에서 최근 2~3개 수축 파동이 갈수록 좁아지고(최종 ≤12%), 거래량 수축비(5일 평균÷50일 평균) ≤ 0.85, 종가가 피봇 −10%~+3% 안 = 완벽 충족(PERFECT), 그 밖의 후보 = 관심 관찰(NEAR). 손절가=마지막 수축 저점(최대 −7.5%), 목표가=피봇+3R.",
   "markets": {
@@ -15,7 +15,7 @@
       "candidatesCount": 89,
       "analyzedCount": 89,
       "qualifiedCount": 6,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "028050",
@@ -144,7 +144,7 @@
       "candidatesCount": 97,
       "analyzedCount": 96,
       "qualifiedCount": 22,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "8001",
@@ -577,7 +577,7 @@
       "candidatesCount": 132,
       "analyzedCount": 130,
       "qualifiedCount": 21,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "CTAS",
@@ -991,7 +991,7 @@
       "candidatesCount": 65,
       "analyzedCount": 64,
       "qualifiedCount": 8,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "2615",
@@ -1158,7 +1158,7 @@
       "candidatesCount": 67,
       "analyzedCount": 55,
       "qualifiedCount": 4,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "TUPY3",
@@ -1249,7 +1249,7 @@
       "candidatesCount": 50,
       "analyzedCount": 49,
       "qualifiedCount": 13,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "BAYN",
@@ -1501,46 +1501,27 @@
       ]
     },
     "FR": {
-      "asOfDate": "2026-12-30",
+      "asOfDate": "2026-12-31",
       "asOfBasis": "prev_close",
       "session": "closed",
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 46개 중 45개 분석 · 충족 11종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "note": "후보 46개 중 45개 분석 · 충족 8종목 · 조회 불가 1개 · 직전 확정 종가 기준",
       "candidatesCount": 46,
       "analyzedCount": 45,
-      "qualifiedCount": 11,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "qualifiedCount": 8,
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
-        {
-          "ticker": "DSY",
-          "name": "Dassault Systèmes",
-          "price": 23.97,
-          "changePct": 0.63,
-          "pivot": 23.23,
-          "stopPrice": 22.48,
-          "targetPrice": 25.48,
-          "volRatio": 0.32,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            4.6,
-            6.5,
-            3.2
-          ],
-          "rsScore": 13.0,
-          "reason": "8/8 추세 조건 / 수축 4.6%→6.5%→3.2% / 거래량 수축 0.32x / 피봇 돌파 +3.1% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
-        },
         {
           "ticker": "OR",
           "name": "L'Oréal",
-          "price": 453.5,
-          "changePct": 0.45,
+          "price": 452.5,
+          "changePct": -0.22,
           "pivot": 465.4,
           "stopPrice": 444.45,
           "targetPrice": 528.25,
-          "volRatio": 0.34,
+          "volRatio": 0.3,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1548,18 +1529,18 @@
             4.0,
             4.5
           ],
-          "rsScore": 21.8,
-          "reason": "8/8 추세 조건 / 수축 5.0%→4.0%→4.5% / 거래량 수축 0.34x / 피봇까지 +2.6% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 22.9,
+          "reason": "8/8 추세 조건 / 수축 5.0%→4.0%→4.5% / 거래량 수축 0.30x / 피봇까지 +2.9% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "PUB",
           "name": "Publicis Groupe",
-          "price": 105.65,
-          "changePct": 0.28,
+          "price": 105.45,
+          "changePct": -0.19,
           "pivot": 107.0,
           "stopPrice": 99.96,
           "targetPrice": 128.12,
-          "volRatio": 0.34,
+          "volRatio": 0.32,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1567,37 +1548,18 @@
             5.3,
             6.6
           ],
-          "rsScore": 20.5,
-          "reason": "8/8 추세 조건 / 수축 3.0%→5.3%→6.6% / 거래량 수축 0.34x / 피봇까지 +1.3% / 수축 파동이 갈수록 좁아지지 않음"
-        },
-        {
-          "ticker": "ERF",
-          "name": "Eurofins Scientific",
-          "price": 94.62,
-          "changePct": 0.23,
-          "pivot": 93.8,
-          "stopPrice": 89.04,
-          "targetPrice": 108.08,
-          "volRatio": 0.36,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            3.7,
-            5.9,
-            5.1
-          ],
-          "rsScore": 37.6,
-          "reason": "8/8 추세 조건 / 수축 3.7%→5.9%→5.1% / 거래량 수축 0.36x / 피봇 돌파 +0.9% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 20.9,
+          "reason": "8/8 추세 조건 / 수축 3.0%→5.3%→6.6% / 거래량 수축 0.32x / 피봇까지 +1.5% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "SAN",
           "name": "Sanofi",
-          "price": 100.56,
-          "changePct": 0.06,
+          "price": 100.78,
+          "changePct": 0.22,
           "pivot": 99.55,
           "stopPrice": 95.84,
           "targetPrice": 110.68,
-          "volRatio": 0.36,
+          "volRatio": 0.33,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1605,37 +1567,18 @@
             3.6,
             3.7
           ],
-          "rsScore": 27.3,
-          "reason": "8/8 추세 조건 / 수축 8.2%→3.6%→3.7% / 거래량 수축 0.36x / 피봇 돌파 +1.0% / 수축 파동이 갈수록 좁아지지 않음"
-        },
-        {
-          "ticker": "AI",
-          "name": "Air Liquide",
-          "price": 186.44,
-          "changePct": 0.24,
-          "pivot": 196.2,
-          "stopPrice": 181.48,
-          "targetPrice": 240.36,
-          "volRatio": 0.37,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            3.3,
-            4.6,
-            8.2
-          ],
-          "rsScore": 20.1,
-          "reason": "8/8 추세 조건 / 수축 3.3%→4.6%→8.2% / 거래량 수축 0.37x / 피봇까지 +5.2% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 26.3,
+          "reason": "8/8 추세 조건 / 수축 8.2%→3.6%→3.7% / 거래량 수축 0.33x / 피봇 돌파 +1.2% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "CS",
           "name": "AXA",
-          "price": 49.08,
-          "changePct": 0.25,
+          "price": 49.02,
+          "changePct": -0.12,
           "pivot": 47.94,
           "stopPrice": 45.61,
           "targetPrice": 54.93,
-          "volRatio": 0.41,
+          "volRatio": 0.33,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1643,37 +1586,37 @@
             5.3,
             4.9
           ],
-          "rsScore": 17.1,
-          "reason": "8/8 추세 조건 / 수축 4.1%→5.3%→4.9% / 거래량 수축 0.41x / 피봇 돌파 +2.3% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 17.2,
+          "reason": "8/8 추세 조건 / 수축 4.1%→5.3%→4.9% / 거래량 수축 0.33x / 피봇 돌파 +2.2% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
-          "ticker": "AIR",
-          "name": "Airbus",
-          "price": 209.55,
-          "changePct": 0.29,
-          "pivot": 207.3,
-          "stopPrice": 200.6,
-          "targetPrice": 227.4,
-          "volRatio": 0.41,
+          "ticker": "ERF",
+          "name": "Eurofins Scientific",
+          "price": 94.68,
+          "changePct": 0.06,
+          "pivot": 93.8,
+          "stopPrice": 89.04,
+          "targetPrice": 108.08,
+          "volRatio": 0.37,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
             3.7,
-            5.6,
-            3.2
+            5.9,
+            5.1
           ],
-          "rsScore": 0.1,
-          "reason": "8/8 추세 조건 / 수축 3.7%→5.6%→3.2% / 거래량 수축 0.41x / 피봇 돌파 +1.1% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 37.3,
+          "reason": "8/8 추세 조건 / 수축 3.7%→5.9%→5.1% / 거래량 수축 0.37x / 피봇 돌파 +0.9% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "SCR",
           "name": "SCOR",
-          "price": 39.28,
-          "changePct": -0.91,
+          "price": 39.26,
+          "changePct": -0.05,
           "pivot": 38.32,
           "stopPrice": 36.68,
           "targetPrice": 43.24,
-          "volRatio": 0.53,
+          "volRatio": 0.47,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1681,18 +1624,18 @@
             3.7,
             4.3
           ],
-          "rsScore": 34.4,
-          "reason": "8/8 추세 조건 / 수축 5.1%→3.7%→4.3% / 거래량 수축 0.53x / 피봇 돌파 +2.4% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 34.3,
+          "reason": "8/8 추세 조건 / 수축 5.1%→3.7%→4.3% / 거래량 수축 0.47x / 피봇 돌파 +2.4% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "SW",
           "name": "Sodexo",
-          "price": 62.4,
-          "changePct": -0.24,
+          "price": 62.2,
+          "changePct": -0.32,
           "pivot": 65.45,
           "stopPrice": 60.65,
           "targetPrice": 79.85,
-          "volRatio": 0.63,
+          "volRatio": 0.48,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1700,18 +1643,18 @@
             6.0,
             7.3
           ],
-          "rsScore": 31.8,
-          "reason": "8/8 추세 조건 / 수축 3.5%→6.0%→7.3% / 거래량 수축 0.63x / 피봇까지 +4.9% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 31.4,
+          "reason": "8/8 추세 조건 / 수축 3.5%→6.0%→7.3% / 거래량 수축 0.48x / 피봇까지 +5.2% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "TTE",
           "name": "TotalEnergies",
-          "price": 80.69,
-          "changePct": 0.25,
+          "price": 80.45,
+          "changePct": -0.3,
           "pivot": 76.43,
           "stopPrice": 72.94,
           "targetPrice": 86.9,
-          "volRatio": 0.51,
+          "volRatio": 0.52,
           "match": "NEAR",
           "conditions": 7,
           "contractions": [
@@ -1719,33 +1662,33 @@
             6.3,
             4.6
           ],
-          "rsScore": 36.0,
-          "reason": "7/8 추세 조건 / 수축 8.8%→6.3%→4.6% / 거래량 수축 0.51x / 피봇 돌파 +5.3% / 추세 조건 1개 미충족, 피봇에서 멀어짐"
+          "rsScore": 37.7,
+          "reason": "7/8 추세 조건 / 수축 8.8%→6.3%→4.6% / 거래량 수축 0.52x / 피봇 돌파 +5.0% / 추세 조건 1개 미충족, 피봇에서 멀어짐"
         }
       ]
     },
     "ES": {
-      "asOfDate": "2026-12-30",
+      "asOfDate": "2026-12-31",
       "asOfBasis": "prev_close",
       "session": "closed",
       "status": "ok",
       "stale": false,
       "lastError": null,
-      "note": "후보 36개 중 35개 분석 · 충족 5종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "note": "후보 36개 중 35개 분석 · 충족 6종목 · 조회 불가 1개 · 직전 확정 종가 기준",
       "candidatesCount": 36,
       "analyzedCount": 35,
-      "qualifiedCount": 5,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "qualifiedCount": 6,
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "REP",
           "name": "Repsol",
-          "price": 28.95,
-          "changePct": 0.84,
+          "price": 29.45,
+          "changePct": 1.73,
           "pivot": 27.07,
           "stopPrice": 25.55,
           "targetPrice": 31.63,
-          "volRatio": 0.33,
+          "volRatio": 0.32,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1753,18 +1696,18 @@
             10.5,
             5.6
           ],
-          "rsScore": 57.1,
-          "reason": "8/8 추세 조건 / 수축 7.5%→10.5%→5.6% / 거래량 수축 0.33x / 피봇 돌파 +6.5% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+          "rsScore": 62.1,
+          "reason": "8/8 추세 조건 / 수축 7.5%→10.5%→5.6% / 거래량 수축 0.32x / 피봇 돌파 +8.1% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
         },
         {
           "ticker": "IDR",
           "name": "Indra Sistemas",
-          "price": 72.62,
-          "changePct": 0.3,
+          "price": 72.3,
+          "changePct": -0.44,
           "pivot": 69.6,
           "stopPrice": 65.76,
           "targetPrice": 81.12,
-          "volRatio": 0.37,
+          "volRatio": 0.33,
           "match": "NEAR",
           "conditions": 8,
           "contractions": [
@@ -1772,14 +1715,33 @@
             4.6,
             5.5
           ],
-          "rsScore": 36.4,
-          "reason": "8/8 추세 조건 / 수축 4.6%→4.6%→5.5% / 거래량 수축 0.37x / 피봇 돌파 +4.2% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+          "rsScore": 31.6,
+          "reason": "8/8 추세 조건 / 수축 4.6%→4.6%→5.5% / 거래량 수축 0.33x / 피봇 돌파 +3.7% / 수축 파동이 갈수록 좁아지지 않음, 피봇에서 멀어짐"
+        },
+        {
+          "ticker": "ELE",
+          "name": "Endesa",
+          "price": 44.06,
+          "changePct": -0.77,
+          "pivot": 45.62,
+          "stopPrice": 42.69,
+          "targetPrice": 54.41,
+          "volRatio": 0.36,
+          "match": "NEAR",
+          "conditions": 8,
+          "contractions": [
+            6.2,
+            5.4,
+            6.4
+          ],
+          "rsScore": 28.3,
+          "reason": "8/8 추세 조건 / 수축 6.2%→5.4%→6.4% / 거래량 수축 0.36x / 피봇까지 +3.5% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "IBE",
           "name": "Iberdrola",
-          "price": 23.82,
-          "changePct": 0.0,
+          "price": 23.75,
+          "changePct": -0.29,
           "pivot": 24.19,
           "stopPrice": 22.78,
           "targetPrice": 28.42,
@@ -1791,37 +1753,18 @@
             5.4,
             5.8
           ],
-          "rsScore": 21.7,
-          "reason": "8/8 추세 조건 / 수축 3.9%→5.4%→5.8% / 거래량 수축 0.38x / 피봇까지 +1.6% / 수축 파동이 갈수록 좁아지지 않음"
-        },
-        {
-          "ticker": "ELE",
-          "name": "Endesa",
-          "price": 44.4,
-          "changePct": 0.38,
-          "pivot": 45.62,
-          "stopPrice": 42.69,
-          "targetPrice": 54.41,
-          "volRatio": 0.42,
-          "match": "NEAR",
-          "conditions": 8,
-          "contractions": [
-            6.2,
-            5.4,
-            6.4
-          ],
-          "rsScore": 30.6,
-          "reason": "8/8 추세 조건 / 수축 6.2%→5.4%→6.4% / 거래량 수축 0.42x / 피봇까지 +2.7% / 수축 파동이 갈수록 좁아지지 않음"
+          "rsScore": 20.2,
+          "reason": "8/8 추세 조건 / 수축 3.9%→5.4%→5.8% / 거래량 수축 0.38x / 피봇까지 +1.9% / 수축 파동이 갈수록 좁아지지 않음"
         },
         {
           "ticker": "NTGY",
           "name": "Naturgy",
-          "price": 31.7,
-          "changePct": -0.13,
+          "price": 31.6,
+          "changePct": -0.32,
           "pivot": 32.4,
           "stopPrice": 30.94,
           "targetPrice": 36.78,
-          "volRatio": 0.27,
+          "volRatio": 0.24,
           "match": "NEAR",
           "conditions": 7,
           "contractions": [
@@ -1829,8 +1772,27 @@
             4.9,
             4.5
           ],
-          "rsScore": 21.1,
-          "reason": "7/8 추세 조건 / 수축 5.2%→4.9%→4.5% / 거래량 수축 0.27x / 피봇까지 +2.2% / 추세 조건 1개 미충족"
+          "rsScore": 20.7,
+          "reason": "7/8 추세 조건 / 수축 5.2%→4.9%→4.5% / 거래량 수축 0.24x / 피봇까지 +2.5% / 추세 조건 1개 미충족"
+        },
+        {
+          "ticker": "TRE",
+          "name": "Técnicas Reunidas",
+          "price": 36.32,
+          "changePct": -0.11,
+          "pivot": 35.44,
+          "stopPrice": 34.3,
+          "targetPrice": 38.86,
+          "volRatio": 0.73,
+          "match": "NEAR",
+          "conditions": 7,
+          "contractions": [
+            6.5,
+            4.8,
+            3.2
+          ],
+          "rsScore": 22.9,
+          "reason": "7/8 추세 조건 / 수축 6.5%→4.8%→3.2% / 거래량 수축 0.73x / 피봇 돌파 +2.4% / 추세 조건 1개 미충족"
         }
       ]
     },
@@ -1845,7 +1807,7 @@
       "candidatesCount": 58,
       "analyzedCount": 58,
       "qualifiedCount": 1,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "INDF",
@@ -1871,7 +1833,7 @@
     "VN": {
       "asOfDate": "2026-12-31",
       "asOfBasis": "prev_close",
-      "session": "open",
+      "session": "closed",
       "status": "ok",
       "stale": false,
       "lastError": null,
@@ -1879,7 +1841,7 @@
       "candidatesCount": 63,
       "analyzedCount": 56,
       "qualifiedCount": 3,
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "picks": [
         {
           "ticker": "VJC",
@@ -1948,7 +1910,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 132개 중 130개 분석 · 충족 21종목 · 조회 불가 2개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 132,
       "qualifiedCount": 21,
       "picks": [
@@ -2340,7 +2302,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 65개 중 64개 분석 · 충족 8종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 65,
       "qualifiedCount": 8,
       "picks": [
@@ -2497,8 +2459,8 @@
       "market": "FR",
       "asOfDate": "2026-12-31",
       "source": "scan",
-      "note": "후보 46개 중 45개 분석 · 충족 8종목 · 조회 불가 1개 · 당일 종가 반영",
-      "updatedAt": "2027-01-01T06:30:53+09:00",
+      "note": "후보 46개 중 45개 분석 · 충족 8종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 46,
       "qualifiedCount": 8,
       "picks": [
@@ -2655,8 +2617,8 @@
       "market": "ES",
       "asOfDate": "2026-12-31",
       "source": "scan",
-      "note": "후보 36개 중 35개 분석 · 충족 6종목 · 조회 불가 1개 · 당일 종가 반영",
-      "updatedAt": "2027-01-01T06:30:53+09:00",
+      "note": "후보 36개 중 35개 분석 · 충족 6종목 · 조회 불가 1개 · 직전 확정 종가 기준",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 36,
       "qualifiedCount": 6,
       "picks": [
@@ -2778,7 +2740,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 63개 중 56개 분석 · 충족 3종목 · 조회 불가 7개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 63,
       "qualifiedCount": 3,
       "picks": [
@@ -2846,7 +2808,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 89개 중 89개 분석 · 충족 6종목 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 89,
       "qualifiedCount": 6,
       "picks": [
@@ -2968,7 +2930,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 97개 중 96개 분석 · 충족 22종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 97,
       "qualifiedCount": 22,
       "picks": [
@@ -4056,7 +4018,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 67개 중 55개 분석 · 충족 4종목 · 조회 불가 12개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 67,
       "qualifiedCount": 4,
       "picks": [
@@ -4142,7 +4104,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 50개 중 49개 분석 · 충족 13종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 50,
       "qualifiedCount": 13,
       "picks": [
@@ -4593,7 +4555,50 @@
           "match": "NEAR"
         }
       ],
-      "track": [],
+      "track": [
+        {
+          "date": "2026-12-31",
+          "close": [
+            23.91,
+            452.5,
+            105.45,
+            94.68,
+            100.78,
+            185.84,
+            49.02,
+            209.45,
+            39.26,
+            62.2,
+            80.45
+          ],
+          "high": [
+            23.97,
+            452.5,
+            105.45,
+            94.9,
+            100.78,
+            186.1,
+            49.02,
+            209.45,
+            39.32,
+            62.2,
+            80.75
+          ],
+          "low": [
+            23.8,
+            449.2,
+            104.85,
+            94.42,
+            100.02,
+            185.64,
+            48.76,
+            207.3,
+            39.12,
+            61.8,
+            80.22
+          ]
+        }
+      ],
       "round": 5
     },
     {
@@ -4697,7 +4702,32 @@
           "match": "NEAR"
         }
       ],
-      "track": [],
+      "track": [
+        {
+          "date": "2026-12-31",
+          "close": [
+            29.45,
+            72.3,
+            23.75,
+            44.06,
+            31.6
+          ],
+          "high": [
+            29.55,
+            72.7,
+            23.8,
+            44.23,
+            31.7
+          ],
+          "low": [
+            29.2,
+            72.12,
+            23.67,
+            44.03,
+            31.56
+          ]
+        }
+      ],
       "round": 5
     },
     {
@@ -4706,7 +4736,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 58개 중 58개 분석 · 충족 1종목뿐 — 억지로 채우지 않음 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-01T16:33:29+09:00",
+      "updatedAt": "2027-01-02T02:00:44+09:00",
       "candidatesCount": 58,
       "qualifiedCount": 1,
       "picks": [
