@@ -277,4 +277,5 @@
     <string name="share_app_desc">Sổ tay học đầu tư chứng khoán lọc cổ phiếu theo 8 điều kiện xu hướng tăng và mô hình co hẹp VCP</string>
     <string name="toast_share_failed">Không tìm thấy ứng dụng để chia sẻ</string>
     <string name="toast_browser_failed">Không thể mở trình duyệt</string>
+    <string name="tab_info">Thông tin</string>
 </resources>

@@ -277,4 +277,5 @@
     <string name="share_app_desc">Börsen-Lernnotiz, die Aktien nach 8 Aufwärtstrend-Bedingungen und dem VCP-Kontraktionsmuster filtert</string>
     <string name="toast_share_failed">Keine App zum Teilen gefunden</string>
     <string name="toast_browser_failed">Browser konnte nicht geöffnet werden</string>
+    <string name="tab_info">App-Info</string>
 </resources>

@@ -33,8 +33,8 @@ import org.robolectric.shadows.ShadowToast
 import java.io.File
 
 /**
- * v1.0.4 (가이드 14번) 검증.
- * - 문의하기 / 앱 정보(설정 역할) 화면의 제일 상단(첫 카드)에 `앱 공유하기` · `개발자의 다른 앱 보기`
+ * v1.0.4~v1.0.5 (가이드 14번) 검증 — 하단 `앱정보` 탭(v1.0.5).
+ * - 문의하기 / 앱 정보(설정 역할, 하단 `앱정보` 탭)의 제일 상단(첫 카드)에 `앱 공유하기` · `개발자의 다른 앱 보기`
  * - `앱 공유하기`: ACTION_SEND(text/plain) 시스템 공유 시트 — 앱 이름·간단 소개·Play 스토어 링크
  * - `개발자의 다른 앱 보기`: ACTION_VIEW — https://jootaanim.github.io/
  * - 두 버튼 모두 ActivityNotFoundException 안전 처리(토스트)
@@ -117,7 +117,7 @@ class Rule14Test {
 
     @Test
     fun contactScreen_shareCardIsTheVeryFirstCardAtTop() {
-        click("btn_info")
+        click("tab_info")
         compose.onNodeWithTag("contact_screen").assertIsDisplayed()
 
         val shareCard = compose.onNodeWithTag("contact_share_card")
@@ -158,7 +158,7 @@ class Rule14Test {
 
     @Test
     fun shareButton_opensChooserWithActionSendTextAndExactStoreUrl() {
-        click("btn_info")
+        click("tab_info")
         click("btn_share_app")
 
         val chooser = shadowOf(compose.activity).nextStartedActivity
@@ -186,7 +186,7 @@ class Rule14Test {
 
     @Test
     fun moreAppsButton_opensActionViewToDeveloperPage() {
-        click("btn_info")
+        click("tab_info")
         click("btn_more_apps")
 
         val started = shadowOf(compose.activity).nextStartedActivity
@@ -202,7 +202,7 @@ class Rule14Test {
 
     @Test
     fun shareAndMoreApps_whenNoActivityExists_showsToastWithoutCrash() {
-        click("btn_info")
+        click("tab_info")
         shadowOf(ctx as android.app.Application).checkActivities(true)
         try {
             click("btn_share_app")

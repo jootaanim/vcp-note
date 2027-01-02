@@ -50,7 +50,9 @@ internal object AdBannerTestOverride {
  * 루트의 세로 3단 구조 [본문(weight 1) / 배너 슬롯(wrapContent) / 하단 탭바(wrapContent)] 에서
  * 가운데 전용 줄을 차지한다. 로드 전·실패 시에는 높이 0(접힘)이라 자리를 차지하지 않고,
  * 로드되면 배너 높이만큼 본문이 줄어들 뿐 본문·탭바를 절대 가리지 않는다.
- * 무료 + AdMob 광고 전용 앱(v1.0.4 — 인앱 결제 없음).
+ * 무료 + AdMob 광고 전용 앱(v1.0.5 — 인앱 결제 없음).
+ * v1.0.5 — 가이드 13번: MobileAds 초기화 호출 직전에 `AdSafety.configureThenInitialize` 로
+ * 전역 RequestConfiguration 의 최대 광고 콘텐츠 등급을 전체이용가(G)로 잠근다(18세 이상 성인 광고 제외).
  */
 @Composable
 fun AdBannerSlot(modifier: Modifier = Modifier) {
@@ -64,7 +66,8 @@ fun AdBannerSlot(modifier: Modifier = Modifier) {
         val skip = isAdTestEnvironment() || AdBannerTestOverride.forceLoaded
         if (!skip) {
             try {
-                MobileAds.initialize(context.applicationContext) {}
+                // 규칙 13 — initialize 호출 '직전'에 최대 광고 콘텐츠 등급을 G(전체이용가)로 설정한다.
+                AdSafety.configureThenInitialize(initialize = { MobileAds.initialize(context.applicationContext) {} })
                 val widthDp = context.resources.configuration.screenWidthDp
                 val view = AdView(context).apply {
                     adUnitId = context.getString(R.string.admob_banner_unit_id)

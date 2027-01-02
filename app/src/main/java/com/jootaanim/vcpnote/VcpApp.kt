@@ -15,8 +15,6 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -27,7 +25,6 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -41,6 +38,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -53,6 +51,9 @@ enum class AppTab(val key: String, val labelRes: Int) {
     BACKTEST("backtest", R.string.tab_backtest),
     PRINCIPLES("principles", R.string.tab_principles),
     CALC("calc", R.string.tab_calc),
+
+    /** v1.0.5 — 하단 맨 오른쪽 `앱정보` 탭. 헤더 ⓘ 버튼(규칙 15 제거) 대신 여기에 문의·앱 정보를 모은다. */
+    INFO("info", R.string.tab_info),
 }
 
 /** 갱신 버튼의 IO 조회 결과(네트워크만 — 캐시·화면 반영은 메인 스레드에서 한다). */
@@ -75,7 +76,6 @@ fun VcpApp(
     var filter by remember { mutableStateOf(StockFilter.ALL) }
     // 표시 개수 — 저장된 값(기본 5개)을 읽어 칩 선택 시 즉시 저장한다.
     var pickCount by remember { mutableStateOf(store.pickCount()) }
-    var showContact by remember { mutableStateOf(false) }
     var checks by remember { mutableStateOf((1..VcpStore.CHECK_COUNT).map { store.isChecked(it) }) }
     var liveVersion by remember { mutableStateOf(0) }
     var refreshing by remember { mutableStateOf(false) }
@@ -184,7 +184,8 @@ fun VcpApp(
                         .testTag("content_host"),
                 ) {
                     Column(modifier = Modifier.fillMaxSize()) {
-                        AppHeader(onInfo = { showContact = true })
+                        // 규칙 15 — 헤더 오른쪽 위 i(정보) 버튼 없음. 문의·앱 정보는 하단 `앱정보` 탭에서 연다.
+                        AppHeader()
                         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
                             when (tab) {
                                 AppTab.STOCKS -> StocksScreen(
@@ -251,6 +252,7 @@ fun VcpApp(
                                     onStopChange = { calcStop = it },
                                     onResistChange = { calcResist = it },
                                 )
+                                AppTab.INFO -> AppInfoScreen(onOpenUrl = openUrl)
                             }
                         }
                     }
@@ -260,72 +262,39 @@ fun VcpApp(
                 // 3) 하단 탭바 — 본문·배너 아래 전용 줄.
                 BottomBar(current = tab, onSelect = { tab = it })
             }
-
-            if (showContact) {
-                ContactScreen(
-                    onClose = { showContact = false },
-                    onOpenUrl = openUrl,
-                )
-            }
         }
     }
 }
 
 @Composable
-private fun AppHeader(onInfo: () -> Unit) {
+private fun AppHeader() {
     val c = finColors
-    Row(
+    Column(
         modifier = Modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp, vertical = 10.dp),
-        verticalAlignment = Alignment.CenterVertically,
     ) {
-        Column(modifier = Modifier.weight(1f)) {
-            Text(
-                text = stringResource(R.string.app_name),
-                color = c.text,
-                fontSize = 22.sp,
-                fontWeight = FontWeight.ExtraBold,
-                letterSpacing = (-0.3).sp,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.testTag("header_title"),
-            )
-            Spacer(Modifier.height(2.dp))
-            // v1.0.3 — 부제가 길어도 잘리지 않게 최대 2줄까지 자연스럽게 줄바꿈한다.
-            Text(
-                text = stringResource(R.string.app_subtitle),
-                color = c.sub,
-                fontSize = 12.sp,
-                lineHeight = 15.sp,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.testTag("header_subtitle"),
-            )
-        }
-        Spacer(Modifier.width(8.dp))
-        Box(
-            modifier = Modifier
-                .size(42.dp)
-                .clip(CircleShape)
-                .background(c.card)
-                .clickable(onClick = onInfo)
-                .testTag("btn_info"),
-            contentAlignment = Alignment.Center,
-        ) {
-            InfoGlyph(color = c.text)
-        }
-    }
-}
-
-@Composable
-private fun InfoGlyph(color: Color) {
-    Canvas(modifier = Modifier.size(22.dp)) {
-        val s = size.width / 24f
-        val stroke = Stroke(width = 2f * s, cap = StrokeCap.Round, join = StrokeJoin.Round)
-        drawCircle(color = color, radius = 9f * s, center = Offset(12f * s, 12f * s), style = stroke)
-        drawLine(color, Offset(12f * s, 11f * s), Offset(12f * s, 16.5f * s), strokeWidth = 2f * s, cap = StrokeCap.Round)
-        drawCircle(color = color, radius = 1.2f * s, center = Offset(12f * s, 7.8f * s))
+        Text(
+            text = stringResource(R.string.app_name),
+            color = c.text,
+            fontSize = 22.sp,
+            fontWeight = FontWeight.ExtraBold,
+            letterSpacing = (-0.3).sp,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.testTag("header_title"),
+        )
+        Spacer(Modifier.height(2.dp))
+        // v1.0.3 — 부제가 길어도 잘리지 않게 최대 2줄까지 자연스럽게 줄바꿈한다.
+        Text(
+            text = stringResource(R.string.app_subtitle),
+            color = c.sub,
+            fontSize = 12.sp,
+            lineHeight = 15.sp,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.testTag("header_subtitle"),
+        )
     }
 }
 
@@ -357,6 +326,10 @@ private fun BottomBar(current: AppTab, onSelect: (AppTab) -> Unit) {
                         fontSize = 11.sp,
                         fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
                         maxLines = 1,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("tab_label_${t.key}"),
                     )
                 }
             }
@@ -413,6 +386,12 @@ private fun TabIcon(tab: AppTab, tint: Color) {
                         drawCircle(tint, radius = 1.15f * s, center = Offset(x * s, y * s))
                     }
                 }
+            }
+            AppTab.INFO -> {
+                // v1.0.5 — 앱정보(ⓘ) 탭 아이콘. 헤더에서 없앤 i 글리프를 탭 아이콘으로 옮겼다.
+                drawCircle(tint, radius = 9f * s, center = Offset(12f * s, 12f * s), style = stroke)
+                drawLine(tint, Offset(12f * s, 11f * s), Offset(12f * s, 16.5f * s), strokeWidth = 2f * s, cap = StrokeCap.Round)
+                drawCircle(tint, radius = 1.2f * s, center = Offset(12f * s, 7.8f * s))
             }
         }
     }

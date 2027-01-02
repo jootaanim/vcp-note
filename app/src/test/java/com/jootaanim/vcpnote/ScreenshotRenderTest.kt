@@ -31,7 +31,7 @@ import java.io.FileOutputStream
 
 /**
  * Robolectric API 35 · 1080×1920(xhdpi 360×640dp) 환경에서 핵심 화면을 실제로 렌더해 PNG 로 저장한다.
- * 저장 위치: downloads/vcp-note-store-v1.0.4/screenshots/
+ * 저장 위치: downloads/vcp-note-store-v1.0.5/screenshots/
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "ko-w360dp-h640dp-xxhdpi")
@@ -48,7 +48,7 @@ class ScreenshotRenderTest {
             val env = System.getenv("SCREENSHOT_OUT_DIR")
             val candidates = listOfNotNull(
                 env?.takeIf { it.isNotBlank() }?.let { File(it) },
-                File("/workspace/downloads/vcp-note-store-v1.0.4/screenshots")
+                File("/workspace/downloads/vcp-note-store-v1.0.5/screenshots")
                     .takeIf { File("/workspace/downloads").isDirectory },
                 File("build/screenshots"),
             )
@@ -359,17 +359,35 @@ class ScreenshotRenderTest {
         captureWithDialog("02_bt_picker_open.png")
     }
 
-    /** v1.0.4 — 문의하기 / 앱 정보(설정 역할) 제일 상단 카드: 앱 공유하기 · 개발자의 다른 앱 보기. */
+    /**
+     * v1.0.5 — 헤더 ⓘ 버튼 제거(규칙 15) · 하단 맨 오른쪽 `앱정보` 탭.
+     * ① 메인(종목) 탭: 헤더에 i 버튼이 없고 하단 탭바에 `앱정보`가 보인다.
+     * ② `앱정보` 탭: 제일 상단 첫 카드에 `앱 공유하기` · `개발자의 다른 앱 보기`.
+     */
     @Test
-    fun render_v104_contactShareTopScreenshot() {
-        tap("btn_info")
+    fun render_v105_appInfoTabScreenshots() {
+        // ① 메인 탭 — 하단에 종목·백테스트·원칙·계산기·앱정보 5개 탭, 헤더 우측 i 버튼 없음
+        runCatching { compose.onNodeWithTag("stock_card_${AppData.builtInSpec(Market.KR).picks[0].code}").performScrollTo() }
+        compose.waitForIdle()
+        scrollByDp(-200f)
+        compose.onNodeWithTag("tab_info").assertIsDisplayed()
+        compose.onNodeWithTag("tab_label_info", useUnmergedTree = true).assertIsDisplayed()
+        capture("01_main_appinfo_tab.png")
+
+        // ② 앱정보 탭 — 제일 상단 카드에 앱 공유하기 · 개발자의 다른 앱 보기
+        tap("tab_info")
         compose.waitForIdle()
         compose.onNodeWithTag("contact_screen").assertIsDisplayed()
         compose.onNodeWithTag("contact_share_card").assertIsDisplayed()
         val share = compose.onNodeWithTag("contact_share_card").getUnclippedBoundsInRoot()
         val operator = compose.onNodeWithTag("contact_operator_card").getUnclippedBoundsInRoot()
         assertTrue("공유 카드가 운영자 카드보다 위", share.top < operator.top)
-        capture("01_contact_share_top.png")
+        capture("02_appinfo_tab_top.png")
+
+        // ③ 앱정보 탭 아래쪽 — 운영자·이메일·문의/개인정보처리방침 · 면책 문구
+        runCatching { compose.onNodeWithTag("contact_disclaimer").performScrollTo() }
+        compose.waitForIdle()
+        capture("03_appinfo_tab_bottom.png")
     }
 
     @Test

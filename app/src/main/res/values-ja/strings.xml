@@ -277,4 +277,5 @@
     <string name="share_app_desc">8つの上昇トレンド条件とVCP収縮パターンで銘柄を選ぶ投資学習ノート</string>
     <string name="toast_share_failed">共有できるアプリが見つかりません</string>
     <string name="toast_browser_failed">ブラウザを開けません</string>
+    <string name="tab_info">アプリ情報</string>
 </resources>

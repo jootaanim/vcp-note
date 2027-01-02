@@ -277,4 +277,5 @@
     <string name="share_app_desc">Nota de estudio bursátil que filtra 8 condiciones de tendencia alcista y el patrón de contracción VCP</string>
     <string name="toast_share_failed">No se encontró una app para compartir</string>
     <string name="toast_browser_failed">No se pudo abrir el navegador</string>
+    <string name="tab_info">Acerca de</string>
 </resources>

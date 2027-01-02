@@ -277,4 +277,5 @@
     <string name="share_app_desc">以8大上升趨勢條件與VCP收縮型態篩選個股的投資學習筆記</string>
     <string name="toast_share_failed">找不到可分享的應用程式</string>
     <string name="toast_browser_failed">無法開啟瀏覽器</string>
+    <string name="tab_info">應用資訊</string>
 </resources>

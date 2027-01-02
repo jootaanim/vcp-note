@@ -277,4 +277,5 @@
     <string name="share_app_desc">Nota de estudo de ações que filtra 8 condições de tendência de alta e o padrão de contração VCP</string>
     <string name="toast_share_failed">Nenhum app encontrado para compartilhar</string>
     <string name="toast_browser_failed">Não foi possível abrir o navegador</string>
+    <string name="tab_info">Sobre</string>
 </resources>

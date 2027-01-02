@@ -1444,11 +1444,18 @@ K("toast_browser_failed",
   "No se pudo abrir el navegador", "Não foi possível abrir o navegador", "Browser konnte nicht geöffnet werden",
   "Impossible d'ouvrir un navigateur", "Tidak dapat membuka browser", "Không thể mở trình duyệt")
 
+# ───────────── v1.0.5 하단 `앱정보` 탭 (헤더 ⓘ 버튼 제거 · 규칙 15) ─────────────
+# 하단 탭바 5칸(360dp 기준 72dp)에서 한 줄로 잘리지 않는 짧은 라벨로 고른다.
+K("tab_info",
+  "App info", "앱정보", "アプリ情報", "應用資訊",
+  "Acerca de", "Sobre", "App-Info", "À propos",
+  "Info app", "Thông tin")
+
 # ───────────── 기본 strings.xml 에만 두는 비번역 항목 (단위·버전·광고 ID) ─────────────
 NON_TRANSLATABLE = {
     # 2026-12-31 AdMob 에서 발급한 'VCP Breakout Note' 실제 배너 광고 단위(banner_main).
     "admob_banner_unit_id": "ca-app-pub-4656291081553950/8804630546",
-    "app_version_label": "v1.0.4",
+    "app_version_label": "v1.0.5",
     "unit_kr": "원",
     "unit_jp": "円",
     "unit_us": "$",

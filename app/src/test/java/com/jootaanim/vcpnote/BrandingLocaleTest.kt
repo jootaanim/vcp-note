@@ -130,7 +130,7 @@ class BrandingLocaleTest {
             for ((k, v) in map) assertTrue("$lang/$k blank", v.isNotBlank())
         }
         assertEquals(10, locales.size)
-        assertEquals("v1.0.4", enStrings["app_version_label"])
+        assertEquals("v1.0.5", enStrings["app_version_label"])
         // 2026-12-31 AdMob 에서 발급한 실제 배너 광고 단위(banner_main)
         assertEquals("ca-app-pub-4656291081553950/8804630546", enStrings["admob_banner_unit_id"])
         // 8개 체크리스트 항목
@@ -178,21 +178,21 @@ class BrandingLocaleTest {
     }
 
     @Test
-    fun packageAndVersion_areVcpNote104() {
+    fun packageAndVersion_areVcpNote105() {
         val build = File(root, "app/build.gradle.kts").readText()
         assertTrue(build.contains("namespace = \"com.jootaanim.vcpnote\""))
         assertTrue(build.contains("applicationId = \"com.jootaanim.vcpnote\""))
-        assertTrue(build.contains("versionCode = 5\n"))
-        assertTrue(build.contains("versionName = \"1.0.4\""))
+        assertTrue(build.contains("versionCode = 6\n"))
+        assertTrue(build.contains("versionName = \"1.0.5\""))
         assertTrue(build.contains("ca-app-pub-4656291081553950~5304369239"))
-        // 문서·README·앱 버전 라벨도 1.0.4
+        // 문서·README·앱 버전 라벨도 1.0.5
         for (f in listOf("docs/index.html", "docs/privacy-policy.html", "docs/contact.html")) {
             val text = File(root, f).readText()
-            assertTrue("$f missing 1.0.4", text.contains("1.0.4"))
-            assertFalse("$f still has 1.0.3", text.contains("1.0.3"))
+            assertTrue("$f missing 1.0.5", text.contains("1.0.5"))
+            assertFalse("$f still has 1.0.4", text.contains("1.0.4"))
         }
         val readme = File(root, "README.md").readText()
-        assertTrue(readme.contains("버전 `1.0.4` (versionCode 5)"))
+        assertTrue(readme.contains("버전 `1.0.5` (versionCode 6)"))
     }
 
     @Test

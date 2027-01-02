@@ -277,4 +277,5 @@
     <string name="share_app_desc">Catatan belajar saham yang menyaring 8 kondisi tren naik dan pola kontraksi VCP</string>
     <string name="toast_share_failed">Tidak ada aplikasi untuk berbagi</string>
     <string name="toast_browser_failed">Tidak dapat membuka browser</string>
+    <string name="tab_info">Info app</string>
 </resources>

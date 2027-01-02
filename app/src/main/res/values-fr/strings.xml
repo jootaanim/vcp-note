@@ -277,4 +277,5 @@
     <string name="share_app_desc">Note d\'étude boursière qui filtre 8 conditions de tendance haussière et le motif de contraction VCP</string>
     <string name="toast_share_failed">Aucune application trouvée pour partager</string>
     <string name="toast_browser_failed">Impossible d\'ouvrir un navigateur</string>
+    <string name="tab_info">À propos</string>
 </resources>

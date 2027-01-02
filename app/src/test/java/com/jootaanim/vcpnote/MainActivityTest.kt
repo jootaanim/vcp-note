@@ -241,6 +241,10 @@ class MainActivityTest {
         assertTrue(compose.onNodeWithTag("content_host").getUnclippedBoundsInRoot().bottom <= compose.onNodeWithTag("banner_slot").getUnclippedBoundsInRoot().top + 0.5.dp)
         click("tab_calc")
         assertTrue(compose.onNodeWithTag("banner_slot").getUnclippedBoundsInRoot().bottom <= compose.onNodeWithTag("bottom_bar").getUnclippedBoundsInRoot().top + 0.5.dp)
+        click("tab_info")
+        assertShown("contact_screen")
+        assertTrue(compose.onNodeWithTag("content_host").getUnclippedBoundsInRoot().bottom <= compose.onNodeWithTag("banner_slot").getUnclippedBoundsInRoot().top + 0.5.dp)
+        assertTrue(compose.onNodeWithTag("banner_slot").getUnclippedBoundsInRoot().bottom <= compose.onNodeWithTag("bottom_bar").getUnclippedBoundsInRoot().top + 0.5.dp)
     }
 
     @Test
@@ -264,12 +268,15 @@ class MainActivityTest {
         assertFalse("부팅 수신 없음", perms.contains("android.permission.RECEIVE_BOOT_COMPLETED"))
     }
 
-    // ───────────── 헤더 · 문의 ─────────────
+    // ───────────── 헤더 · 문의 (v1.0.5: 하단 `앱정보` 탭 · 헤더 ⓘ 버튼 제거) ─────────────
 
     @Test
-    fun headerTitle_isVcpDolpaNote_andInfoOpensContact() {
+    fun headerTitle_isVcpDolpaNote_hasNoHeaderInfoButton_infoTabOpensContact() {
         compose.onNodeWithTag("header_title").assertTextContains("VCP돌파 투자노트", substring = true)
-        click("btn_info")
+        // 규칙 15 — 헤더 우측 상단 i(정보) 버튼이 없다
+        assertFalse("헤더 ⓘ 버튼 없음", exists("btn_info"))
+        // 하단 맨 오른쪽 `앱정보` 탭으로 문의하기 / 앱 정보를 연다
+        click("tab_info")
         assertShown("contact_screen")
         compose.onNodeWithTag("contact_operator").assertTextContains("psdus", substring = true)
         compose.onNodeWithTag("contact_email").assertTextContains("psdus0331@gmail.com", substring = true)
@@ -277,8 +284,10 @@ class MainActivityTest {
         assertShown("btn_contact_page")
         assertShown("btn_privacy_page")
         assertShown("contact_disclaimer")
-        click("contact_close")
+        // 닫기 버튼 대신 다른 탭으로 돌아간다
+        click("tab_stocks")
         assertShown("stocks_screen")
+        assertFalse("앱정보 탭을 떠나면 문의 화면은 사라진다", exists("contact_screen"))
     }
 
     // ───────────── 종목 탭 ─────────────
