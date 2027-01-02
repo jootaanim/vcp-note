@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T16:00:44+09:00",
+  "generatedAt": "2027-01-02T16:30:35+09:00",
   "source": "Yahoo Finance chart API v8 (interval=1d, range=1y), instrumentType=EQUITY only",
   "rule": "8대 추세 조건: ①주가>150·200일선 ②150>200일선 ③200일선 1개월 상승 ④50>150·200일선 ⑤주가>50일선 ⑥52주 저가 대비 +30% ⑦52주 고가 대비 −25% 이내 ⑧6·12개월 수익률 모두 양수. VCP: 최근 65거래일 지그재그 스윙에서 최근 2~3개 수축 파동이 갈수록 좁아지고(최종 ≤12%), 거래량 수축비(5일 평균÷50일 평균) ≤ 0.85, 종가가 피봇 −10%~+3% 안 = 완벽 충족(PERFECT), 그 밖의 후보 = 관심 관찰(NEAR). 손절가=마지막 수축 저점(최대 −7.5%), 목표가=피봇+3R.",
   "markets": {
@@ -15,7 +15,7 @@
       "candidatesCount": 89,
       "analyzedCount": 89,
       "qualifiedCount": 6,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "028050",
@@ -144,7 +144,7 @@
       "candidatesCount": 97,
       "analyzedCount": 96,
       "qualifiedCount": 22,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "8001",
@@ -577,7 +577,7 @@
       "candidatesCount": 132,
       "analyzedCount": 130,
       "qualifiedCount": 21,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "CTAS",
@@ -991,7 +991,7 @@
       "candidatesCount": 65,
       "analyzedCount": 64,
       "qualifiedCount": 8,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "2615",
@@ -1158,7 +1158,7 @@
       "candidatesCount": 67,
       "analyzedCount": 55,
       "qualifiedCount": 4,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "TUPY3",
@@ -1249,7 +1249,7 @@
       "candidatesCount": 50,
       "analyzedCount": 49,
       "qualifiedCount": 13,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "BAYN",
@@ -1511,7 +1511,7 @@
       "candidatesCount": 46,
       "analyzedCount": 45,
       "qualifiedCount": 8,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "OR",
@@ -1678,7 +1678,7 @@
       "candidatesCount": 36,
       "analyzedCount": 35,
       "qualifiedCount": 6,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "REP",
@@ -1807,7 +1807,7 @@
       "candidatesCount": 58,
       "analyzedCount": 58,
       "qualifiedCount": 1,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "INDF",
@@ -1841,7 +1841,7 @@
       "candidatesCount": 63,
       "analyzedCount": 56,
       "qualifiedCount": 3,
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "picks": [
         {
           "ticker": "VJC",
@@ -1910,7 +1910,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 132개 중 130개 분석 · 충족 21종목 · 조회 불가 2개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 132,
       "qualifiedCount": 21,
       "picks": [
@@ -2302,7 +2302,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 65개 중 64개 분석 · 충족 8종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 65,
       "qualifiedCount": 8,
       "picks": [
@@ -2460,7 +2460,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 46개 중 45개 분석 · 충족 8종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 46,
       "qualifiedCount": 8,
       "picks": [
@@ -2618,7 +2618,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 36개 중 35개 분석 · 충족 6종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 36,
       "qualifiedCount": 6,
       "picks": [
@@ -2740,7 +2740,7 @@
       "asOfDate": "2026-12-31",
       "source": "scan",
       "note": "후보 63개 중 56개 분석 · 충족 3종목 · 조회 불가 7개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 63,
       "qualifiedCount": 3,
       "picks": [
@@ -2808,7 +2808,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 89개 중 89개 분석 · 충족 6종목 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 89,
       "qualifiedCount": 6,
       "picks": [
@@ -2930,7 +2930,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 97개 중 96개 분석 · 충족 22종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 97,
       "qualifiedCount": 22,
       "picks": [
@@ -4018,7 +4018,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 67개 중 55개 분석 · 충족 4종목 · 조회 불가 12개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 67,
       "qualifiedCount": 4,
       "picks": [
@@ -4104,7 +4104,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 50개 중 49개 분석 · 충족 13종목 · 조회 불가 1개 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 50,
       "qualifiedCount": 13,
       "picks": [
@@ -4736,7 +4736,7 @@
       "asOfDate": "2026-12-30",
       "source": "scan",
       "note": "후보 58개 중 58개 분석 · 충족 1종목뿐 — 억지로 채우지 않음 · 직전 확정 종가 기준",
-      "updatedAt": "2027-01-02T16:00:44+09:00",
+      "updatedAt": "2027-01-02T16:30:35+09:00",
       "candidatesCount": 58,
       "qualifiedCount": 1,
       "picks": [
