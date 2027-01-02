@@ -285,7 +285,7 @@ class V105AppInfoTabRule13Rule15Test {
             compose.onNodeWithTag(tag).assertIsDisplayed()
         }
         compose.onNodeWithTag("contact_disclaimer").assertTextContains("투자 판단과 책임은 본인에게 있습니다", substring = true)
-        compose.onNodeWithTag("contact_version").assertTextContains("v1.0.5", substring = true)
+        compose.onNodeWithTag("contact_version").assertTextContains("v1.0.6", substring = true)
     }
 
     @Test

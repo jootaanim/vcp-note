@@ -27,9 +27,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -140,13 +143,27 @@ fun StocksScreen(
 
         // 기준일 안내 카드 + 최신 시세 갱신 버튼
         FinCard(padding = 18.dp) {
+            // v1.0.6 — 기준일은 항상 한 줄: `기준일: 2026-12-30 종가 · 1/2 조회`.
+            // 날짜·종가는 굵게, 조회일 캡션은 작은 회색으로 한 Text 안에 이어 붙여 줄바꿈을 막는다.
+            val asofMain = stringResource(R.string.stocks_asof, spec.asOfDate)
+            val asofRetrieved = stringResource(R.string.stocks_asof_retrieved, Fmt.shortDate(spec.retrievedDate))
+            val asofLine = buildAnnotatedString {
+                append(asofMain)
+                append(" · ")
+                withStyle(SpanStyle(color = c.sub, fontSize = 12.sp, fontWeight = FontWeight.Medium)) {
+                    append(asofRetrieved)
+                }
+            }
             Text(
-                text = stringResource(R.string.stocks_asof, spec.asOfDate, spec.retrievedDate),
+                text = asofLine,
                 color = c.text,
                 fontSize = 14.sp,
                 fontWeight = FontWeight.Bold,
                 lineHeight = 20.sp,
-                modifier = Modifier.testTag("stocks_asof"),
+                maxLines = 1,
+                softWrap = false,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.fillMaxWidth().testTag("stocks_asof"),
             )
             // 기준일이 당일 종가인지 직전 확정 종가인지 배지로 분명히 표시한다(asOfBasis).
             if (spec.asOfBasis == "today_close" || spec.asOfBasis == "prev_close") {
@@ -191,13 +208,13 @@ fun StocksScreen(
                 }
             }
             Spacer(Modifier.height(8.dp))
-            Row(verticalAlignment = Alignment.Top) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     text = stringResource(R.string.stocks_status_note),
                     color = c.sub,
                     fontSize = 13.sp,
                     lineHeight = 19.sp,
-                    modifier = Modifier.weight(1f),
+                    modifier = Modifier.weight(1f).testTag("stocks_status_note"),
                 )
                 Spacer(Modifier.width(10.dp))
                 RefreshChip(
@@ -206,30 +223,23 @@ fun StocksScreen(
                     modifier = Modifier.testTag("btn_refresh_stocks"),
                 )
             }
+            // v1.0.6 — 중복되던 두 줄(후보 요약 + 스캔 노트)을 한 줄로 합친다.
             Spacer(Modifier.height(10.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    text = stringResource(
-                        R.string.stocks_meta,
-                        spec.candidatesCount,
-                        spec.perfectCount,
-                        spec.nearCount,
-                    ),
-                    color = c.sub,
-                    fontSize = 12.5.sp,
-                    modifier = Modifier.weight(1f).testTag("stocks_meta"),
-                )
-            }
-            if (!spec.scanNote.isNullOrBlank()) {
-                Spacer(Modifier.height(6.dp))
-                Text(
-                    text = spec.scanNote,
-                    color = c.sub,
-                    fontSize = 12.sp,
-                    lineHeight = 17.sp,
-                    modifier = Modifier.testTag("stocks_scan_note"),
-                )
-            }
+            Text(
+                text = stringResource(
+                    R.string.stocks_meta,
+                    spec.candidatesCount,
+                    spec.perfectCount,
+                    spec.nearCount,
+                ),
+                color = c.sub,
+                fontSize = 12.5.sp,
+                lineHeight = 18.sp,
+                maxLines = 1,
+                softWrap = false,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.fillMaxWidth().testTag("stocks_meta"),
+            )
             if (liveMeta != null) {
                 Spacer(Modifier.height(8.dp))
                 Text(

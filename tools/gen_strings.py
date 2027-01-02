@@ -629,16 +629,27 @@ K("stale_reason_fmt",
   "Pemindaian terbaru gagal · %1$s",
   "Lần quét mới nhất thất bại · %1$s")
 K("stocks_asof",
-  "Basis: %1$s close (retrieved %2$s)",
-  "기준일: %1$s 종가 (%2$s 조회)",
-  "基準日：%1$s 終値（%2$s 取得）",
-  "基準日：%1$s 收盤（%2$s 查詢）",
-  "Base: cierre del %1$s (consultado %2$s)",
-  "Base: fechamento de %1$s (consultado %2$s)",
-  "Basis: Schlusskurs %1$s (abgerufen %2$s)",
-  "Base : clôture du %1$s (récupéré le %2$s)",
-  "Dasar: penutupan %1$s (diambil %2$s)",
-  "Cơ sở: giá đóng cửa %1$s (truy xuất %2$s)")
+  "Basis: %1$s close",
+  "기준일: %1$s 종가",
+  "基準日：%1$s 終値",
+  "基準日：%1$s 收盤",
+  "Base: cierre del %1$s",
+  "Base: fechamento %1$s",
+  "Basis: %1$s Schluss",
+  "Base : clôture du %1$s",
+  "Dasar: penutupan %1$s",
+  "Cơ sở: đóng cửa %1$s")
+K("stocks_asof_retrieved",
+  "%1$s retrieved",
+  "%1$s 조회",
+  "%1$s 取得",
+  "%1$s 查詢",
+  "consultado %1$s",
+  "obtido %1$s",
+  "abgerufen %1$s",
+  "récupéré %1$s",
+  "diambil %1$s",
+  "truy xuất %1$s")
 K("tab_backtest", "Backtest", "백테스트", "バックテスト", "回測", "Backtest", "Backtest", "Backtest", "Backtest", "Backtest", "Backtest")
 K("tab_calc", "Calculator", "계산기", "計算ツール", "計算機", "Calculadora", "Calculadora", "Rechner", "Calculateur", "Kalkulator", "Máy tính")
 K("tab_principles", "Principles", "원칙", "原則", "原則", "Principios", "Princípios", "Prinzipien", "Principes", "Prinsip", "Nguyên tắc")
@@ -822,27 +833,27 @@ O["note_near"] = (
     "Ứng viên theo dõi. Kiểm tra lại pivot, khối lượng và giá đóng cửa trước khi vào lệnh.")
 
 O["stocks_status_note"] = (
-    "Candidates are auto-scanned daily. Tap Refresh to load the latest list and today's close quotes (price, conditions, contraction, volume, pivot, stop, target).",
-    "후보 종목은 매일 자동으로 스캔돼요. 갱신 버튼을 누르면 최신 목록과 당일 종가 기준 공개 시세(가격·조건·수축·거래량·피봇·손절·목표)를 바로 불러와요.",
-    "候補は毎日自動でスキャンされます。更新を押すと最新リストと当日終値ベースの公開相場（価格・条件・収縮・出来高・ピボット・損切り・目標）を読み込みます。",
-    "候選個股每日自動掃描。按下更新即可載入最新清單與當日收盤公開行情（價格・條件・收縮・成交量・樞紐・停損・目標）。",
-    "Los candidatos se escanean a diario. Pulsa Actualizar para cargar la lista más reciente y las cotizaciones de cierre (precio, condiciones, contracción, volumen, pivote, stop y objetivo).",
-    "Os candidatos são escaneados diariamente. Toque em Atualizar para carregar a lista mais recente e as cotações de fechamento (preço, condições, contração, volume, pivô, stop e alvo).",
-    "Die Kandidaten werden täglich automatisch gescannt. Tippe auf Aktualisieren, um die neueste Liste und die Schlusskurse zu laden (Preis, Bedingungen, Kontraktion, Volumen, Pivot, Stop, Ziel).",
-    "Les candidats sont scannés chaque jour. Touchez Actualiser pour charger la dernière liste et les cours de clôture (prix, conditions, contraction, volume, pivot, stop, objectif).",
-    "Kandidat dipindai otomatis setiap hari. Ketuk Perbarui untuk memuat daftar terbaru dan kuotasi penutupan (harga, kondisi, kontraksi, volume, pivot, stop, target).",
-    "Ứng viên được quét tự động hằng ngày. Nhấn Làm mới để tải danh sách mới nhất và giá đóng cửa (giá, điều kiện, co hẹp, khối lượng, pivot, cắt lỗ, mục tiêu).")
+    "Refresh loads the latest quotes.",
+    "갱신하면 최신 시세를 불러와요.",
+    "更新で最新相場をすぐに読み込みます。",
+    "更新即可載入最新行情。",
+    "Actualizar carga las cotizaciones recientes.",
+    "Atualizar carrega as cotações recentes.",
+    "Aktualisieren lädt die neuesten Kurse.",
+    "Actualiser charge les cours récents.",
+    "Perbarui memuat kuotasi terbaru.",
+    "Làm mới tải giá mới nhất.")
 O["stocks_meta"] = (
-    "Screened %1$d candidates · VCP complete %2$d · watch %3$d",
-    "후보 %1$d개 분석 · VCP 완벽 충족 %2$d · 관심 관찰 %3$d",
-    "候補 %1$d銘柄を分析 · VCP完全充足 %2$d · 観察 %3$d",
-    "分析 %1$d 檔候選 · VCP 完美符合 %2$d · 觀察 %3$d",
-    "%1$d candidatos analizados · VCP completa %2$d · vigilancia %3$d",
-    "%1$d candidatos analisados · VCP completo %2$d · observação %3$d",
-    "%1$d Kandidaten geprüft · VCP erfüllt %2$d · Beobachtung %3$d",
-    "%1$d candidats analysés · VCP complet %2$d · surveillance %3$d",
-    "%1$d kandidat dianalisis · VCP lengkap %2$d · pantau %3$d",
-    "Đã phân tích %1$d ứng viên · VCP đầy đủ %2$d · theo dõi %3$d")
+    "%1$d candidates · VCP complete %2$d · watch %3$d",
+    "후보 %1$d개 · 완벽 충족 %2$d · 관심 관찰 %3$d",
+    "候補 %1$d · 完全充足 %2$d · 観察 %3$d",
+    "候選 %1$d · 完美 %2$d · 觀察 %3$d",
+    "%1$d candidatos · completa %2$d · vigilancia %3$d",
+    "%1$d candidatos · completo %2$d · observação %3$d",
+    "%1$d Kandidaten · erfüllt %2$d · Fokus %3$d",
+    "%1$d candidats · complet %2$d · suivi %3$d",
+    "%1$d kandidat · lengkap %2$d · pantau %3$d",
+    "%1$d ứng viên · đủ VCP %2$d · theo dõi %3$d")
 O["stocks_footer_note"] = (
     "All prices are real values retrieved from public market data. Foreign markets are screened from a representative candidate list and may differ from a full-market scan.",
     "가격은 모두 실제 조회값이며 지어낸 수치는 없습니다. 해외 시장은 대표 후보 목록을 실제 일봉으로 걸러낸 결과로, 전 종목 스캔과 다를 수 있어요.",
@@ -1408,18 +1419,10 @@ K("settings_share_title",
   "Share this app", "앱 공유하기", "アプリを共有する", "分享此應用程式",
   "Compartir esta app", "Compartilhar este app", "Diese App teilen", "Partager cette application",
   "Bagikan aplikasi ini", "Chia sẻ ứng dụng này")
-K("settings_share_sub",
-  "Tell a friend about this app", "친구에게 이 앱을 소개해 보세요", "友だちにこのアプリを紹介", "向朋友介紹這個應用程式",
-  "Cuéntaselo a un amigo", "Conte a um amigo", "Freunden diese App empfehlen",
-  "Parlez de cette application à un ami", "Ceritakan aplikasi ini kepada teman", "Giới thiệu ứng dụng này cho bạn bè")
 K("settings_more_apps_title",
   "See the developer's other apps", "개발자의 다른 앱 보기", "開発者の他のアプリを見る", "查看開發者的其他應用程式",
   "Ver otras apps del desarrollador", "Ver outros apps do desenvolvedor", "Weitere Apps des Entwicklers ansehen",
   "Voir les autres applications du développeur", "Lihat aplikasi lain dari pengembang", "Xem các ứng dụng khác của nhà phát triển")
-K("settings_more_apps_sub",
-  "Browse more apps by the developer", "만든 사람의 다른 앱을 둘러보세요", "開発者が作った他のアプリを見る", "逛逛開發者製作的其他應用程式",
-  "Explora más apps del desarrollador", "Explore mais apps do desenvolvedor", "Weitere Apps des Entwicklers entdecken",
-  "Parcourir d'autres applications du développeur", "Jelajahi aplikasi lain buatan pengembang", "Khám phá các ứng dụng khác của nhà phát triển")
 K("share_chooser_title",
   "Share this app", "앱 공유하기", "アプリを共有", "分享應用程式",
   "Compartir app", "Compartilhar app", "App teilen", "Partager l'application",
@@ -1455,7 +1458,7 @@ K("tab_info",
 NON_TRANSLATABLE = {
     # 2026-12-31 AdMob 에서 발급한 'VCP Breakout Note' 실제 배너 광고 단위(banner_main).
     "admob_banner_unit_id": "ca-app-pub-4656291081553950/8804630546",
-    "app_version_label": "v1.0.5",
+    "app_version_label": "v1.0.6",
     "unit_kr": "원",
     "unit_jp": "円",
     "unit_us": "$",

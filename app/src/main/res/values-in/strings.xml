@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo Finance</string>
     <string name="stale_badge">Data sebelumnya</string>
     <string name="stale_reason_fmt">Pemindaian terbaru gagal · %1$s</string>
-    <string name="stocks_asof">Dasar: penutupan %1$s (diambil %2$s)</string>
+    <string name="stocks_asof">Dasar: penutupan %1$s</string>
+    <string name="stocks_asof_retrieved">diambil %1$s</string>
     <string name="tab_backtest">Backtest</string>
     <string name="tab_calc">Kalkulator</string>
     <string name="tab_principles">Prinsip</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">Volume belum cukup mengering. Tunggu hingga menyusut dekat pivot sebelum masuk.</string>
     <string name="note_vcp" formatted="false">Gelombang kontraksi belum semakin sempit. Periksa apakah setiap koreksi makin dangkal dan yang terakhir dalam 12%.</string>
     <string name="note_near">Kandidat pantauan. Periksa pivot, volume, dan harga penutupan sebelum masuk.</string>
-    <string name="stocks_status_note">Kandidat dipindai otomatis setiap hari. Ketuk Perbarui untuk memuat daftar terbaru dan kuotasi penutupan (harga, kondisi, kontraksi, volume, pivot, stop, target).</string>
-    <string name="stocks_meta">%1$d kandidat dianalisis · VCP lengkap %2$d · pantau %3$d</string>
+    <string name="stocks_status_note">Perbarui memuat kuotasi terbaru.</string>
+    <string name="stocks_meta">%1$d kandidat · lengkap %2$d · pantau %3$d</string>
     <string name="stocks_footer_note">Semua harga adalah nilai nyata dari data pasar publik. Pasar luar negeri disaring dari daftar kandidat representatif dan dapat berbeda dari pemindaian seluruh pasar.</string>
     <string name="picks_few">Hanya %1$d kandidat yang memenuhi kondisi pada pindaian hari ini (%2$s). Cari ticker lain di bawah untuk membuka grafiknya.</string>
     <string name="scan_reason_prefix">Alasan · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">Tutup</string>
     <string name="bt_round_retention_note">15 putaran terbaru disimpan; jika melebihi, putaran paling lama dihapus otomatis.</string>
     <string name="settings_share_title">Bagikan aplikasi ini</string>
-    <string name="settings_share_sub">Ceritakan aplikasi ini kepada teman</string>
     <string name="settings_more_apps_title">Lihat aplikasi lain dari pengembang</string>
-    <string name="settings_more_apps_sub">Jelajahi aplikasi lain buatan pengembang</string>
     <string name="share_chooser_title">Bagikan aplikasi</string>
     <string name="share_app_desc">Catatan belajar saham yang menyaring 8 kondisi tren naik dan pola kontraksi VCP</string>
     <string name="toast_share_failed">Tidak ada aplikasi untuk berbagi</string>

@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo!ファイナンス</string>
     <string name="stale_badge">前回のデータ</string>
     <string name="stale_reason_fmt">最新スキャン失敗 · %1$s</string>
-    <string name="stocks_asof">基準日：%1$s 終値（%2$s 取得）</string>
+    <string name="stocks_asof">基準日：%1$s 終値</string>
+    <string name="stocks_asof_retrieved">%1$s 取得</string>
     <string name="tab_backtest">バックテスト</string>
     <string name="tab_calc">計算ツール</string>
     <string name="tab_principles">原則</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">出来高の収縮がまだ十分ではありません。ピボット付近で出来高が細るのを待ってから検討しましょう。</string>
     <string name="note_vcp" formatted="false">収縮の波がまだ狭まっていません。押し目が浅くなり、最後の収縮が12%以内か確認しましょう。</string>
     <string name="note_near">観察銘柄です。買う前にピボット・出来高・終値をチャートで再確認しましょう。</string>
-    <string name="stocks_status_note">候補は毎日自動でスキャンされます。更新を押すと最新リストと当日終値ベースの公開相場（価格・条件・収縮・出来高・ピボット・損切り・目標）を読み込みます。</string>
-    <string name="stocks_meta">候補 %1$d銘柄を分析 · VCP完全充足 %2$d · 観察 %3$d</string>
+    <string name="stocks_status_note">更新で最新相場をすぐに読み込みます。</string>
+    <string name="stocks_meta">候補 %1$d · 完全充足 %2$d · 観察 %3$d</string>
     <string name="stocks_footer_note">価格はすべて公開市場データから取得した実値で、作り話の数値はありません。海外市場は代表候補リストを実日足で絞った結果で、全銘柄スキャンとは異なる場合があります。</string>
     <string name="picks_few">本日（%2$s）の条件を満たした銘柄は%1$d件だけです。下の検索欄で他の銘柄コードを入力してチャートを開けます。</string>
     <string name="scan_reason_prefix">選定理由 · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">閉じる</string>
     <string name="bt_round_retention_note">最新15回分を保存し、超えた場合は最も古い回から自動で削除されます。</string>
     <string name="settings_share_title">アプリを共有する</string>
-    <string name="settings_share_sub">友だちにこのアプリを紹介</string>
     <string name="settings_more_apps_title">開発者の他のアプリを見る</string>
-    <string name="settings_more_apps_sub">開発者が作った他のアプリを見る</string>
     <string name="share_chooser_title">アプリを共有</string>
     <string name="share_app_desc">8つの上昇トレンド条件とVCP収縮パターンで銘柄を選ぶ投資学習ノート</string>
     <string name="toast_share_failed">共有できるアプリが見つかりません</string>

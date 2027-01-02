@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo Finanças</string>
     <string name="stale_badge">Dados anteriores</string>
     <string name="stale_reason_fmt">A varredura mais recente falhou · %1$s</string>
-    <string name="stocks_asof">Base: fechamento de %1$s (consultado %2$s)</string>
+    <string name="stocks_asof">Base: fechamento %1$s</string>
+    <string name="stocks_asof_retrieved">obtido %1$s</string>
     <string name="tab_backtest">Backtest</string>
     <string name="tab_calc">Calculadora</string>
     <string name="tab_principles">Princípios</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">O volume ainda não secou o suficiente. Espere contrair perto do pivô antes de considerar a entrada.</string>
     <string name="note_vcp" formatted="false">As ondas de contração ainda não ficam mais estreitas. Verifique se cada recuo é mais raso e o último fica dentro de 12%.</string>
     <string name="note_near">Candidata em observação. Confira o pivô, o volume e o fechamento antes de entrar.</string>
-    <string name="stocks_status_note">Os candidatos são escaneados diariamente. Toque em Atualizar para carregar a lista mais recente e as cotações de fechamento (preço, condições, contração, volume, pivô, stop e alvo).</string>
-    <string name="stocks_meta">%1$d candidatos analisados · VCP completo %2$d · observação %3$d</string>
+    <string name="stocks_status_note">Atualizar carrega as cotações recentes.</string>
+    <string name="stocks_meta">%1$d candidatos · completo %2$d · observação %3$d</string>
     <string name="stocks_footer_note">Todos os preços são valores reais obtidos de dados públicos de mercado. Mercados estrangeiros são filtrados a partir de uma lista representativa de candidatos e podem diferir de uma varredura completa.</string>
     <string name="picks_few">Apenas %1$d candidatos atenderam às condições na varredura de hoje (%2$s). Pesquise qualquer ticker abaixo para abrir o gráfico.</string>
     <string name="scan_reason_prefix">Motivo · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">Fechar</string>
     <string name="bt_round_retention_note">As últimas 15 rodadas são mantidas; ao ultrapassar esse limite, a mais antiga é excluída automaticamente.</string>
     <string name="settings_share_title">Compartilhar este app</string>
-    <string name="settings_share_sub">Conte a um amigo</string>
     <string name="settings_more_apps_title">Ver outros apps do desenvolvedor</string>
-    <string name="settings_more_apps_sub">Explore mais apps do desenvolvedor</string>
     <string name="share_chooser_title">Compartilhar app</string>
     <string name="share_app_desc">Nota de estudo de ações que filtra 8 condições de tendência de alta e o padrão de contração VCP</string>
     <string name="toast_share_failed">Nenhum app encontrado para compartilhar</string>

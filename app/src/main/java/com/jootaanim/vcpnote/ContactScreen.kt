@@ -36,12 +36,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 /**
- * 하단 `앱정보` 탭 — 문의하기 / 앱 정보 (v1.0.5).
+ * 하단 `앱정보` 탭 — 문의하기 / 앱 정보 (v1.0.5, v1.0.6 규칙 16 정리).
  *
  * 규칙 15(헤더 우측 상단 ⓘ 버튼 제거)에 따라 문의·앱 정보를 이 탭 하나에 모은다.
  * 다른 탭과 같은 본문 영역(헤더 아래 · 배너/하단 탭바 위)에 그려지므로 자체 시스템바 여백은 두지 않고,
  * 스크롤 본문으로만 동작한다. 가이드 14번에 따라 제일 상단 첫 카드에
- * `앱 공유하기` · `개발자의 다른 앱 보기` 를 둔다.
+ * `앱 공유하기` · `개발자의 다른 앱 보기` 를 두고, 규칙 16에 따라 그 아래 회색 부제는 넣지 않는다.
  */
 @Composable
 fun AppInfoScreen(onOpenUrl: (String) -> Unit) {
@@ -67,18 +67,16 @@ fun AppInfoScreen(onOpenUrl: (String) -> Unit) {
         )
 
         // 가이드 14번 — 앱정보 탭(설정 역할)의 제일 상단(첫 카드).
-        // 앱 공유하기 · 개발자의 다른 앱 보기.
+        // 앱 공유하기 · 개발자의 다른 앱 보기. (v1.0.6 규칙 16 — 회색 부제 없이 제목만)
         FinCard(padding = 8.dp, modifier = Modifier.testTag("contact_share_card")) {
             ShareActionRow(
                 title = stringResource(R.string.settings_share_title),
-                sub = stringResource(R.string.settings_share_sub),
                 tag = "btn_share_app",
                 onClick = { shareApp(context) },
             )
             BoxDivider()
             ShareActionRow(
                 title = stringResource(R.string.settings_more_apps_title),
-                sub = stringResource(R.string.settings_more_apps_sub),
                 tag = "btn_more_apps",
                 onClick = { openDeveloperApps(context) },
             )
@@ -223,21 +221,23 @@ private fun BoxDivider() {
 }
 
 @Composable
-private fun ShareActionRow(title: String, sub: String, tag: String, onClick: () -> Unit) {
+private fun ShareActionRow(title: String, tag: String, onClick: () -> Unit) {
     val c = finColors
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick)
             .testTag(tag)
-            .padding(horizontal = 12.dp, vertical = 12.dp),
+            .padding(horizontal = 12.dp, vertical = 14.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Column(modifier = Modifier.weight(1f)) {
-            Text(text = title, color = c.text, fontSize = 16.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(2.dp))
-            Text(text = sub, color = c.sub, fontSize = 12.5.sp, lineHeight = 18.sp)
-        }
+        Text(
+            text = title,
+            color = c.text,
+            fontSize = 16.sp,
+            fontWeight = FontWeight.Bold,
+            modifier = Modifier.weight(1f),
+        )
         Spacer(Modifier.width(8.dp))
         Text(text = "↗", color = c.sub, fontSize = 18.sp, fontWeight = FontWeight.Bold)
     }

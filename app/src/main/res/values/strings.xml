@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo Finance</string>
     <string name="stale_badge">Previous data</string>
     <string name="stale_reason_fmt">Latest scan failed · %1$s</string>
-    <string name="stocks_asof">Basis: %1$s close (retrieved %2$s)</string>
+    <string name="stocks_asof">Basis: %1$s close</string>
+    <string name="stocks_asof_retrieved">%1$s retrieved</string>
     <string name="tab_backtest">Backtest</string>
     <string name="tab_calc">Calculator</string>
     <string name="tab_principles">Principles</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">Volume hasn\'t dried up enough yet. Wait until volume contracts near the pivot before considering entry.</string>
     <string name="note_vcp" formatted="false">The contraction waves are not tightening yet. Check whether each pullback gets shallower and the final one stays within 12%.</string>
     <string name="note_near">Watch candidate. Re-check the pivot, volume and closing price before entering.</string>
-    <string name="stocks_status_note">Candidates are auto-scanned daily. Tap Refresh to load the latest list and today\'s close quotes (price, conditions, contraction, volume, pivot, stop, target).</string>
-    <string name="stocks_meta">Screened %1$d candidates · VCP complete %2$d · watch %3$d</string>
+    <string name="stocks_status_note">Refresh loads the latest quotes.</string>
+    <string name="stocks_meta">%1$d candidates · VCP complete %2$d · watch %3$d</string>
     <string name="stocks_footer_note">All prices are real values retrieved from public market data. Foreign markets are screened from a representative candidate list and may differ from a full-market scan.</string>
     <string name="picks_few">Only %1$d candidates met the conditions in today\'s scan (%2$s). Search any ticker below to open its chart.</string>
     <string name="scan_reason_prefix">Why picked · %1$s</string>
@@ -270,16 +271,14 @@
     <string name="bt_round_dialog_close">Close</string>
     <string name="bt_round_retention_note">The latest 15 rounds are kept. Beyond that, the oldest round is removed automatically.</string>
     <string name="settings_share_title">Share this app</string>
-    <string name="settings_share_sub">Tell a friend about this app</string>
     <string name="settings_more_apps_title">See the developer\'s other apps</string>
-    <string name="settings_more_apps_sub">Browse more apps by the developer</string>
     <string name="share_chooser_title">Share this app</string>
     <string name="share_app_desc">A stock study note that screens 8 uptrend conditions and the VCP contraction pattern</string>
     <string name="toast_share_failed">No app found to share with</string>
     <string name="toast_browser_failed">Couldn\'t open a browser</string>
     <string name="tab_info">App info</string>
     <string name="admob_banner_unit_id" translatable="false">ca-app-pub-4656291081553950/8804630546</string>
-    <string name="app_version_label" translatable="false">v1.0.5</string>
+    <string name="app_version_label" translatable="false">v1.0.6</string>
     <string name="unit_kr" translatable="false">원</string>
     <string name="unit_jp" translatable="false">円</string>
     <string name="unit_us" translatable="false">$</string>

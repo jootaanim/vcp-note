@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo 財經</string>
     <string name="stale_badge">先前資料</string>
     <string name="stale_reason_fmt">最新掃描失敗 · %1$s</string>
-    <string name="stocks_asof">基準日：%1$s 收盤（%2$s 查詢）</string>
+    <string name="stocks_asof">基準日：%1$s 收盤</string>
+    <string name="stocks_asof_retrieved">%1$s 查詢</string>
     <string name="tab_backtest">回測</string>
     <string name="tab_calc">計算機</string>
     <string name="tab_principles">原則</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">成交量尚未充分乾涸。請等樞紐附近量縮後再考慮進場。</string>
     <string name="note_vcp" formatted="false">收縮波尚未逐漸收窄。請確認回檔幅度越來越淺，且最後一次收縮在12%以內。</string>
     <string name="note_near">觀察名單。進場前請在圖表上再次確認樞紐、成交量與收盤價。</string>
-    <string name="stocks_status_note">候選個股每日自動掃描。按下更新即可載入最新清單與當日收盤公開行情（價格・條件・收縮・成交量・樞紐・停損・目標）。</string>
-    <string name="stocks_meta">分析 %1$d 檔候選 · VCP 完美符合 %2$d · 觀察 %3$d</string>
+    <string name="stocks_status_note">更新即可載入最新行情。</string>
+    <string name="stocks_meta">候選 %1$d · 完美 %2$d · 觀察 %3$d</string>
     <string name="stocks_footer_note">價格皆為公開市場資料的實際查詢值，沒有虛構數字。海外市場係以代表性候選清單的實際日線篩選，可能與全市場掃描不同。</string>
     <string name="picks_few">今日（%2$s）符合條件的個股僅 %1$d 檔。可在下方搜尋欄輸入其他代號開啟圖表。</string>
     <string name="scan_reason_prefix">入選原因 · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">關閉</string>
     <string name="bt_round_retention_note">保留最近 15 個輪次，超過時會自動刪除最舊的輪次。</string>
     <string name="settings_share_title">分享此應用程式</string>
-    <string name="settings_share_sub">向朋友介紹這個應用程式</string>
     <string name="settings_more_apps_title">查看開發者的其他應用程式</string>
-    <string name="settings_more_apps_sub">逛逛開發者製作的其他應用程式</string>
     <string name="share_chooser_title">分享應用程式</string>
     <string name="share_app_desc">以8大上升趨勢條件與VCP收縮型態篩選個股的投資學習筆記</string>
     <string name="toast_share_failed">找不到可分享的應用程式</string>

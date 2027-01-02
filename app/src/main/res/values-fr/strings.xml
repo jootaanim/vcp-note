@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo Finance</string>
     <string name="stale_badge">Données précédentes</string>
     <string name="stale_reason_fmt">Dernière analyse échouée · %1$s</string>
-    <string name="stocks_asof">Base : clôture du %1$s (récupéré le %2$s)</string>
+    <string name="stocks_asof">Base : clôture du %1$s</string>
+    <string name="stocks_asof_retrieved">récupéré %1$s</string>
     <string name="tab_backtest">Backtest</string>
     <string name="tab_calc">Calculateur</string>
     <string name="tab_principles">Principes</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">Le volume ne s\'est pas encore assez asséché. Attendez qu\'il se contracte près du pivot avant d\'entrer.</string>
     <string name="note_vcp" formatted="false">Les vagues de contraction ne se resserrent pas encore. Vérifiez que chaque repli est plus faible et que le dernier reste sous 12 %.</string>
     <string name="note_near">Candidat à surveiller. Vérifiez le pivot, le volume et la clôture avant d\'entrer.</string>
-    <string name="stocks_status_note">Les candidats sont scannés chaque jour. Touchez Actualiser pour charger la dernière liste et les cours de clôture (prix, conditions, contraction, volume, pivot, stop, objectif).</string>
-    <string name="stocks_meta">%1$d candidats analysés · VCP complet %2$d · surveillance %3$d</string>
+    <string name="stocks_status_note">Actualiser charge les cours récents.</string>
+    <string name="stocks_meta">%1$d candidats · complet %2$d · suivi %3$d</string>
     <string name="stocks_footer_note">Tous les cours sont des valeurs réelles issues de données publiques. Les marchés étrangers sont filtrés à partir d\'une liste représentative de candidats et peuvent différer d\'un scan complet.</string>
     <string name="picks_few">Seuls %1$d candidats remplissent les conditions aujourd\'hui (%2$s). Recherchez un autre code ci-dessous pour ouvrir son graphique.</string>
     <string name="scan_reason_prefix">Raison · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">Fermer</string>
     <string name="bt_round_retention_note">Les 15 derniers tours sont conservés ; au-delà, le plus ancien est supprimé automatiquement.</string>
     <string name="settings_share_title">Partager cette application</string>
-    <string name="settings_share_sub">Parlez de cette application à un ami</string>
     <string name="settings_more_apps_title">Voir les autres applications du développeur</string>
-    <string name="settings_more_apps_sub">Parcourir d\'autres applications du développeur</string>
     <string name="share_chooser_title">Partager l\'application</string>
     <string name="share_app_desc">Note d\'étude boursière qui filtre 8 conditions de tendance haussière et le motif de contraction VCP</string>
     <string name="toast_share_failed">Aucune application trouvée pour partager</string>

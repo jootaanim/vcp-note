@@ -4,7 +4,7 @@
 공개 시장 데이터를 실제로 조회해 계산한 참고용 도구이며, 투자 판단과 책임은 본인에게 있습니다.
 
 - 앱 이름: **VCP돌파 투자노트** (기본 영어: VCP Breakout Note, 日本語: VCPブレイクアウト・ノート)
-- 패키지: `com.jootaanim.vcpnote` · 버전 `1.0.5` (versionCode 6) · minSdk 26 / targetSdk 36
+- 패키지: `com.jootaanim.vcpnote` · 버전 `1.0.6` (versionCode 7) · minSdk 26 / targetSdk 36
 - 첫 화면 헤더 부제: **`미국 전설적 트레이더의 VCP 돌파 매매법`** (10개 언어 현지화 · 최대 2줄 줄바꿈으로 잘림 없이 표시)
 - 웹: https://jootaanim.github.io/vcp-note/ · [문의](https://jootaanim.github.io/vcp-note/contact.html) · [개인정보처리방침](https://jootaanim.github.io/vcp-note/privacy-policy.html)
 - 문의: 운영자 `psdus` · psdus0331@gmail.com
@@ -18,7 +18,7 @@
 | 백테스트 (과거 회차) | **한 줄 회차 선택 바(`‹` · `N회차 · MM/dd ▾` · `›`)** — 회차가 아무리 쌓여도 항상 1줄이며, 가운데를 누르면 **최신순 전체 회차 목록(회차 · 날짜 · 종목 수, 선택 회차 체크·강조)** 이 열려 바로 선택, `‹`는 더 이전(과거) 회차 · `›`는 더 최근 회차(최신 회차에서 비활성화). 백테스트 탭 진입·시장 전환 시 **항상 가장 최근 생성한 회차가 기본 표시**. 각 회차의 일별 수익률·통계·차트·일별 표를 보여 줌. 원금 입력, 동일비중 포트폴리오 수익률·평가손익·MFE/MAE, 상태 배지(`보유 중`·`+1R 도달`·`+3R 목표 도달`·`손절 도달`), Canvas 차트, 수동 일별 가격 추가/수정/삭제, 상단 **`↻ 갱신`** 버튼(최신 추천 + 모든 과거 회차 종목의 오늘 시세를 조회해 선택한 회차의 오늘 기준 수익률에 반영) |
 | 원칙 | 매수 전 8항목 인터랙티브 체크리스트(진행률·초기화), A. 8대 추세 조건(Stage 2), B. VCP 3단계 수축 원칙, C. 손절·리스크 관리 원칙, 요약 안내 |
 | 계산기 | 총 계좌·1회 허용 손실 %(기본 1%)·진입가·손절가·저항대(선택) → 최대 허용 손실액, 손절폭, 권장 수량, 투입금(%), 1R(본전)·2R·3R 목표가, 예상 수익금, 저항대 절반 익절 안내 |
-| 앱정보 (v1.0.5) | 하단 맨 오른쪽 다섯 번째 탭 — `앱 공유하기` · `개발자의 다른 앱 보기`(제일 상단 첫 카드) · 운영자 psdus · 이메일 `psdus0331@gmail.com`(mailto·복사) · 문의 페이지 · 개인정보처리방침 · 투자 주의·비공식 안내 · 앱 소개·버전 |
+| 앱정보 (v1.0.5~) | 하단 맨 오른쪽 다섯 번째 탭 — `앱 공유하기` · `개발자의 다른 앱 보기`(제일 상단 첫 카드) · 운영자 psdus · 이메일 `psdus0331@gmail.com`(mailto·복사) · 문의 페이지 · 개인정보처리방침 · 투자 주의·비공식 안내 · 앱 소개·버전 |
 
 - 하단 `앱정보` 탭의 **제일 상단 카드**에 `앱 공유하기`(시스템 공유 시트 · 앱 이름·소개·Play 스토어 링크) · `개발자의 다른 앱 보기`(https://jootaanim.github.io/) 버튼, 그 아래 운영자 psdus, 이메일 mailto·복사, 문의 페이지, 개인정보처리방침, 투자 주의·비공식 안내 — 헤더 우측 상단 ⓘ 버튼은 두지 않는다(가이드 15번)
 - 백테스트 회차 보관: 시장별 최근 15회차까지 보관하며 초과 시 가장 오래된 회차부터 자동 삭제 — 회차 선택 바 바로 아래와 회차 선택 다이얼로그 하단에 10개 언어 안내 문구 표시
@@ -109,8 +109,9 @@ tools/               scan.py · test_scan.py · gen_builtin.py · gen_strings.py
 
 ## 산출물
 
-- `downloads/vcp-note-v1.0.5.apk` / `.aab` (릴리스 서명, Google Drive `apps` 폴더 업로드·재다운로드 MD5 일치)
-- 스토어 자료: `downloads/vcp-note-store-v1.0.0/` (`icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/01_stocks.png` · `02_backtest.png` · `03_calculator.png` · `04_principles.png`, `playstore_listings_10lang.json/.md`, `NOTES.md`) · `downloads/vcp-note-store-v1.0.1/screenshots/` (`01_top5_default.png` · `02_count_selector.png`) · `downloads/vcp-note-store-v1.0.2/screenshots/` (`01_bt_single_line.png` · `02_bt_picker_open.png`) · `downloads/vcp-note-store-v1.0.3/screenshots/` (`01_stocks_subtitle.png` — 새 헤더 부제) · `downloads/vcp-note-store-v1.0.4/screenshots/` (`01_contact_share_top.png` — 문의하기 / 앱 정보 제일 상단 공유 카드)
+- `downloads/vcp-note-v1.0.6.apk` / `.aab` (릴리스 서명, Google Drive `apps` 폴더 업로드·재다운로드 MD5 일치)
+- 스토어 자료: `downloads/vcp-note-store-v1.0.0/` (`icon-512.png`, `feature-graphic-1024x500.png`, `screenshots/01_stocks.png` · `02_backtest.png` · `03_calculator.png` · `04_principles.png`, `playstore_listings_10lang.json/.md`, `NOTES.md`) · `downloads/vcp-note-store-v1.0.1/screenshots/` (`01_top5_default.png` · `02_count_selector.png`) · `downloads/vcp-note-store-v1.0.2/screenshots/` (`01_bt_single_line.png` · `02_bt_picker_open.png`) · `downloads/vcp-note-store-v1.0.3/screenshots/` (`01_stocks_subtitle.png` — 새 헤더 부제) · `downloads/vcp-note-store-v1.0.4/screenshots/` (`01_contact_share_top.png` — 문의하기 / 앱 정보 제일 상단 공유 카드) · `downloads/vcp-note-store-v1.0.5/screenshots/` (하단 `앱정보` 탭) · `downloads/vcp-note-store-v1.0.6/screenshots/` (`01_stocks_summary.png` — 기준일 한 줄·요약 카드 정리)
+- v1.0.6: 종목 탭 요약 카드의 `기준일`을 한 줄(날짜·종가 + 오른쪽 작은 조회일 캡션)로 고정하고, 갱신 안내 문단을 1~2줄로 줄이고, 중복되던 후보 요약 두 줄을 `후보 N개 · 완벽 충족 N · 관심 관찰 N` 한 줄로 합침. `앱정보` 탭의 `앱 공유하기`·`개발자의 다른 앱 보기` 회색 부제 제거(가이드 16번)
 - 키스토어(로컬 전용): `downloads/vcp-note-keystore/` (`vcp-note-upload.jks`, `keystore.properties`, `upload_certificate.pem`, `README.txt`)
 
 ## 고지

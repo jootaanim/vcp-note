@@ -53,9 +53,9 @@ class Rule14Test {
     private val storeUrl = "https://play.google.com/store/apps/details?id=com.jootaanim.vcpnote"
     private val developerUrl = "https://jootaanim.github.io/"
 
+    // v1.0.6 규칙 16 — 두 버튼의 회색 부제(settings_*_sub)는 제거되어 제목만 남긴다.
     private val rule14Keys = listOf(
-        "settings_share_title", "settings_share_sub",
-        "settings_more_apps_title", "settings_more_apps_sub",
+        "settings_share_title", "settings_more_apps_title",
         "share_chooser_title", "share_app_desc",
         "toast_share_failed", "toast_browser_failed",
     )

@@ -31,7 +31,7 @@ import java.io.FileOutputStream
 
 /**
  * Robolectric API 35 · 1080×1920(xhdpi 360×640dp) 환경에서 핵심 화면을 실제로 렌더해 PNG 로 저장한다.
- * 저장 위치: downloads/vcp-note-store-v1.0.5/screenshots/
+ * 저장 위치: downloads/vcp-note-store-v1.0.6/screenshots/
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "ko-w360dp-h640dp-xxhdpi")
@@ -48,7 +48,7 @@ class ScreenshotRenderTest {
             val env = System.getenv("SCREENSHOT_OUT_DIR")
             val candidates = listOfNotNull(
                 env?.takeIf { it.isNotBlank() }?.let { File(it) },
-                File("/workspace/downloads/vcp-note-store-v1.0.5/screenshots")
+                File("/workspace/downloads/vcp-note-store-v1.0.6/screenshots")
                     .takeIf { File("/workspace/downloads").isDirectory },
                 File("build/screenshots"),
             )
@@ -388,6 +388,50 @@ class ScreenshotRenderTest {
         runCatching { compose.onNodeWithTag("contact_disclaimer").performScrollTo() }
         compose.waitForIdle()
         capture("03_appinfo_tab_bottom.png")
+    }
+
+    /** v1.0.6 — 실기기 화면과 같은 KR 피드: 후보 89개 · 완벽 충족 0 · 관심 관찰 6 · 직전 확정 종가 · 1/2 11:20 스캔. */
+    private fun liveLikeKrFeed(): String {
+        val picks = (1..6).joinToString(",") { i ->
+            val code = "9%05d".format(i)
+            val price = 50000.0 + i * 1200
+            val pivot = price + 900
+            """{"ticker":"$code","name":"관찰종목$i","price":$price,"changePct":${if (i % 2 == 0) -0.31 else 0.84},
+               "pivot":$pivot,"stopPrice":${price - 1300},"targetPrice":${pivot + 3 * (pivot - (price - 1300))},
+               "volRatio":${0.48 + i * 0.03},"match":"NEAR","conditions":8,"contractions":[10.2,6.1,4.2],"rsScore":${100 - i * 3}.0,
+               "reason":"8/8 추세 조건 / 수축 10.2%→6.1%→4.2% / 거래량 수축 ${0.48 + i * 0.03}x / 피봇까지 +1.8% / 관심 관찰"}"""
+        }
+        return """
+            {"schemaVersion":1,"generatedAt":"2027-01-02T11:20:15+09:00","source":"test",
+             "markets":{"KR":{"asOfDate":"2026-12-30","asOfBasis":"prev_close","session":"closed",
+               "status":"ok","stale":false,"lastError":null,
+               "note":"후보 89개 중 89개 분석 · 충족 6종목 · 직전 확정 종가 기준",
+               "candidatesCount":89,"analyzedCount":89,"qualifiedCount":6,
+               "updatedAt":"2027-01-02T11:20:15+09:00","picks":[$picks]}},
+             "history":[]}
+        """.trimIndent()
+    }
+
+    /**
+     * v1.0.6 — 사용자 요청("기준일 한줄로 해줘. 설명들 라인 깔끔하게 정리해줘.") 반영 스크린샷.
+     * ① 종목 탭 맨 위(실기기와 같은 상태) — 기준일 한 줄 + 조회일 캡션.
+     * ② 요약 카드가 통째로 보이도록 살짝 스크롤 — 한 줄 후보 요약 · 짧아진 갱신 안내.
+     * ③ 앱정보 탭 — 규칙 16: 회색 부제 없이 제목만 남은 `앱 공유하기` · `개발자의 다른 앱 보기`.
+     */
+    @Test
+    fun render_v106_summaryScreenshots() {
+        PicksFetcher.testOverride = { liveLikeKrFeed() }
+        QuoteFetcher.testOverride = { _, list -> quotesFor(list) }
+        tap("btn_refresh_stocks")
+        waitUntil { compose.onAllNodesWithTag("stocks_picks_updated").fetchSemanticsNodes().isNotEmpty() }
+        capture("01_stocks_top.png")
+
+        scrollByDp(150f)
+        capture("01_stocks_summary.png")
+
+        tap("tab_info")
+        compose.waitForIdle()
+        capture("02_appinfo_rule16.png")
     }
 
     @Test

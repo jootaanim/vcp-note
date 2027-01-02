@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo Finance</string>
     <string name="stale_badge">Dữ liệu trước đó</string>
     <string name="stale_reason_fmt">Lần quét mới nhất thất bại · %1$s</string>
-    <string name="stocks_asof">Cơ sở: giá đóng cửa %1$s (truy xuất %2$s)</string>
+    <string name="stocks_asof">Cơ sở: đóng cửa %1$s</string>
+    <string name="stocks_asof_retrieved">truy xuất %1$s</string>
     <string name="tab_backtest">Backtest</string>
     <string name="tab_calc">Máy tính</string>
     <string name="tab_principles">Nguyên tắc</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">Khối lượng chưa cạn kiệt đủ. Chờ khối lượng thu hẹp gần pivot rồi mới cân nhắc vào lệnh.</string>
     <string name="note_vcp" formatted="false">Các đợt co hẹp chưa nhỏ dần. Kiểm tra xem mỗi đợt điều chỉnh có nông hơn và đợt cuối trong khoảng 12% không.</string>
     <string name="note_near">Ứng viên theo dõi. Kiểm tra lại pivot, khối lượng và giá đóng cửa trước khi vào lệnh.</string>
-    <string name="stocks_status_note">Ứng viên được quét tự động hằng ngày. Nhấn Làm mới để tải danh sách mới nhất và giá đóng cửa (giá, điều kiện, co hẹp, khối lượng, pivot, cắt lỗ, mục tiêu).</string>
-    <string name="stocks_meta">Đã phân tích %1$d ứng viên · VCP đầy đủ %2$d · theo dõi %3$d</string>
+    <string name="stocks_status_note">Làm mới tải giá mới nhất.</string>
+    <string name="stocks_meta">%1$d ứng viên · đủ VCP %2$d · theo dõi %3$d</string>
     <string name="stocks_footer_note">Mọi giá đều là giá trị thực lấy từ dữ liệu thị trường công khai. Thị trường nước ngoài được lọc từ danh sách ứng viên tiêu biểu nên có thể khác với quét toàn thị trường.</string>
     <string name="picks_few">Chỉ %1$d ứng viên đạt điều kiện trong lần quét hôm nay (%2$s). Tìm mã khác bên dưới để mở biểu đồ.</string>
     <string name="scan_reason_prefix">Lý do · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">Đóng</string>
     <string name="bt_round_retention_note">Giữ lại 15 vòng gần nhất; nếu vượt quá, vòng cũ nhất sẽ tự động bị xóa.</string>
     <string name="settings_share_title">Chia sẻ ứng dụng này</string>
-    <string name="settings_share_sub">Giới thiệu ứng dụng này cho bạn bè</string>
     <string name="settings_more_apps_title">Xem các ứng dụng khác của nhà phát triển</string>
-    <string name="settings_more_apps_sub">Khám phá các ứng dụng khác của nhà phát triển</string>
     <string name="share_chooser_title">Chia sẻ ứng dụng</string>
     <string name="share_app_desc">Sổ tay học đầu tư chứng khoán lọc cổ phiếu theo 8 điều kiện xu hướng tăng và mô hình co hẹp VCP</string>
     <string name="toast_share_failed">Không tìm thấy ứng dụng để chia sẻ</string>

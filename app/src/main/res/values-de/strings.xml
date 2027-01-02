@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo Finanzen</string>
     <string name="stale_badge">Vorherige Daten</string>
     <string name="stale_reason_fmt">Letzter Scan fehlgeschlagen · %1$s</string>
-    <string name="stocks_asof">Basis: Schlusskurs %1$s (abgerufen %2$s)</string>
+    <string name="stocks_asof">Basis: %1$s Schluss</string>
+    <string name="stocks_asof_retrieved">abgerufen %1$s</string>
     <string name="tab_backtest">Backtest</string>
     <string name="tab_calc">Rechner</string>
     <string name="tab_principles">Prinzipien</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">Das Volumen ist noch nicht ausreichend ausgetrocknet. Warten, bis es nahe dem Pivot zurückgeht.</string>
     <string name="note_vcp" formatted="false">Die Kontraktionswellen werden noch nicht enger. Prüfen, ob jeder Rücksetzer flacher wird und die letzte innerhalb von 12 % bleibt.</string>
     <string name="note_near">Beobachtungskandidat. Vor dem Einstieg Pivot, Volumen und Schlusskurs prüfen.</string>
-    <string name="stocks_status_note">Die Kandidaten werden täglich automatisch gescannt. Tippe auf Aktualisieren, um die neueste Liste und die Schlusskurse zu laden (Preis, Bedingungen, Kontraktion, Volumen, Pivot, Stop, Ziel).</string>
-    <string name="stocks_meta">%1$d Kandidaten geprüft · VCP erfüllt %2$d · Beobachtung %3$d</string>
+    <string name="stocks_status_note">Aktualisieren lädt die neuesten Kurse.</string>
+    <string name="stocks_meta">%1$d Kandidaten · erfüllt %2$d · Fokus %3$d</string>
     <string name="stocks_footer_note">Alle Kurse sind echte Werte aus öffentlichen Marktdaten. Auslandsmärkte werden aus einer repräsentativen Kandidatenliste gefiltert und können von einem Vollmarkt-Scan abweichen.</string>
     <string name="picks_few">Nur %1$d Kandidaten erfüllten heute (%2$s) die Bedingungen. Suche unten ein anderes Kürzel, um den Chart zu öffnen.</string>
     <string name="scan_reason_prefix">Auswahlgrund · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">Schließen</string>
     <string name="bt_round_retention_note">Die neuesten 15 Runden werden gespeichert; darüber hinaus wird die älteste automatisch entfernt.</string>
     <string name="settings_share_title">Diese App teilen</string>
-    <string name="settings_share_sub">Freunden diese App empfehlen</string>
     <string name="settings_more_apps_title">Weitere Apps des Entwicklers ansehen</string>
-    <string name="settings_more_apps_sub">Weitere Apps des Entwicklers entdecken</string>
     <string name="share_chooser_title">App teilen</string>
     <string name="share_app_desc">Börsen-Lernnotiz, die Aktien nach 8 Aufwärtstrend-Bedingungen und dem VCP-Kontraktionsmuster filtert</string>
     <string name="toast_share_failed">Keine App zum Teilen gefunden</string>

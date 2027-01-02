@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo Finanzas</string>
     <string name="stale_badge">Datos anteriores</string>
     <string name="stale_reason_fmt">El último escaneo falló · %1$s</string>
-    <string name="stocks_asof">Base: cierre del %1$s (consultado %2$s)</string>
+    <string name="stocks_asof">Base: cierre del %1$s</string>
+    <string name="stocks_asof_retrieved">consultado %1$s</string>
     <string name="tab_backtest">Backtest</string>
     <string name="tab_calc">Calculadora</string>
     <string name="tab_principles">Principios</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">El volumen aún no se ha secado lo suficiente. Espera a que se contraiga cerca del pivote antes de entrar.</string>
     <string name="note_vcp" formatted="false">Las ondas de contracción aún no se estrechan. Comprueba que cada retroceso sea más superficial y el último no supere el 12 %.</string>
     <string name="note_near">Candidata en vigilancia. Revisa el pivote, el volumen y el cierre antes de entrar.</string>
-    <string name="stocks_status_note">Los candidatos se escanean a diario. Pulsa Actualizar para cargar la lista más reciente y las cotizaciones de cierre (precio, condiciones, contracción, volumen, pivote, stop y objetivo).</string>
-    <string name="stocks_meta">%1$d candidatos analizados · VCP completa %2$d · vigilancia %3$d</string>
+    <string name="stocks_status_note">Actualizar carga las cotizaciones recientes.</string>
+    <string name="stocks_meta">%1$d candidatos · completa %2$d · vigilancia %3$d</string>
     <string name="stocks_footer_note">Todos los precios son valores reales obtenidos de datos públicos de mercado. Los mercados extranjeros se filtran de una lista representativa de candidatos y pueden diferir de un escaneo completo.</string>
     <string name="picks_few">Solo %1$d candidatos cumplieron las condiciones en el escaneo de hoy (%2$s). Busca cualquier ticker abajo para abrir su gráfico.</string>
     <string name="scan_reason_prefix">Motivo · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">Cerrar</string>
     <string name="bt_round_retention_note">Se guardan las últimas 15 rondas; al superarlas, la más antigua se elimina automáticamente.</string>
     <string name="settings_share_title">Compartir esta app</string>
-    <string name="settings_share_sub">Cuéntaselo a un amigo</string>
     <string name="settings_more_apps_title">Ver otras apps del desarrollador</string>
-    <string name="settings_more_apps_sub">Explora más apps del desarrollador</string>
     <string name="share_chooser_title">Compartir app</string>
     <string name="share_app_desc">Nota de estudio bursátil que filtra 8 condiciones de tendencia alcista y el patrón de contracción VCP</string>
     <string name="toast_share_failed">No se encontró una app para compartir</string>

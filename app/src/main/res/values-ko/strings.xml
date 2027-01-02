@@ -139,7 +139,8 @@
     <string name="site_yahoo_us">Yahoo 파이낸스</string>
     <string name="stale_badge">이전 데이터</string>
     <string name="stale_reason_fmt">최신 스캔 실패 · %1$s</string>
-    <string name="stocks_asof">기준일: %1$s 종가 (%2$s 조회)</string>
+    <string name="stocks_asof">기준일: %1$s 종가</string>
+    <string name="stocks_asof_retrieved">%1$s 조회</string>
     <string name="tab_backtest">백테스트</string>
     <string name="tab_calc">계산기</string>
     <string name="tab_principles">원칙</string>
@@ -175,8 +176,8 @@
     <string name="note_volume">거래량이 아직 충분히 마르지 않았어요. 피봇 근처에서 거래량이 줄어드는지 보고 진입을 검토하세요.</string>
     <string name="note_vcp" formatted="false">수축 파동이 아직 갈수록 좁아지지 않았어요. 조정 폭이 점점 얕아지고 마지막 수축이 12% 안인지 확인하세요.</string>
     <string name="note_near">관심 관찰 종목이에요. 진입 전에 피봇·거래량·종가를 차트에서 한 번 더 확인하세요.</string>
-    <string name="stocks_status_note">후보 종목은 매일 자동으로 스캔돼요. 갱신 버튼을 누르면 최신 목록과 당일 종가 기준 공개 시세(가격·조건·수축·거래량·피봇·손절·목표)를 바로 불러와요.</string>
-    <string name="stocks_meta">후보 %1$d개 분석 · VCP 완벽 충족 %2$d · 관심 관찰 %3$d</string>
+    <string name="stocks_status_note">갱신하면 최신 시세를 불러와요.</string>
+    <string name="stocks_meta">후보 %1$d개 · 완벽 충족 %2$d · 관심 관찰 %3$d</string>
     <string name="stocks_footer_note">가격은 모두 실제 조회값이며 지어낸 수치는 없습니다. 해외 시장은 대표 후보 목록을 실제 일봉으로 걸러낸 결과로, 전 종목 스캔과 다를 수 있어요.</string>
     <string name="picks_few">오늘(%2$s) 기준 조건을 충족한 종목은 %1$d개뿐이에요. 아래 검색창에서 다른 종목 티커를 입력해 차트를 열어 보세요.</string>
     <string name="scan_reason_prefix">선정 사유 · %1$s</string>
@@ -270,9 +271,7 @@
     <string name="bt_round_dialog_close">닫기</string>
     <string name="bt_round_retention_note">최근 15회차까지 보관되며, 초과 시 가장 오래된 회차부터 자동 삭제돼요.</string>
     <string name="settings_share_title">앱 공유하기</string>
-    <string name="settings_share_sub">친구에게 이 앱을 소개해 보세요</string>
     <string name="settings_more_apps_title">개발자의 다른 앱 보기</string>
-    <string name="settings_more_apps_sub">만든 사람의 다른 앱을 둘러보세요</string>
     <string name="share_chooser_title">앱 공유하기</string>
     <string name="share_app_desc">8대 상승 추세 조건과 VCP 수축 패턴으로 종목을 골라 주는 투자 학습 노트</string>
     <string name="toast_share_failed">공유할 앱을 찾을 수 없어요</string>
